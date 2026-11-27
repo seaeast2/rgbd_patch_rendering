@@ -1,0 +1,30 @@
+{
+  "stage": "VP4",
+  "status": "passed",
+  "method": "C++ B4, BVH, normals enabled",
+  "frame_count": 60,
+  "grid_hw": [
+    416,
+    624
+  ],
+  "source_samples_identical": true,
+  "camera_path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6",
+  "renderer_sha256": "ae50c4bcec1d2f5a47af3fff50a54de94b065f35de798ac4c6ce9c18aee38b75",
+  "cpu": "Intel(R) Core(TM) Ultra 5 225",
+  "measured_order": [
+    "point",
+    "footprint",
+    "footprint",
+    "point"
+  ],
+  "warmup_laps_per_run": 1,
+  "timed_laps_per_run": 5,
+  "timing_scope": "CPU render, no screen or disk I/O",
+  "patch_generation_and_bvh_build_excluded": true,
+  "display": null,
+  "patch_manifest_sha256": {
+    "point": "51c4485dc075ef5d6d491fbb9c1b2224d74f15df6e8a228ea328654e2001c0a3",
+    "footprint": "a84581c90c76dd2110bef585075f60970f913df5aaba87ede00617c343c8f1a8"
+  },
+  "code_sha256": "02bf25de0f632a4640e92e8f6c26dd34bbd527821fc7cf5b5824582cd37c8707"
+}

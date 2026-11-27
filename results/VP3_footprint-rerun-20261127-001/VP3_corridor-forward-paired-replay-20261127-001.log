@@ -1,0 +1,31 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP3_evaluation.selection_granularity", "--point", "results/VP2_corridor-forward-replay-20261127-001", "--b3", "results/VP5_corridor-forward-B3-replay-20261127-001", "--b4", "results/VP5_corridor-forward-B4-replay-20261127-001", "--path", "results/VP0_corridor-forward-20261127-001/camera_path.json", "--out", "results/VP3_corridor-forward-paired-replay-20261127-001"]
+{
+  "frames": 60,
+  "frames_with_changed_selection": 60,
+  "total_fallback_replacements": 14200,
+  "total_new_pieces": 102,
+  "total_cross_camera_switches": 14200,
+  "selection_parity_point_and_gaussian": "exact",
+  "point": {
+    "B3_B4_rgb_difference_on_common": 3.7437247553992576,
+    "B3_only_fraction": 0.14301207252116208,
+    "B4_only_fraction": 0.14102275178747536,
+    "common_fraction": 0.3387170273720003,
+    "coverage_B3": 0.4817290998931624,
+    "coverage_B4": 0.4797397791594757,
+    "different_rgb_pixels": 129516.4375,
+    "source_changed_pixels": 55957.125,
+    "frames_with_different_rgb": 60
+  },
+  "gaussian": {
+    "B3_B4_rgb_difference_on_common": 4.56979137964794,
+    "B3_only_fraction": 0.0003294534075032873,
+    "B4_only_fraction": 0.00014301728920118343,
+    "common_fraction": 0.9967963164139545,
+    "coverage_B3": 0.9971257698214581,
+    "coverage_B4": 0.9969393337031557,
+    "different_rgb_pixels": 218178.58333333334,
+    "source_changed_pixels": 201083.16666666666,
+    "frames_with_different_rgb": 60
+  }
+}

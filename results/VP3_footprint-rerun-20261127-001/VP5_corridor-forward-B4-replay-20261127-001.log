@@ -1,0 +1,13 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP5_gaussian_render.render_gaussians", "--method", "B4", "--patches", "results/VP1_corridor-replay-20261127-001", "--path", "results/VP0_corridor-forward-20261127-001/camera_path.json", "--point-render", "results/VP2_corridor-forward-replay-20261127-001", "--footprint", "source-pixel", "--scale", "1.5", "--out", "results/VP5_corridor-forward-B4-replay-20261127-001"]
+{
+  "point_coverage": 0.4797397791594757,
+  "gaussian_coverage": 0.9969393337031557,
+  "submitted_points": 192740.625,
+  "frames": 60,
+  "gpu_ms_p50_p95": [
+    1.6694400310516357,
+    3.829382324218749
+  ],
+  "peak_cuda_allocated_bytes": 110328832,
+  "observation_selection_identical": true
+}

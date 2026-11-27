@@ -1,0 +1,4 @@
+frame,alpha,selected_B3,selected_B4,B3_fallback,changed_pieces,changed_parents,switched_source,B3_fallback_replaced,B4_newly_selected
+0,0.5,10879,10894,8979,2090,110,2075,2075,15
+1,0.5,9787,9798,1363,243,38,232,232,11
+2,0.5,9960,9982,5227,3143,60,3121,3121,22

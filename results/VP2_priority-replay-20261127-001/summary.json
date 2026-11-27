@@ -1,0 +1,94 @@
+[
+  {
+    "frame": 0,
+    "coverage": 1.0,
+    "baseline_coverage": 1.0,
+    "source_changes_on_common": 6814,
+    "visible_original_patches": 79,
+    "source_fractions": [
+      0.9706299309664694,
+      0.029370069033530573
+    ],
+    "capture_rgb_mae": 0.3578276524490467,
+    "baseline_capture_rgb_mae": 0.34744052021696253
+  },
+  {
+    "frame": 1,
+    "coverage": 0.990507889546351,
+    "baseline_coverage": 0.9902074087771203,
+    "source_changes_on_common": 7004,
+    "visible_original_patches": 79,
+    "source_fractions": [
+      0.9544259489732421,
+      0.045574051026757934
+    ]
+  },
+  {
+    "frame": 2,
+    "coverage": 0.9816090359960552,
+    "baseline_coverage": 0.9812815890039448,
+    "source_changes_on_common": 6717,
+    "visible_original_patches": 82,
+    "source_fractions": [
+      0.9374161139672698,
+      0.06258388603273027
+    ]
+  },
+  {
+    "frame": 3,
+    "coverage": 0.9730145155325444,
+    "baseline_coverage": 0.9730106632149902,
+    "source_changes_on_common": 19906,
+    "visible_original_patches": 80,
+    "source_fractions": [
+      0.8683184271059747,
+      0.13168157289402524
+    ]
+  },
+  {
+    "frame": 4,
+    "coverage": 0.9742125862919132,
+    "baseline_coverage": 0.9757958888067061,
+    "source_changes_on_common": 27169,
+    "visible_original_patches": 85,
+    "source_fractions": [
+      0.1588714460832773,
+      0.8411285539167227
+    ]
+  },
+  {
+    "frame": 5,
+    "coverage": 0.9831538153353058,
+    "baseline_coverage": 0.9828841531065089,
+    "source_changes_on_common": 6481,
+    "visible_original_patches": 85,
+    "source_fractions": [
+      0.05776396785405018,
+      0.9422360321459499
+    ]
+  },
+  {
+    "frame": 6,
+    "coverage": 0.990619606755424,
+    "baseline_coverage": 0.9904809233234714,
+    "source_changes_on_common": 6534,
+    "visible_original_patches": 85,
+    "source_fractions": [
+      0.039817382140315535,
+      0.9601826178596845
+    ]
+  },
+  {
+    "frame": 7,
+    "coverage": 1.0,
+    "baseline_coverage": 1.0,
+    "source_changes_on_common": 7107,
+    "visible_original_patches": 83,
+    "source_fractions": [
+      0.020405726084812625,
+      0.9795942739151874
+    ],
+    "capture_rgb_mae": 0.24606293145956606,
+    "baseline_capture_rgb_mae": 0.3302964229947403
+  }
+]

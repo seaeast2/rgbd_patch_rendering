@@ -1,0 +1,10 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "case": "duplicate",
+  "grouping": "same screen pixel and GT surface; at least two source cameras",
+  "reference_sha256": "8ff06044440fdea2161903842f56aaa94c5beea64af6031bd89438d93b972866",
+  "patch_manifest_sha256": "fee5b0ba0e84029fcdff8671c4f3468307fa6e08d3b90efed19781582f4c997b",
+  "render_manifest_sha256": "c10e88817eaa31fad1aa83acbfc1c31b34658dbfd008e4f2e2b7e7cff8098029",
+  "code_sha256": "302fb5f38dde3a37847613660ef8438924596637e06f5171e69ac6c51c1c1cdb"
+}

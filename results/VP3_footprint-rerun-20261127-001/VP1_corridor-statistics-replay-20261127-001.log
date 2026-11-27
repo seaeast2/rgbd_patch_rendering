@@ -1,0 +1,1 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP1_patches.patch_statistics", "--patches", "results/VP1_corridor-replay-20261127-001", "--out", "results/VP1_corridor-statistics-replay-20261127-001"]

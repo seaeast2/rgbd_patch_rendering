@@ -58,15 +58,24 @@ def evaluate(args):
     maps = {}
     original = None
     for label, views in labeled.items():
-        pieces, _, relations, counts, _ = vp1.make_pieces(views, .05)
-        a, b = relations["v0_v1_pixel_a"], relations["v0_v1_pixel_b"]
+        pieces, _, relations, counts, _ = vp1.make_pieces(views, .05, intersection=args.intersection)
+        if args.intersection == "footprint":
+            prefix = "v1_projected_to_v0"
+            a = relations[prefix+"_target_pixel"]
+            b = relations[prefix+"_source_pixel"]
+            shifted = relations[prefix+"_native_patch_label"].ravel()
+            correspondence = counts[prefix]
+        else:
+            a, b = relations["v0_v1_pixel_a"], relations["v0_v1_pixel_b"]
+            shifted = np.full(np.prod(shape), -1, np.int32)
+            shifted[a] = views[1]["labels"][b]
+            correspondence = counts["v0_v1"]
         if original is None:
             original = a.copy(), b.copy()
         else:
-            np.testing.assert_array_equal(a, original[0])
-            np.testing.assert_array_equal(b, original[1])
-        shifted = np.full(np.prod(shape), -1, np.int32)
-        shifted[a] = views[1]["labels"][b]
+            same_pairs = np.array_equal(a,original[0]) and np.array_equal(b,original[1])
+            if args.intersection == "point" and not same_pairs:
+                raise ValueError("Point correspondences changed")
         anchor = views[0]["labels"].reshape(shape)
         supported = shifted.reshape(shape) >= 0
         floor = pieces[0].reshape(shape)
@@ -75,7 +84,7 @@ def evaluate(args):
                        "shared": stats(floor, roi & supported),
                        "single": stats(floor, roi & ~supported),
                        "internal_floor_edges": statistics(roi, anchor, shifted.reshape(shape)),
-                       "correspondence":counts["v0_v1"]}
+                       "correspondence":correspondence}
     a,b = original
     luma = np.array([.2126,.7152,.0722])
     ya = inputs[0]["rgb"].reshape(-1,3)[a] @ luma
@@ -86,7 +95,8 @@ def evaluate(args):
     residual = abs(difference-median)
     result = {"stage":"VP3","status":"passed","anchor":inputs[0]["id"],"other":inputs[1]["id"],
               "comparison":pair,"matched_floor_pixels":int(matched_floor.sum()),
-              "floor_roi_pixels":int(roi.sum()),"same_pixel_correspondences":True,
+              "floor_roi_pixels":int(roi.sum()),"same_pixel_correspondences":same_pairs, "intersection":args.intersection,
+              "luma_sample_unit":"RGB+D matched source sample",
               "luma_median_shift_8bit":median,
               "luma_median_centered_abs_p50_p90_p95_8bit":np.percentile(residual,[50,90,95]).tolist(),
               "luma_diagnostic":"Paired projected RGB; subtract one median brightness shift. Cannot isolate reflection from exposure or misalignment.",
@@ -97,6 +107,7 @@ def evaluate(args):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--intersection", choices=("footprint", "point"), default="point")
     for option in ("manifest","grouping","policy","grouping-code","out"):
         parser.add_argument("--"+option,type=Path,required=True)
     args=parser.parse_args()

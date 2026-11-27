@@ -1,0 +1,60 @@
+{
+  "C++": {
+    "visibility_ms": [
+      2.532115,
+      2.624588
+    ],
+    "selection_ms": [
+      0.010520999999999999,
+      0.0124553
+    ],
+    "draw_ms": [
+      0.810917,
+      0.9973985000000001
+    ],
+    "presentation_ms": [
+      0.0,
+      0.0
+    ],
+    "total_ms": [
+      3.3567850000000004,
+      3.6224390000000004
+    ],
+    "submitted": [
+      305596.5,
+      308824.0
+    ],
+    "measured_frames": 300,
+    "throughput_fps": 295.33069181687085
+  },
+  "Python": {
+    "visibility_ms": [
+      32.176795531995595,
+      33.1751224497566
+    ],
+    "selection_ms": [
+      0.2972424845211208,
+      0.30847839661873877
+    ],
+    "draw_ms": [
+      42.812737985514104,
+      44.03590406582225
+    ],
+    "presentation_ms": [
+      0.0,
+      0.0
+    ],
+    "total_ms": [
+      75.40731952758506,
+      76.7555562837515
+    ],
+    "submitted": [
+      305596.5,
+      308824.0
+    ],
+    "measured_frames": 300,
+    "throughput_fps": 13.270483750314261
+  },
+  "warmup_paths": 1,
+  "timing_scope": "CPU render only, single thread, excludes I/O and screen presentation"
+}

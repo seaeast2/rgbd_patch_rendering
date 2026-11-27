@@ -1,0 +1,12 @@
+{
+  "cases": [
+    "synthetic-aligned",
+    "synthetic-crossed",
+    "synthetic-crossed-biased-selection-granularity"
+  ],
+  "poses": 60,
+  "aligned_B3_B4_geometry_and_selections_match": true,
+  "aligned_gaussian_buffers_match": true,
+  "crossed_vs_biased_target_and_point_buffers_match": true,
+  "biased_source_pixels": 9600
+}

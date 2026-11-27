@@ -1,0 +1,44 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP2_render.render", "--manifest", "results/VP0_corridor-20261127-001/manifest.json", "--path", "results/VP0_corridor-20261127-001/camera_path.json", "--out", "results/VP2_b0-replay-20261127-001"]
+{
+  "frame_count": 60,
+  "endpoint_checks": {
+    "0": {
+      "rgb_exact": true,
+      "winner_exact": true,
+      "max_camera_z_rel_error": 0.0
+    },
+    "59": {
+      "rgb_exact": true,
+      "winner_exact": true,
+      "max_camera_z_rel_error": 1.1919945645047859e-07
+    }
+  },
+  "coverage_central_10_to_90_percent": {
+    "min": 0.9101755115877712,
+    "mean": 0.946477505033695,
+    "max": 0.9827955498027613
+  },
+  "first_frame_after_switch": [
+    30
+  ],
+  "middle_frames": [
+    {
+      "frame": 29,
+      "alpha": 0.4915254237288136,
+      "source": "delivery_DSC_0701",
+      "submitted_points": 259584,
+      "valid_pixels": 237168,
+      "coverage": 0.913646449704142,
+      "collisions": 6081
+    },
+    {
+      "frame": 30,
+      "alpha": 0.5084745762711864,
+      "source": "delivery_DSC_0702",
+      "submitted_points": 259584,
+      "valid_pixels": 236267,
+      "coverage": 0.9101755115877712,
+      "collisions": 7766
+    }
+  ]
+}

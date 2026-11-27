@@ -1,0 +1,197 @@
+[
+  {
+    "id": "office_DSC_0219",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/eth3d_laser/extracted/office/images/dslr_images_undistorted/DSC_0219.JPG",
+    "rgb_sha256": "7a409e5321a9c2ab2ba68be759871069d5aaf213d4b5c8769096036953ec5978",
+    "original_wh": [
+      6221,
+      4146
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6221,
+      4146
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        343.9277648925781,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        344.52301025390625,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        1.0,
+        0.00022437056759372354,
+        -1.9421246179263107e-05,
+        -1.4077872037887573e-05
+      ],
+      [
+        -0.00022436599829234183,
+        0.9999999403953552,
+        0.0002344663953408599,
+        4.986487329006195e-05
+      ],
+      [
+        1.9473853171803057e-05,
+        -0.00023446202976629138,
+        1.0,
+        0.00022406689822673798
+      ]
+    ],
+    "center": [
+      1.408469657408629e-05,
+      -4.980917647798256e-05,
+      -0.00022407886327365095
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-office-SG-MV0-20261127-001/cache/office_DSC_0219/prediction.npz",
+    "prediction_sha256": "21f66013263a0c0b5bfd74705741f5efd5f995c9b21710ff63d5d1e5f0a39cc3",
+    "frame_metadata_sha256": "0bf50bde23fa8f96bd979d7e54b521ada7ca878a49d88833d7a94e266c9f3213"
+  },
+  {
+    "id": "office_DSC_0220",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/eth3d_laser/extracted/office/images/dslr_images_undistorted/DSC_0220.JPG",
+    "rgb_sha256": "604c5faa056bdd9276a1f9cdee18ba4e5fbfc5cdc1c5cf0a708bc3b5af09b0c5",
+    "original_wh": [
+      6221,
+      4146
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6221,
+      4146
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        344.1455993652344,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        344.244873046875,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.8817524313926697,
+        -0.0003746729635167867,
+        -0.4717123508453369,
+        0.06023097783327103
+      ],
+      [
+        0.0053520286455750465,
+        0.9999432563781738,
+        0.009210088290274143,
+        -0.0014725085347890854
+      ],
+      [
+        0.4716821312904358,
+        -0.010645636357367039,
+        0.8817043900489807,
+        0.11803631484508514
+      ]
+    ],
+    "center": [
+      -0.10877655079758433,
+      0.002751563583086418,
+      -0.07564787890305599
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-office-SG-MV0-20261127-001/cache/office_DSC_0220/prediction.npz",
+    "prediction_sha256": "347085d38cafd74b268e6e0c3cc08a4c0b4afc3a88755cfd71b1541a66d8477c",
+    "frame_metadata_sha256": "ab0bf1e469a387bd07ba9ae760e66ff11215b87e053e7a30071210e7eaeecc3e"
+  },
+  {
+    "id": "office_DSC_0230",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/eth3d_laser/extracted/office/images/dslr_images_undistorted/DSC_0230.JPG",
+    "rgb_sha256": "bf297df8aeb5b7b62a013c97da682c5a08c31b37db70611395202c300891527d",
+    "original_wh": [
+      6221,
+      4146
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6221,
+      4146
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        344.6466369628906,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        344.2491760253906,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.955851674079895,
+        0.023152507841587067,
+        -0.2929360568523407,
+        0.14787021279335022
+      ],
+      [
+        0.07691579312086105,
+        0.9424216151237488,
+        0.32546189427375793,
+        0.022679535672068596
+      ],
+      [
+        0.28360456228256226,
+        -0.3336246907711029,
+        0.8990345001220703,
+        0.07990354299545288
+      ]
+    ],
+    "center": [
+      -0.16574741425495543,
+      0.0018605439238107424,
+      -0.03590084941437949
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-office-SG-MV0-20261127-001/cache/office_DSC_0230/prediction.npz",
+    "prediction_sha256": "a1cf8f33e0f4eda1250bd9cc6a616a61a94d79afe93ac1644e8ca28c9620e98a",
+    "frame_metadata_sha256": "dcb2fd9123fa18f207b9b10af3d3c824619e26113d364c35b476c397d619c7d9"
+  }
+]

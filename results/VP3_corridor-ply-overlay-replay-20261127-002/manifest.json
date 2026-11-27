@@ -1,0 +1,24 @@
+{
+  "ply_sha256": "f38e1043e0aa45ce1ecc1e0435fbc52961147124277a7c5ffb9850586334db09",
+  "source_sha256": "90104ed9673d7b430f5cefd951e3f40f858f1f15506745c0cc5f1ca007c41ee9",
+  "path_sha256": "2691eed137943af9ae192f7d4c822337db7b83e3630e7cc396e38ebf43cb77b0",
+  "source_samples": [
+    259584,
+    259584,
+    259584,
+    259584,
+    259584
+  ],
+  "vertices": 1297920,
+  "roi_xyxy": [
+    16,
+    68,
+    156,
+    208
+  ],
+  "roi_pixels": 19600,
+  "roi_multiple_source_pixels": 15941,
+  "renderer": "CPU nearest-point z-buffer; RGB and world XYZ reloaded from a single binary PLY",
+  "target": "delivery_DSC_0700",
+  "code_sha256": "67d94e081750f302c2be9c2a5526562a9a94e8bc381b0c4002cdb7d28c709cf4"
+}

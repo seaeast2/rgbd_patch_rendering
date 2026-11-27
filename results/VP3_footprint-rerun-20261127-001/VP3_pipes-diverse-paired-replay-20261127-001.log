@@ -1,0 +1,47 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP3_evaluation.selection_granularity", "--point", "results/VP2_pipes-diverse-replay-20261127-001", "--b3", "results/VP5_pipes-diverse-B3-replay-20261127-001", "--b4", "results/VP5_pipes-diverse-B4-replay-20261127-001", "--path", "results/VP0_pipes-diverse-aligned-20261127-001/camera_path.json", "--reference", "results/VP0_pipes-diverse-aligned-20261127-001/manifest.json", "--out", "results/VP3_pipes-diverse-paired-replay-20261127-001"]
+{
+  "frames": 3,
+  "frames_with_changed_selection": 3,
+  "total_fallback_replacements": 5428,
+  "total_new_pieces": 48,
+  "total_cross_camera_switches": 5428,
+  "selection_parity_point_and_gaussian": "exact",
+  "point": {
+    "B3_B4_rgb_difference_on_common": 3.6680166386657014,
+    "B3_only_fraction": 0.02450202375082183,
+    "B4_only_fraction": 0.03189975756081525,
+    "common_fraction": 0.7440995336127548,
+    "common_mae_B3": 18.829605673692466,
+    "common_mae_B4": 17.84766738150259,
+    "coverage_B3": 0.7686015573635765,
+    "coverage_B4": 0.7759992911735699,
+    "different_rgb_pixels": 69703.0,
+    "full_mae_B3": 73.2418463558788,
+    "full_mae_B4": 70.67164985344073,
+    "reference_rgb_edge_mae_B3": 30.244114180750262,
+    "reference_rgb_edge_mae_B4": 29.406251228980647,
+    "source_changed_mae_B3": 20.615349597025922,
+    "source_changed_mae_B4": 14.760553307623658,
+    "source_changed_pixels": 54195.333333333336,
+    "frames_with_different_rgb": 3
+  },
+  "gaussian": {
+    "B3_B4_rgb_difference_on_common": 3.0615543230706703,
+    "B3_only_fraction": 6.420529257067718e-05,
+    "B4_only_fraction": 0.0003184582511505588,
+    "common_fraction": 0.9736925234220907,
+    "common_mae_B3": 19.44234422985471,
+    "common_mae_B4": 18.7213290365812,
+    "coverage_B3": 0.9737567287146615,
+    "coverage_B4": 0.9740109816732413,
+    "different_rgb_pixels": 88786.66666666667,
+    "full_mae_B3": 25.600417077580534,
+    "full_mae_B4": 24.836916844729345,
+    "reference_rgb_edge_mae_B3": 29.840656971103083,
+    "reference_rgb_edge_mae_B4": 29.332305619282455,
+    "source_changed_mae_B3": 18.087016663508706,
+    "source_changed_mae_B4": 13.51574274693167,
+    "source_changed_pixels": 66517.0,
+    "frames_with_different_rgb": 3
+  }
+}

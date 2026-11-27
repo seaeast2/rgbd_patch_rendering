@@ -1,0 +1,23 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP2_render.render_controls", "--path", "results/VP0_kitti-20261127-001/camera_path.json", "--manifest", "results/VP0_kitti-20261127-001/manifest.json", "--frozen-voxel", "results/VP2_corridor-baselines-20261127-001/manifest.json", "--out", "results/VP2_kitti-controls-replay-20261127-001"]
+{
+  "B0": {
+    "coverage": 0.7572948117954912,
+    "collided_pixels": 24267.9375,
+    "mixed_pixels": 0.0
+  },
+  "B1": {
+    "coverage": 0.8944525431511675,
+    "collided_pixels": 164861.625,
+    "mixed_pixels": 0.0
+  },
+  "B2": {
+    "coverage": 0.8392497924214976,
+    "collided_pixels": 151381.29166666666,
+    "mixed_pixels": 0.0
+  },
+  "B5": {
+    "coverage": 0.8730236010466988,
+    "collided_pixels": 135674.64583333334,
+    "mixed_pixels": 89144.6875
+  }
+}

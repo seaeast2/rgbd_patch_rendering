@@ -1,0 +1,327 @@
+[
+  {
+    "id": "office_DSC_0219",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/office/images/dslr_images_undistorted/DSC_0219.JPG",
+    "rgb_sha256": "7a409e5321a9c2ab2ba68be759871069d5aaf213d4b5c8769096036953ec5978",
+    "original_wh": [
+      6221,
+      4146
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6221,
+      4146
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        345.7532958984375,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        346.12286376953125,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        1.0,
+        2.1190896859479835e-06,
+        8.853845065459609e-05,
+        1.2742355465888977e-05
+      ],
+      [
+        -2.150005229850649e-06,
+        0.9999999403953552,
+        0.00034917998709715903,
+        6.402470171451569e-05
+      ],
+      [
+        -8.853770850691944e-05,
+        -0.00034918016172014177,
+        0.9999999403953552,
+        0.00027884356677532196
+      ]
+    ],
+    "center": [
+      -1.2717529642011268e-05,
+      -6.39273582587989e-05,
+      -0.00027886703448787943
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_office-diverse-inference-20261127-001/cache/office_DSC_0219/prediction.npz",
+    "prediction_sha256": "393cfce493f26cb7d2af24df5b060085ea8522dfdab1b18559e0d92a3ceefb9f",
+    "frame_metadata_sha256": "ead42bd2e6efc27fa37f19ca03cadd19ca2c3634265a9af62620803c9dadf797"
+  },
+  {
+    "id": "office_DSC_0229",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/office/images/dslr_images_undistorted/DSC_0229.JPG",
+    "rgb_sha256": "70d0442c3d00c79e073721dcfa0bcce7e2960116ad8f244c58aa4c80fa9e1cd9",
+    "original_wh": [
+      6221,
+      4146
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6221,
+      4146
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        345.6430358886719,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        345.98974609375,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.994882345199585,
+        -0.002507243538275361,
+        0.10100919753313065,
+        0.16189825534820557
+      ],
+      [
+        0.002090606838464737,
+        0.999988853931427,
+        0.004230387508869171,
+        -0.004082025960087776
+      ],
+      [
+        -0.10101868957281113,
+        -0.003997568041086197,
+        0.994876503944397,
+        0.11010675132274628
+      ]
+    ],
+    "center": [
+      -0.14993834232141384,
+      0.004928058046321987,
+      -0.12587856411975262
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_office-diverse-inference-20261127-001/cache/office_DSC_0229/prediction.npz",
+    "prediction_sha256": "4f17e1aaadb41bceddad4ecbda14b5a0163da84eb804202c850e82cb3ed87446",
+    "frame_metadata_sha256": "ac24e77666f47cb10755fe3a478fea53ae4fc35cb9d141b5acb9e793e2959e74"
+  },
+  {
+    "id": "office_DSC_0242",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/office/images/dslr_images_undistorted/DSC_0242.JPG",
+    "rgb_sha256": "db1423fdaa66c06d416ac075c6a3d07b5273af5bc63b43b8d662266526913dc5",
+    "original_wh": [
+      6221,
+      4146
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6221,
+      4146
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        347.3342590332031,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        346.7301330566406,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.9460691809654236,
+        -0.07260915637016296,
+        -0.3157230019569397,
+        0.1947179138660431
+      ],
+      [
+        -0.10035248845815659,
+        0.8609427809715271,
+        -0.49870526790618896,
+        -0.028530927374958992
+      ],
+      [
+        0.30802997946739197,
+        0.5034933090209961,
+        0.8072249293327332,
+        0.026573438197374344
+      ]
+    ],
+    "center": [
+      -0.1952651824729546,
+      0.02532225108380437,
+      0.025797658749435737
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_office-diverse-inference-20261127-001/cache/office_DSC_0242/prediction.npz",
+    "prediction_sha256": "f5a85b81c9f989fc62bc74c7f80ed29a9020b0aaeb5d7d92b76a22103a4fcb0d",
+    "frame_metadata_sha256": "7857e6f1bee90358ef64eb7284fcc40a4e644c3e14905a313c1c8130233e70ef"
+  },
+  {
+    "id": "office_DSC_0251",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/office/images/dslr_images_undistorted/DSC_0251.JPG",
+    "rgb_sha256": "5b066642cefef327356df2cc181d43f27f4e85c2b7c466d30c0e93c2113e9216",
+    "original_wh": [
+      6221,
+      4146
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6221,
+      4146
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        345.9262390136719,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        346.2696838378906,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.9914871454238892,
+        -0.026140660047531128,
+        -0.12755371630191803,
+        0.025100789964199066
+      ],
+      [
+        -0.005805697292089462,
+        0.9697892069816589,
+        -0.24387530982494354,
+        0.03521440178155899
+      ],
+      [
+        0.13007527589797974,
+        0.24253977835178375,
+        0.961381733417511,
+        -0.17105203866958618
+      ]
+    ],
+    "center": [
+      -0.0024330253095642684,
+      0.007992527984849174,
+      0.1762359276275911
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_office-diverse-inference-20261127-001/cache/office_DSC_0251/prediction.npz",
+    "prediction_sha256": "193ea6024448c1eea91700e323c9a03b13049f03184e7e1756e112092fb77b13",
+    "frame_metadata_sha256": "73d886d6615a7933bf4e9c72d216f850e75e9b593356a814321ae4b1e737f61c"
+  },
+  {
+    "id": "office_DSC_0252",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/office/images/dslr_images_undistorted/DSC_0252.JPG",
+    "rgb_sha256": "7c7a1cb1cf941e374ca00101e9501a06fc9b252d340c17f582d927fe87e1a1f5",
+    "original_wh": [
+      6221,
+      4146
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6221,
+      4146
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        346.5955810546875,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        346.76727294921875,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.9685052037239075,
+        -0.023100266233086586,
+        -0.24791936576366425,
+        -0.09636344015598297
+      ],
+      [
+        -0.03763282671570778,
+        0.9706687331199646,
+        -0.23745739459991455,
+        0.035652197897434235
+      ],
+      [
+        0.24613291025161743,
+        0.23930864036083221,
+        0.9392284154891968,
+        -0.17457106709480286
+      ]
+    ],
+    "center": [
+      0.1376378710150893,
+      0.00494386982401282,
+      0.14853762179591912
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_office-diverse-inference-20261127-001/cache/office_DSC_0252/prediction.npz",
+    "prediction_sha256": "ce64331370e01a6ef568aec5c05aa3f62c7eca50d5f05015e188d6bece572ab9",
+    "frame_metadata_sha256": "5b73e58974a196f990c04384f959eb2ec6b47d66d34bf6519c84c116c6f2b296"
+  }
+]

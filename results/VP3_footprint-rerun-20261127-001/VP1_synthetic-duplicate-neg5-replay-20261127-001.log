@@ -1,0 +1,23 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP1_patches.build_patches", "--manifest", "results/VP0_synthetic-duplicate-neg5-20261127-001/manifest.json", "--intersection", "footprint", "--out", "results/VP1_synthetic-duplicate-neg5-replay-20261127-001"]
+{
+  "points": 38400,
+  "observations": 8,
+  "pieces": 6,
+  "shared_pieces": 2,
+  "parents": 3,
+  "valid_normals": 8,
+  "multi_view_conflicts": null,
+  "matches": {
+    "v1_projected_to_v0": {
+      "overlap_pixels": 15992,
+      "assigned_existing_samples": 15992
+    }
+  },
+  "piece_size_quantiles": [
+    432.0,
+    1420.0,
+    16956.0,
+    29329.200000000004,
+    30704.0
+  ]
+}

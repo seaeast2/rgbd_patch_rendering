@@ -1,0 +1,37 @@
+{
+  "stage": "VP4",
+  "status": "passed",
+  "verified_frames": 60,
+  "pieces": 3455,
+  "observations": 5540,
+  "points": 778752,
+  "grid_hw": [
+    416,
+    624
+  ],
+  "scene_sha256": "a6fd582b87dbbba8a2c162820c9baa2506c04db20fc6cd7f76a7b9cd2863176b",
+  "path_sha256": "7916870d1b7f355319255a83a3adbd11a2c94582556488de4aa130ed1200724e",
+  "patch_manifest_sha256": "a027f273d5453ffe64a180bab1afec5ed9b9d87a3764aba00ed6f0bb94301453",
+  "binary_sha256": "ae50c4bcec1d2f5a47af3fff50a54de94b065f35de798ac4c6ce9c18aee38b75",
+  "code_sha256": {
+    "benchmark_bvh.py": "b889bbb8c1c4146e8c056cf3f5fadc7f6561f25dc55c56bf484fe6fb0fcc55d3",
+    "main.cpp": "73876609f01105015b5c889a24dcd05be4f880eae559722b5f2ddf0724dc640d"
+  },
+  "timing_scope": "includes X11 XPutImage and XSync",
+  "order": [
+    "linear",
+    "bvh",
+    "bvh",
+    "linear"
+  ],
+  "warmup_laps_per_run": 1,
+  "timed_laps_per_run": 5,
+  "environment": {
+    "execution_context": "X11 window benchmark",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "904a80c7bad26e66573adbe6bf7d305add027613",
+    "display": ":0"
+  }
+}

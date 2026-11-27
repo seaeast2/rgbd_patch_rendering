@@ -1,0 +1,327 @@
+[
+  {
+    "id": "meadow_DSC_6536",
+    "scene": "meadow",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6536.JPG",
+    "rgb_sha256": "067a6982f98c76f921e8254c35146777a01a2943b2468c94887d51bd33fbc4a0",
+    "original_wh": [
+      6201,
+      4135
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6201,
+      4135
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        345.2566223144531,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        344.14056396484375,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.9999998211860657,
+        0.000572363322135061,
+        -3.264376209699549e-05,
+        -4.344247281551361e-05
+      ],
+      [
+        -0.0005723568610846996,
+        0.9999998211860657,
+        0.00019953621085733175,
+        5.512498319149017e-05
+      ],
+      [
+        3.275796552770771e-05,
+        -0.00019951749709434807,
+        1.0,
+        -0.00011361390352249146
+      ]
+    ],
+    "center": [
+      4.3477737970076016e-05,
+      -5.5122776417978526e-05,
+      0.00011360148596647435
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_meadow-diverse-inference-20261127-001/cache/meadow_DSC_6536/prediction.npz",
+    "prediction_sha256": "82b10e2de9c2cae62df914b8318dfb8899b4c708f5694d3122389aeff84d7063",
+    "frame_metadata_sha256": "bac7812529f0775730f1c4b8396187f6b4b2f64d1f8f3d8612e970089ddb5f7e"
+  },
+  {
+    "id": "meadow_DSC_6538",
+    "scene": "meadow",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6538.JPG",
+    "rgb_sha256": "ae744eb800306129f9ea7ae400c57cf33c555d7919dfe7d35792ca4a2e05e2d6",
+    "original_wh": [
+      6201,
+      4135
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6201,
+      4135
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        342.5005798339844,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        341.44952392578125,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.8214481472969055,
+        -0.021369168534874916,
+        0.5698827505111694,
+        -0.4359651207923889
+      ],
+      [
+        0.005489264149218798,
+        0.9995477199554443,
+        0.02956811897456646,
+        0.00603826716542244
+      ],
+      [
+        -0.5702568292617798,
+        -0.021160440519452095,
+        0.8211939334869385,
+        0.1498429924249649
+      ]
+    ],
+    "center": [
+      0.4435385848648623,
+      -0.012181004590754302,
+      0.12522030560724293
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_meadow-diverse-inference-20261127-001/cache/meadow_DSC_6538/prediction.npz",
+    "prediction_sha256": "61b580d3ca7a43954d89fff1767a389cda47e5304c2ae38d5208b5a2f2412f4e",
+    "frame_metadata_sha256": "86b416c305c60fc6392dbc52c14b6ad31c53769b7f6bae2c43912fa59be02cc2"
+  },
+  {
+    "id": "meadow_DSC_6539",
+    "scene": "meadow",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6539.JPG",
+    "rgb_sha256": "9c162664283b6c6d1c415806234b114d337cda178e6c19854189273daa72675a",
+    "original_wh": [
+      6201,
+      4135
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6201,
+      4135
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        345.3298034667969,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        343.75933837890625,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.7212823629379272,
+        -0.001621311530470848,
+        0.6926392316818237,
+        0.2703654170036316
+      ],
+      [
+        0.06220926344394684,
+        0.9961073994636536,
+        -0.06245017051696777,
+        0.02302641235291958
+      ],
+      [
+        -0.6898418068885803,
+        0.08813277631998062,
+        0.7185755372047424,
+        -0.3637816607952118
+      ]
+    ],
+    "center": [
+      -0.4473940611812067,
+      0.009562654580359542,
+      0.07557691100225528
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_meadow-diverse-inference-20261127-001/cache/meadow_DSC_6539/prediction.npz",
+    "prediction_sha256": "617c26ac1c9ef8e5de5b4c566ef3fe1d1c923d7fed801cf7a3dac732c0b7383b",
+    "frame_metadata_sha256": "2678382aacb7bf5a8486f17bae5ea545e9263b6ff1f3405dcf88f41589272f9d"
+  },
+  {
+    "id": "meadow_DSC_6540",
+    "scene": "meadow",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6540.JPG",
+    "rgb_sha256": "ac50be617855e9ca5f5bb059a80f2690bfbe53593d974c3d008a5e5ed6f7b4aa",
+    "original_wh": [
+      6201,
+      4135
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6201,
+      4135
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        341.37396240234375,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        340.1473388671875,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.4581824541091919,
+        0.048084650188684464,
+        0.8875566124916077,
+        -0.3484954237937927
+      ],
+      [
+        0.07032575458288193,
+        0.9934443831443787,
+        -0.09012545645236969,
+        -0.018889298662543297
+      ],
+      [
+        -0.8860717415809631,
+        0.10371199250221252,
+        0.45179712772369385,
+        -0.49161314964294434
+      ]
+    ],
+    "center": [
+      -0.27460162698657875,
+      0.08650892749308026,
+      0.5297164201070997
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_meadow-diverse-inference-20261127-001/cache/meadow_DSC_6540/prediction.npz",
+    "prediction_sha256": "6830d76d68df753f32a20955d55ad9f952f4b1c6ccd4b27d10ca7a5d0f6330c1",
+    "frame_metadata_sha256": "afefcb0a811b3048b25f51164431b53ee82d4969e9ae75de3942a9a1d6a63f8e"
+  },
+  {
+    "id": "meadow_DSC_6547",
+    "scene": "meadow",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6547.JPG",
+    "rgb_sha256": "c87c177a0fa585a86df8dea2798d164b6880c5840c5ef4f34aab36d2caff8c7a",
+    "original_wh": [
+      6201,
+      4135
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6201,
+      4135
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        346.006103515625,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        344.78216552734375,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.727875828742981,
+        -0.04085905849933624,
+        0.6844905018806458,
+        -0.8967351913452148
+      ],
+      [
+        0.06994570791721344,
+        0.9974403977394104,
+        -0.014839223586022854,
+        -0.04983004927635193
+      ],
+      [
+        -0.6821322441101074,
+        0.058678288012742996,
+        0.7288706302642822,
+        0.6213255524635315
+      ]
+    ],
+    "center": [
+      1.080023462060479,
+      -0.023395571189140485,
+      0.16020133491201116
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_meadow-diverse-inference-20261127-001/cache/meadow_DSC_6547/prediction.npz",
+    "prediction_sha256": "e44e279e4dae395d46a01c532de418103bf53c7c3164f3a8a903f5379b8d902c",
+    "frame_metadata_sha256": "d26e985e28c4d008a04cd781fbfc73ec96387a11f5932bbbce0c5cd80ad4c793"
+  }
+]

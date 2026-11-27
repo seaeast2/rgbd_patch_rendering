@@ -1,0 +1,36 @@
+{
+  "stage": "VP2",
+  "status": "passed",
+  "methods": [
+    "B3",
+    "B4"
+  ],
+  "camera_path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6",
+  "patch_manifest_sha256": "a84581c90c76dd2110bef585075f60970f913df5aaba87ede00617c343c8f1a8",
+  "alternate_path_manifest_sha256": null,
+  "patch_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP1_corridor-replay-20261127-001/manifest.json",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "904a80c7bad26e66573adbe6bf7d305add027613"
+  },
+  "normal_checks": true,
+  "rank": "B3 distance; B4 configurable; ties by frame/local patch",
+  "B4_score": "distance",
+  "B4_hysteresis": 0.05,
+  "B4_combined_weights": [
+    1.0,
+    1.0
+  ],
+  "baseline_world_units": 0.08784388275533557,
+  "reverse": true,
+  "depth_tie": "source frame, source pixel",
+  "footprint": "nearest",
+  "code_sha256": {
+    "render_patches.py": "b52371b03198c493bfc3e5e6eb4df9b74c16738ef6e56f6cfc82faa49d28199d",
+    "freeze_manifest.py": "02b91743e49860625f459e8627f4adf94c91e7c7db106fb1089fd81d9d8b2805",
+    "render.py": "b06b39bf50ba5ef7e9b88bd859135e281a5622a920a6c70321546f21aa6b7942"
+  }
+}

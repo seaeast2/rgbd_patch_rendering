@@ -1,0 +1,70 @@
+{
+  "target": "delivery_DSC_0702",
+  "status": "passed",
+  "render_sha256": "0bd3fae720ba577d9373d4e24ce3b3f4216a5e9c41e48868479719bc16aac335",
+  "patch_manifest_sha256": "a84581c90c76dd2110bef585075f60970f913df5aaba87ede00617c343c8f1a8",
+  "code_sha256": "c31862592cb1aa41f35e526c6944ca84d6d0cceea9713e1b052c6dc671d44874",
+  "selected_points_per_view": [
+    17858,
+    259584
+  ],
+  "competing_pixels": 15896,
+  "relative_depth_denominator": "minimum camera Z",
+  "near_ties_percent": {
+    "1": 8964,
+    "3": 11091,
+    "5": 11862,
+    "10": 13546
+  },
+  "confidence_comparison": {
+    "raw": {
+      "point": {
+        "first_higher": 8700,
+        "second_higher": 7196,
+        "ties": 0,
+        "first_median": 7.740599632263184,
+        "second_median": 7.667768478393555
+      },
+      "observation_median": {
+        "first_higher": 7824,
+        "second_higher": 8072,
+        "ties": 0,
+        "first_median": 7.1525421142578125,
+        "second_median": 7.666642189025879
+      }
+    },
+    "within_view_percentile": {
+      "point": {
+        "first_higher": 5485,
+        "second_higher": 10410,
+        "ties": 1,
+        "first_median": 0.2253971739398422,
+        "second_median": 0.26132966592702167
+      },
+      "observation_median": {
+        "first_higher": 6418,
+        "second_higher": 9478,
+        "ties": 0,
+        "first_median": 0.21047329573471402,
+        "second_median": 0.2612834381163708
+      }
+    }
+  },
+  "distinct_original_patch_pairs": 194,
+  "original_patch_confidence": {
+    "raw": {
+      "first_higher": 99,
+      "second_higher": 95,
+      "ties": 0,
+      "first_median": 19.556708335876465,
+      "second_median": 19.838680267333984
+    },
+    "within_view_percentile": {
+      "first_higher": 88,
+      "second_higher": 106,
+      "ties": 0,
+      "first_median": 0.4232290896203156,
+      "second_median": 0.438364845290927
+    }
+  }
+}

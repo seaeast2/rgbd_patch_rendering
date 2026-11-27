@@ -1,0 +1,16 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "reference_kind": "none",
+  "metric_scope": "mean over central frames with 0.1 <= path alpha <= 0.9; source-change MAE conditional",
+  "rgb_mae": "8-bit channel average; common mask per backend; full-raster missing pixels penalized 255",
+  "reference_rgb_edge_band": "top 10% GT luminance gradients dilated by 2 pixels; common-valid only",
+  "coverage": "point winner or Gaussian alpha >= 0.5",
+  "camera_path_sha256": "0a4efa7013921be93fcdbdaac5f01d2e7fb61176f6938ef6f42e4ad76fded3f7",
+  "inputs": {
+    "results/VP2_corridor-forward-replay-20261127-001/manifest.json": "56278b6ed5d01bddf0dfad4695c6a90f204f700dd4e2dd96619762dcb9af4bff",
+    "results/VP5_corridor-forward-B3-replay-20261127-001/manifest.json": "7412033051e82dd0d1abaea21ff79935dbc61cee862ae6db0a75d5742806ff26",
+    "results/VP5_corridor-forward-B4-replay-20261127-001/manifest.json": "8344fdb79c6bdf8156795dd10239431cdd37ed9536d3a083d4711e598abbeb12"
+  },
+  "code_sha256": "b35b378bb3d1cfedfd5e5527058304d15a11c43a52d4b7ee3b2090c16c3a33ae"
+}

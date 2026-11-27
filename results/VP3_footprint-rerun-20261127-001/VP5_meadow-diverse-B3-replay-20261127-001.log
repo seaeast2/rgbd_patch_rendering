@@ -1,0 +1,13 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP5_gaussian_render.render_gaussians", "--method", "B3", "--patches", "results/VP1_meadow-diverse-replay-20261127-001", "--path", "results/VP0_meadow-diverse-aligned-20261127-001/camera_path.json", "--point-render", "results/VP2_meadow-diverse-replay-20261127-001", "--footprint", "source-pixel", "--scale", "1.5", "--out", "results/VP5_meadow-diverse-B3-replay-20261127-001"]
+{
+  "point_coverage": 0.5378849749342538,
+  "gaussian_coverage": 0.9890607022518081,
+  "submitted_points": 378362.3333333333,
+  "frames": 3,
+  "gpu_ms_p50_p95": [
+    2.003327965736389,
+    2.0913695454597474
+  ],
+  "peak_cuda_allocated_bytes": 224091648,
+  "observation_selection_identical": true
+}

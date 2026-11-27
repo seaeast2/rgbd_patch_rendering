@@ -1,0 +1,48 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP4_cpp_renderer.overhead_test", "--binary", "/tmp/rgbd-vp4-build/vp4_renderer", "--patches", "results/VP1_corridor-replay-20261127-001", "--path", "results/VP0_corridor-20261127-001/camera_path.json", "--out", "results/VP4_overhead-replay-20261127-001"]
+[
+  {
+    "frame": 0,
+    "pitch_degrees": null,
+    "coverage": 1.0,
+    "visible_common_pieces": 1576,
+    "visible_pieces_also_seen_from_0702": 1576,
+    "coverage_normals_off": 1.0,
+    "coverage_all_input_samples_before_patch_selection": 1.0
+  },
+  {
+    "frame": 1,
+    "pitch_degrees": 30,
+    "coverage": 0.632843318540434,
+    "visible_common_pieces": 959,
+    "visible_pieces_also_seen_from_0702": 891,
+    "coverage_normals_off": 0.6329473311143984,
+    "coverage_all_input_samples_before_patch_selection": 0.7359390409270217
+  },
+  {
+    "frame": 2,
+    "pitch_degrees": 55,
+    "coverage": 0.3350630239151874,
+    "visible_common_pieces": 567,
+    "visible_pieces_also_seen_from_0702": 534,
+    "coverage_normals_off": 0.3351131040433925,
+    "coverage_all_input_samples_before_patch_selection": 0.38929980276134124
+  },
+  {
+    "frame": 3,
+    "pitch_degrees": 80,
+    "coverage": 0.0897397374260355,
+    "visible_common_pieces": 105,
+    "visible_pieces_also_seen_from_0702": 99,
+    "coverage_normals_off": 0.0897397374260355,
+    "coverage_all_input_samples_before_patch_selection": 0.09389638806706115
+  },
+  {
+    "frame": 4,
+    "pitch_degrees": 90,
+    "coverage": 0.0,
+    "visible_common_pieces": 0,
+    "visible_pieces_also_seen_from_0702": 0,
+    "coverage_normals_off": 0.0,
+    "coverage_all_input_samples_before_patch_selection": 0.0
+  }
+]

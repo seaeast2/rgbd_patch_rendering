@@ -1,0 +1,91 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP4_cpp_renderer.verify", "--binary", "/tmp/rgbd-vp4-build/vp4_renderer", "--patches", "results/VP1_corridor-replay-20261127-001", "--path", "results/VP0_corridor-20261127-001/camera_path.json", "--reference-b0", "results/VP2_b0-replay-20261127-001", "--reference-b4", "results/VP2_corridor-no-normals-replay-20261127-001/VP2_B4", "--no-normals", "--out", "results/VP4_parity-normals-off-replay-20261127-001"]
+{
+  "B0": {
+    "frames": 60,
+    "different_selection": 0,
+    "different_valid": 0,
+    "different_winners": 0,
+    "different_source_frame": 0,
+    "different_source_pixel": 0,
+    "different_rgb_pixels": 0,
+    "invalid_pattern_differences": 0,
+    "depth_outside_tolerance": 0,
+    "max_depth_abs_error": 0.0,
+    "max_depth_rel_error": 0.0,
+    "passed": true
+  },
+  "B4": {
+    "frames": 60,
+    "different_selection": 0,
+    "different_valid": 0,
+    "different_winners": 0,
+    "different_source_frame": 0,
+    "different_source_pixel": 0,
+    "different_rgb_pixels": 0,
+    "invalid_pattern_differences": 0,
+    "depth_outside_tolerance": 0,
+    "max_depth_abs_error": 0.0,
+    "max_depth_rel_error": 0.0,
+    "passed": true
+  }
+}
+{
+  "C++": {
+    "visibility_ms": [
+      2.532115,
+      2.624588
+    ],
+    "selection_ms": [
+      0.010520999999999999,
+      0.0124553
+    ],
+    "draw_ms": [
+      0.810917,
+      0.9973985000000001
+    ],
+    "presentation_ms": [
+      0.0,
+      0.0
+    ],
+    "total_ms": [
+      3.3567850000000004,
+      3.6224390000000004
+    ],
+    "submitted": [
+      305596.5,
+      308824.0
+    ],
+    "measured_frames": 300,
+    "throughput_fps": 295.33069181687085
+  },
+  "Python": {
+    "visibility_ms": [
+      32.176795531995595,
+      33.1751224497566
+    ],
+    "selection_ms": [
+      0.2972424845211208,
+      0.30847839661873877
+    ],
+    "draw_ms": [
+      42.812737985514104,
+      44.03590406582225
+    ],
+    "presentation_ms": [
+      0.0,
+      0.0
+    ],
+    "total_ms": [
+      75.40731952758506,
+      76.7555562837515
+    ],
+    "submitted": [
+      305596.5,
+      308824.0
+    ],
+    "measured_frames": 300,
+    "throughput_fps": 13.270483750314261
+  },
+  "warmup_paths": 1,
+  "timing_scope": "CPU render only, single thread, excludes I/O and screen presentation"
+}

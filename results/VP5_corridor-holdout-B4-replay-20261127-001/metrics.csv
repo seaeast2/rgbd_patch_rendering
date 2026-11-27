@@ -1,0 +1,2 @@
+frame,alpha_path,selected_observations,submitted_points,gaussian_coverage,point_coverage,point_gaussian_common_rgb_mae,gpu_ms,read_select_render_ms
+0,0.5,13225,362252,0.9979582716962525,0.893379407051282,7.456458839103607,2.414047956466675,13.958653958979994

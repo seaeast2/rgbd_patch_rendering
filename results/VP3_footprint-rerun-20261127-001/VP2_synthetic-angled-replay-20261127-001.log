@@ -1,0 +1,41 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP2_render.render_patches", "--patches", "results/VP1_synthetic-angled-replay-20261127-001", "--path", "results/VP0_synthetic-angled-20261127-001/camera_path.json", "--out", "results/VP2_synthetic-angled-replay-20261127-001"]
+{
+  "B3": {
+    "coverage": 0.9963476562499999,
+    "submitted_points": 21427.0,
+    "available_observations": 26.0,
+    "frustum_rejected": 0.0,
+    "backface_in_frustum": 0.0,
+    "unselected_pieces": 0.0,
+    "fallback_pieces": 7.5,
+    "fallback_points": 1903.5,
+    "continuous_pieces": 21.0,
+    "source_switch_pieces": 0.08333333333333333,
+    "collisions": 854.5416666666666,
+    "render_ms": 4.5795632649969775
+  },
+  "B4": {
+    "coverage": 0.9989127604166667,
+    "submitted_points": 21513.0,
+    "available_observations": 26.0,
+    "frustum_rejected": 0.0,
+    "backface_in_frustum": 0.0,
+    "unselected_pieces": 0.0,
+    "fallback_pieces": 0.0,
+    "fallback_points": 0.0,
+    "continuous_pieces": 21.0,
+    "source_switch_pieces": 0.10416666666666667,
+    "collisions": 875.0416666666666,
+    "render_ms": 4.702482034190325
+  },
+  "comparison": {
+    "different_piece_selections": 0.5,
+    "shared_coverage_fraction": 0.9963476562499999,
+    "changed_winner_on_shared": 706.0416666666666
+  },
+  "frame_count": 60,
+  "source_switches_full_path": {
+    "B3": 4,
+    "B4": 5
+  }
+}

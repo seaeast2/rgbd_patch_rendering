@@ -1,0 +1,56 @@
+{
+  "stage": "VP1",
+  "status": "passed",
+  "schema_version": 2,
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "904a80c7bad26e66573adbe6bf7d305add027613"
+  },
+  "vp0_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_pipes-diverse-aligned-20261127-001/manifest.json",
+  "vp0_manifest_sha256": "25346493130d2771643f4ac38aa3e6df03c3e09c585f8cfef0095935ba8537b5",
+  "labels": {
+    "policy": "RGB + log depth, frozen target-64 settings",
+    "parameters": [
+      1.0,
+      1000,
+      1.0
+    ],
+    "input_sha256": {
+      "../vggt_omega_adop/results/single_view_grouping/sg-comparison-20261126-001/config.json": "7552ceb953f6c7177a03f198bb97caa3713b56e916c2102f5df2ff8361c67deb",
+      "../vggt_omega_adop/results/single_view_grouping/sg-comparison-20261126-001/graph.so": "799e4ea27efe5e6807752a4f136645850e81b6f3a0427e039a092324e9bbd3ed",
+      "../vggt_omega_adop/experiments/single_view_grouping/grouping.py": "7e7c7ecaf9c6afaeaee821117e19c09e2fb6ce2e6927be9e794760c17eb2ebdb"
+    }
+  },
+  "anchor_order": [
+    "pipes_DSC_0635",
+    "pipes_DSC_0636",
+    "pipes_DSC_0638",
+    "pipes_DSC_0642",
+    "pipes_DSC_0643"
+  ],
+  "intersection": "footprint",
+  "depth_threshold": 0.05,
+  "coordinate_convention": "world, camera-Z",
+  "relation_candidate_status": {
+    "0": "accepted",
+    "1": "failed_reciprocal_visibility",
+    "2": "failed_depth_agreement",
+    "3": "failed_round_trip"
+  },
+  "code_sha256": {
+    "build_patches.py": "d8493fed1269f478ed150f9dff5499ba4e3eb5648534c89d485eb1dea2b5ec93",
+    "correspondence.py": "937033930c5a4875b3fe962056c1be0baa635b90f69dfe9900b345b7dc0e151f",
+    "freeze_manifest.py": "02b91743e49860625f459e8627f4adf94c91e7c7db106fb1089fd81d9d8b2805",
+    "footprint_projection.py": "a0ec44b9190aa064338011c1048334f50bcbd41fcc40da74da72b2244df0420a"
+  },
+  "intersection_rule": "triangulate adjacent same-patch source pixels with compatible depth; project and depth-test whole native support before intersecting native anchor labels",
+  "output_sha256": {
+    "relations.npz": "0da37391cbf961909a55581eb2e288b51b0a18323a518fd48f9a69b17bbc91ea",
+    "pieces.npz": "60a8eb72de1d4249eab410c8cd18d5bdfb9301c6d619b616d6afa86437e2c55b",
+    "observations.npz": "7e0195cb911dce69f89e2f0c7389e78af0e99b0dd9854fc6eba11eb27fe9dc9e",
+    "points.npz": "2361f9ed9250793e40d7c15876d3008ca8851063fa5b95c347a49e8350ca92c3"
+  }
+}

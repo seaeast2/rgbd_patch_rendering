@@ -1,0 +1,50 @@
+{
+  "stage": "VP3",
+  "revision": "004",
+  "kind": "footprint rerun and merged pointmap figure",
+  "previous_revision": "VP3_thesis-draft-20261127-003",
+  "editable_manuscript": "docs/VP3_thesis-draft-20261127-004/thesis_draft.md",
+  "manuscript_sha256": "0d7a28350ae693c4d5708bec97c06d926ad7eefbabffbcab28307092b9e36573",
+  "outputs_sha256": {
+    "thesis_draft.pdf": "81cceb4844db4d09d2c8d9bc3dfaf6491030835736b70aa6819398d488429b57",
+    "thesis_draft.docx": "1e77695b42350ece7c19301c33c17158d637b4d4007eeeee99a4a082eef2b73d"
+  },
+  "sources_sha256": {
+    "results/VP3_eth3d-13-replay-20261127-001/per_target.csv": "67684bdc90a592da2719f1cbb01b41e51f01306ad4ea1be007594c93815d4c1c",
+    "results/VP3_eth3d-13-replay-20261127-001/summary.json": "f94e0837ce662f73d3e5090e4985b6ca4cb3d8a3ddc5da668370a8da8b7fc2a1",
+    "results/VP3_footprint-rerun-20261127-001/summary.json": "85ed8c7606c76d48fc31d5c5c74394421610bc92aa6051ebeeb1a787d393d040",
+    "results/VP3_corridor-ply-overlay-replay-20261127-002/manifest.json": "dd1a4e3c9bf874bbdb6c136d04f7316753391b928ff0b72f930213d522f758ba",
+    "results/VP3_corridor-floor-near-color-replay-20261127-001/manifest.json": "ea50bf831a81e5e2880d481d0219ceb8298c1bd6b31295198e281b57fbadbcdd",
+    "results/VP3_office-diverse-paired-replay-20261127-001/gaussian.csv": "d453f2432e777bcd8f46e24402f5a993370228bda79273e52ce372c16b6c8602",
+    "results/VP3_corridor-floor-near-replay-20261127-001/manifest.json": "7d183690ea2061c87c0e995af0df749d856a6806c7405a31113517655112e865",
+    "results/VP3_corridor-floor-wide-replay-20261127-001/manifest.json": "c4821183208f9641921e42510c11d998b8b466af9963f398bceb680aefb06349",
+    "results/VP4_overhead-replay-20261127-001/manifest.json": "fcb5624bd239fadcab0f7e9c0b6c1c44c7402d9df427cf97858ccf2f4496b933",
+    "results/VP4_partition-time-replay-20261127-001/summary.json": "04cdf99a0c1c396763b5d0174e6eb2aa7c0aad9f6a52a84c9bf0054681b5bf80"
+  },
+  "derived_figures_sha256": {
+    "corridor_pointmaps_ply.png": "771ac268f33814affaafcb4af67021df0c621128a74eeebb7909b5355bb49e31",
+    "figure_5-1.png": "948ecdec9d8bd2c98ef2ddee93d7e52c064a466e3a6e4909bed1664861b1dc80",
+    "figure_5-2.png": "195519ad561a1842c718f48a5b3a61555604c597df43622a10820c6abeea2085",
+    "figure_5-4.png": "757dcd8b791f643bd708a3652c3bf881efb9cf3bff391dbd458e44f7d81821c5",
+    "figure_5-5.png": "d22b98490a73781f2444ba0496ea9b08648d5d511f5f1e34d4370b384b7fac13",
+    "figure_6-1.png": "0d88a34c2cabb460b7de98a4b27e382fa2576dc68bdc6c2f71a5ccdb4e9e7b2e",
+    "holdout_effects.png": "718de2b2198a91d7bca700693277897abefa213d11c933d87694d8025fde32d0",
+    "office_views.png": "75ab294330951a258b0f320142fa3c248ae6495424456204309ebd11d55900b2",
+    "overhead_views.png": "87ded643738ca777b79122c5fe7cd2ef5bca72d2e136737bb1286e7302ce21af",
+    "selection_example.png": "5f6aff341e79d45c04df7bd28a9fb9a55dc93727c69287a46aa7a6736a0f73e8"
+  },
+  "verification": {
+    "a4_pdf_pages": 40,
+    "figures": 10,
+    "tables": 14,
+    "numbered_equations": 13,
+    "editable_word_equations_including_inline": 47,
+    "real_holdouts": 13,
+    "gaussian_threshold_met": [
+      "office_DSC_0250",
+      "pipes_DSC_0645",
+      "terrace_DSC_0285",
+      "meadow_DSC_6541"
+    ]
+  }
+}

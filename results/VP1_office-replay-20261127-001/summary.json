@@ -1,0 +1,30 @@
+{
+  "points": 778752,
+  "observations": 5540,
+  "pieces": 3455,
+  "shared_pieces": 1770,
+  "parents": 124,
+  "valid_normals": 517,
+  "multi_view_conflicts": null,
+  "matches": {
+    "v1_projected_to_v0": {
+      "overlap_pixels": 154954,
+      "assigned_existing_samples": 131047
+    },
+    "v2_projected_to_v0": {
+      "overlap_pixels": 142912,
+      "assigned_existing_samples": 126824
+    },
+    "v2_projected_to_v1": {
+      "overlap_pixels": 38725,
+      "assigned_existing_samples": 44833
+    }
+  },
+  "piece_size_quantiles": [
+    1.0,
+    5.0,
+    98.59999999999991,
+    5589.340000000005,
+    61202.0
+  ]
+}

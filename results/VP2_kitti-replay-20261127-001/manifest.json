@@ -1,0 +1,36 @@
+{
+  "stage": "VP2",
+  "status": "passed",
+  "methods": [
+    "B3",
+    "B4"
+  ],
+  "camera_path_sha256": "4611363e8ef95d507b92534042ed7da8cea521396777c400a8b37040303aa402",
+  "patch_manifest_sha256": "2bef6ecf7502266e8faf4caa28ddca026fd0b8d5cd067e871af0c12ad03f2e32",
+  "alternate_path_manifest_sha256": null,
+  "patch_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP1_kitti-replay-20261127-001/manifest.json",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "904a80c7bad26e66573adbe6bf7d305add027613"
+  },
+  "normal_checks": true,
+  "rank": "B3 distance; B4 configurable; ties by frame/local patch",
+  "B4_score": "distance",
+  "B4_hysteresis": 0.0,
+  "B4_combined_weights": [
+    1.0,
+    1.0
+  ],
+  "baseline_world_units": 0.22244899076385713,
+  "reverse": false,
+  "depth_tie": "source frame, source pixel",
+  "footprint": "nearest",
+  "code_sha256": {
+    "render_patches.py": "b52371b03198c493bfc3e5e6eb4df9b74c16738ef6e56f6cfc82faa49d28199d",
+    "freeze_manifest.py": "02b91743e49860625f459e8627f4adf94c91e7c7db106fb1089fd81d9d8b2805",
+    "render.py": "b06b39bf50ba5ef7e9b88bd859135e281a5622a920a6c70321546f21aa6b7942"
+  }
+}

@@ -1,0 +1,165 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP3_evaluation.evaluate_real", "--rendered", "results/VP2_pipes-diverse-replay-20261127-001", "--rendered", "results/VP2_pipes-diverse-controls-replay-20261127-001", "--references", "results/VP0_pipes-diverse-aligned-20261127-001/manifest.json", "--out", "results/VP3_pipes-diverse-six-replay-20261127-001"]
+[
+  {
+    "target": "pipes_DSC_0634",
+    "method": "B0",
+    "coverage": 0.4898375862919132,
+    "common_all_methods_fraction": 0.45049771942800787,
+    "common_mae": 12.239363673159914,
+    "common_psnr_db": 21.871368329563975,
+    "full_roi_mae_missing_penalty": 136.14277330908942
+  },
+  {
+    "target": "pipes_DSC_0634",
+    "method": "B1",
+    "coverage": 0.9141048754930966,
+    "common_all_methods_fraction": 0.45049771942800787,
+    "common_mae": 14.817596187283725,
+    "common_psnr_db": 20.517350780112004,
+    "full_roi_mae_missing_penalty": 36.420769384861934
+  },
+  {
+    "target": "pipes_DSC_0634",
+    "method": "B2",
+    "coverage": 0.885774932199211,
+    "common_all_methods_fraction": 0.45049771942800787,
+    "common_mae": 14.667769777610554,
+    "common_psnr_db": 20.524593334060608,
+    "full_roi_mae_missing_penalty": 43.07610253328402
+  },
+  {
+    "target": "pipes_DSC_0634",
+    "method": "B3",
+    "coverage": 0.8322123089250493,
+    "common_all_methods_fraction": 0.45049771942800787,
+    "common_mae": 14.800160193372212,
+    "common_psnr_db": 20.553310734642576,
+    "full_roi_mae_missing_penalty": 55.740290875657465
+  },
+  {
+    "target": "pipes_DSC_0634",
+    "method": "B4",
+    "coverage": 0.8272042961045365,
+    "common_all_methods_fraction": 0.45049771942800787,
+    "common_mae": 12.931498805675748,
+    "common_psnr_db": 21.33169488353807,
+    "full_roi_mae_missing_penalty": 56.180900980029584
+  },
+  {
+    "target": "pipes_DSC_0634",
+    "method": "B5",
+    "coverage": 0.8474674864398422,
+    "common_all_methods_fraction": 0.45049771942800787,
+    "common_mae": 11.7467833056843,
+    "common_psnr_db": 22.091825883737148,
+    "full_roi_mae_missing_penalty": 49.871924566485866
+  },
+  {
+    "target": "pipes_DSC_0644",
+    "method": "B0",
+    "coverage": 0.5815882334812623,
+    "common_all_methods_fraction": 0.5717994945759369,
+    "common_mae": 13.957335668889938,
+    "common_psnr_db": 21.006359985723225,
+    "full_roi_mae_missing_penalty": 114.758581679405
+  },
+  {
+    "target": "pipes_DSC_0644",
+    "method": "B1",
+    "coverage": 0.8477101824457594,
+    "common_all_methods_fraction": 0.5717994945759369,
+    "common_mae": 14.905367288733185,
+    "common_psnr_db": 20.212068353774715,
+    "full_roi_mae_missing_penalty": 53.03038451265615
+  },
+  {
+    "target": "pipes_DSC_0644",
+    "method": "B2",
+    "coverage": 0.8264222756410257,
+    "common_all_methods_fraction": 0.5717994945759369,
+    "common_mae": 15.091151833636507,
+    "common_psnr_db": 20.156966371536083,
+    "full_roi_mae_missing_penalty": 58.55438316691321
+  },
+  {
+    "target": "pipes_DSC_0644",
+    "method": "B3",
+    "coverage": 0.7588680350098619,
+    "common_all_methods_fraction": 0.5717994945759369,
+    "common_mae": 14.621156998809765,
+    "common_psnr_db": 20.550808778759446,
+    "full_roi_mae_missing_penalty": 74.91146860618015
+  },
+  {
+    "target": "pipes_DSC_0644",
+    "method": "B4",
+    "coverage": 0.762103981755424,
+    "common_all_methods_fraction": 0.5717994945759369,
+    "common_mae": 14.59828201845988,
+    "common_psnr_db": 20.56814078747044,
+    "full_roi_mae_missing_penalty": 73.91666923487837
+  },
+  {
+    "target": "pipes_DSC_0644",
+    "method": "B5",
+    "coverage": 0.7263159516765286,
+    "common_all_methods_fraction": 0.5717994945759369,
+    "common_mae": 12.844552987940443,
+    "common_psnr_db": 21.496935196202863,
+    "full_roi_mae_missing_penalty": 79.26876977523011
+  },
+  {
+    "target": "pipes_DSC_0645",
+    "method": "B0",
+    "coverage": 0.5470290927021696,
+    "common_all_methods_fraction": 0.4916096523668639,
+    "common_mae": 13.874833482219818,
+    "common_psnr_db": 21.781094142695558,
+    "full_roi_mae_missing_penalty": 122.85545719304734
+  },
+  {
+    "target": "pipes_DSC_0645",
+    "method": "B1",
+    "coverage": 0.8273815027120316,
+    "common_all_methods_fraction": 0.4916096523668639,
+    "common_mae": 16.565852231468856,
+    "common_psnr_db": 19.820282480077942,
+    "full_roi_mae_missing_penalty": 60.40374214127219
+  },
+  {
+    "target": "pipes_DSC_0645",
+    "method": "B2",
+    "coverage": 0.8105353180473372,
+    "common_all_methods_fraction": 0.4916096523668639,
+    "common_mae": 16.908194503215427,
+    "common_psnr_db": 19.70601082843276,
+    "full_roi_mae_missing_penalty": 64.71067169008876
+  },
+  {
+    "target": "pipes_DSC_0645",
+    "method": "B3",
+    "coverage": 0.7147243281558185,
+    "common_all_methods_fraction": 0.4916096523668639,
+    "common_mae": 18.107707618286394,
+    "common_psnr_db": 19.635845128273694,
+    "full_roi_mae_missing_penalty": 89.07377958579882
+  },
+  {
+    "target": "pipes_DSC_0645",
+    "method": "B4",
+    "coverage": 0.7386895956607495,
+    "common_all_methods_fraction": 0.4916096523668639,
+    "common_mae": 15.009204841684037,
+    "common_psnr_db": 20.83239193821754,
+    "full_roi_mae_missing_penalty": 81.9173793454142
+  },
+  {
+    "target": "pipes_DSC_0645",
+    "method": "B5",
+    "coverage": 0.6227849174063116,
+    "common_all_methods_fraction": 0.4916096523668639,
+    "common_mae": 17.750641256706423,
+    "common_psnr_db": 20.362223720806153,
+    "full_roi_mae_missing_penalty": 109.08721261711045
+  }
+]

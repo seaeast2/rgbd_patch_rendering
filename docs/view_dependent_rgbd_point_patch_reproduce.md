@@ -2,6 +2,34 @@
 
 실행 계획은 [논문 실행 계획](view_dependent_rgbd_point_patch_thesis_plan.md), 결과와 해석은 [논문용 실행 보고서](../results/VP3_thesis-report-20261127-001/report.md)에 있다. 아래 명령은 저장소 루트에서 실행한다. 동일 실행은 새 번호로 저장한다. 기존 `manifest.json`과 결과 파일을 실행 설정 및 참조 기준으로 사용한다.
 
+## 과분할 수정 후 논문 재실험
+
+[논문 005판](VP3_thesis-draft-20261127-005/thesis_draft.pdf)의 출발점은 동결된 VP0이다. 원본 RGB, 추론한 깊이와 자세, 홀드아웃 분리 및 경로는 그대로 쓰고 VP1부터 다시 계산했다. 주 비교는 양쪽 모두 같은 면적 투영 패치(깊이 임계값 5%)를 읽는다. 3% 민감도 실험과 점 대응 과분할 대조군은 별도 폴더에 저장한다. [실행별 입력·결과 검증 기록](../results/VP3_footprint-rerun-20261127-001/summary.json)
+
+아래 예의 실행 번호는 새 결과를 위한 것이다. 같은 번호로 이어서 실행하면 완료 표시가 있는 작업을 재사용한다. GPU 단계는 아래의 호스트 GPU 환경을 사용한다.
+
+```bash
+export REPLAY_TAG=20261127-902
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+export PYTHONPATH=.:../vggt_omega_adop/.venvs/sg-analysis
+py=../vggt_omega_adop/.venvs/w0-py311/bin/python
+"$py" -m experiments.VP3_evaluation.replay_footprint --workers 2 prepare
+"$py" -m experiments.VP3_evaluation.replay_footprint --workers 2 render
+"$py" -m experiments.VP3_evaluation.replay_footprint --workers 2 controls
+export PYTHONPATH=/tmp/rgbd-vp5-deps:$PYTHONPATH
+export TORCH_EXTENSIONS_DIR=/tmp/rgbd-vp5-torch TORCH_CUDA_ARCH_LIST=12.0
+"$py" -m experiments.VP3_evaluation.replay_footprint gpu
+"$py" -m experiments.VP3_evaluation.replay_footprint_checks 1 aggregate
+"$py" -m experiments.VP3_evaluation.replay_control_checks
+"$py" -m experiments.VP3_evaluation.replay_footprint_checks 1 floor-near floor-wide
+"$py" -m experiments.VP3_evaluation.ply_overlay \
+  --patches "results/VP1_corridor-holdout-replay-$REPLAY_TAG" \
+  --path results/VP0_corridor-holdout-aligned-20261127-001/camera_path.json \
+  --out "results/VP3_corridor-ply-overlay-replay-$REPLAY_TAG"
+```
+
+PLY는 복도의 입력 사진 다섯 장에서 얻은 모든 점의 XYZ와 RGB를 한 파일에 저장한다. 그림 1-1의 두 시점은 내보낸 PLY를 다시 읽어서 그린다. 확대 영역의 중복 촬영본 수는 보존한 원본 점 인덱스로 별도로 계산한다. [캡처와 확대 영역](VP3_thesis-draft-20261127-004/corridor_pointmaps_ply.png)
+
 ## Python 점 렌더러
 
 복도 개발 경로는 0701·0702를 사용한다. 이미 생성된 [VP0 경로](../results/VP0_corridor-20261127-001/camera_path.json)를 사용해도 된다. 아래의 Python은 NumPy, SciPy, Pillow가 필요하다. 실제 홀드아웃의 RGB+D 재분할은 참고 저장소의 기존 그래프 환경과 검증된 그래프 설정을 사용한다.
@@ -16,7 +44,7 @@ v1=results/VP1_corridor-20261127-901
 "$py" -m experiments.VP0_data.freeze_manifest --scene corridor \
   --joint-cache "$cache"-SG-MV0-20261127-001 --out "$v0"
 "$py" -m experiments.VP1_patches.build_patches --manifest "$v0/manifest.json" \
-  --grouping "$cache"-SG-MV1-20261127-001 --out "$v1"
+  --grouping "$cache"-SG-MV1-20261127-001 --intersection footprint --out "$v1"
 "$py" -m experiments.VP2_render.render_patches --patches "$v1" --path "$v0/camera_path.json" \
   --out results/VP2_corridor-B3B4-20261127-901
 "$py" -m experiments.VP2_render.render_controls --manifest "$v0/manifest.json" \
@@ -24,7 +52,7 @@ v1=results/VP1_corridor-20261127-901
   --out results/VP2_corridor-controls-20261127-901
 ```
 
-합성 장면은 `experiments.VP0_data.synthetic`으로 생성한다. `build_patches`에는 매니페스트만 전달한다. B0·B1·B2·B5와 B3·B4의 렌더 폴더를 `experiments.VP3_evaluation.evaluate`에 `--rendered`로 각각 전달하고, 합성 VP0 매니페스트를 `--references`로 전달한다. 실제 사진은 `evaluate_real`에 같은 방식으로 전달한다. `--footprint 2x2` 민감도 비교를 할 때는 두 렌더 명령 모두에 이 옵션을 적용한다.
+합성 장면은 `experiments.VP0_data.synthetic`으로 생성한다. `build_patches`에는 매니페스트와 `--intersection footprint`를 전달한다. B0·B1·B2·B5와 B3·B4의 렌더 폴더를 `experiments.VP3_evaluation.evaluate`에 `--rendered`로 각각 전달하고, 합성 VP0 매니페스트를 `--references`로 전달한다. 실제 사진은 `evaluate_real`에 같은 방식으로 전달한다. `--footprint 2x2` 민감도 비교를 할 때는 두 렌더 명령 모두에 이 옵션을 적용한다.
 
 `build_patches --intersection footprint`는 **원본 패치 영역을 투영한 뒤 상대 카메라의 원본 패치와 교차**하는 실험 모드다. 원본 이미지에서 같은 패치에 속하고 깊이가 비슷한 이웃 표본을 삼각형으로 이은 뒤 투영 면적을 구한다. 상대 카메라 깊이와 맞는 앞면 영역에서 원본 라벨을 교차한다. 삼각형은 교집합을 구하는 데 쓰며, 출력 관측에는 실제 입력 점만 저장한다. `--intersection point`는 기존 점 대응 기반 교차를 재현한다. 차이는 [복도 바닥 비교판](../results/VP3_corridor-floor-near-footprint-20261127-001/comparison.png)에서 확인할 수 있다.
 
@@ -64,7 +92,7 @@ B4 뷰어는 공통 조각의 AABB로 만든 BVH를 이용해 화면에 들어�
 
 X11 화면 표시를 포함해 따로 측정하려면 `--screen`을 추가하고 호스트 디스플레이에서 실행한다.
 
-## 호스트 GPU의 3DGS
+## 호스트 GPU의 3DGS 환경과 초기 실행 재현
 
 이 실행은 gsplat 1.5.3, Torch 2.15.0+cu132, CUDA 툴킷 13.5, RTX 5060의 `sm_120`을 사용했다. 별도 임시 패키지 경로에서 `gsplat==1.5.3`과 `rich==14.2.0`을 설치한다. 사용한 gsplat 휠 SHA-256은 `515a3773641f5e7f7717acab6276c0b1d6dbcad087b7968ca653337c3189a982`다.
 

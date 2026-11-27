@@ -1,0 +1,79 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP4_cpp_renderer.benchmark_intersection", "--binary", "/tmp/rgbd-vp4-build/vp4_renderer", "--point", "results/VP1_corridor-point-control-replay-20261127-001", "--footprint", "results/VP1_corridor-replay-20261127-001", "--path", "results/VP0_corridor-20261127-001/camera_path.json", "--out", "results/VP4_partition-time-replay-20261127-001"]
+{
+  "point": {
+    "points": 519168,
+    "pieces": 11311,
+    "observations": 12933,
+    "bvh_scene_sha256": "cd683c49d67868a43192205d906aed5faedf40df053763b6f02a977f57dd2c5f",
+    "endpoint_coverage": [
+      1.0,
+      1.0
+    ],
+    "central_coverage_mean": 0.9855310162927351,
+    "visibility_ms": [
+      2.759945,
+      2.9613234999999998
+    ],
+    "selection_ms": [
+      0.046631,
+      0.07463199999999996
+    ],
+    "draw_ms": [
+      1.267315,
+      1.584593
+    ],
+    "presentation_ms": [
+      0.0,
+      0.0
+    ],
+    "total_ms": [
+      4.068215,
+      4.586107499999999
+    ],
+    "submitted": [
+      345848.5,
+      347725.0
+    ],
+    "measured_frames": 600,
+    "throughput_fps": 242.02263446502272,
+    "submitted_mean": 346215.6666666667
+  },
+  "footprint": {
+    "points": 519168,
+    "pieces": 2160,
+    "observations": 2718,
+    "bvh_scene_sha256": "caf1cd67bd9e76034ddb0e2614adac6b11395da52256e0c282b756427734ae92",
+    "endpoint_coverage": [
+      1.0,
+      1.0
+    ],
+    "central_coverage_mean": 0.9817829520823059,
+    "visibility_ms": [
+      2.6483600000000003,
+      2.7779674999999995
+    ],
+    "selection_ms": [
+      0.0112775,
+      0.016045249999999997
+    ],
+    "draw_ms": [
+      0.9978125,
+      1.2258139999999995
+    ],
+    "presentation_ms": [
+      0.0,
+      0.0
+    ],
+    "total_ms": [
+      3.6610899999999997,
+      4.008375999999999
+    ],
+    "submitted": [
+      305495.0,
+      308721.0
+    ],
+    "measured_frames": 600,
+    "throughput_fps": 271.5340066610369,
+    "submitted_mean": 305996.0333333333
+  }
+}

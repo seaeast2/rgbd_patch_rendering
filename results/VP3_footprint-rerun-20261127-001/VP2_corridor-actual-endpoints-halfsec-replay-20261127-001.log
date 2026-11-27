@@ -1,0 +1,41 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP2_render.render_patches", "--patches", "results/VP1_corridor-replay-20261127-001", "--path", "results/VP0_corridor-actual-endpoints-halfsec-20261127-001/camera_path.json", "--alternate-path-manifest", "results/VP0_corridor-actual-endpoints-halfsec-20261127-001/manifest.json", "--out", "results/VP2_corridor-actual-endpoints-halfsec-replay-20261127-001"]
+{
+  "B3": {
+    "coverage": 0.9725567317965155,
+    "submitted_points": 305253.5,
+    "available_observations": 2711.0,
+    "frustum_rejected": 0.0,
+    "backface_in_frustum": 6.333333333333333,
+    "unselected_pieces": 4.666666666666667,
+    "fallback_pieces": 982.0,
+    "fallback_points": 118927.5,
+    "continuous_pieces": 2155.0,
+    "source_switch_pieces": 24.833333333333332,
+    "collisions": 20754.666666666668,
+    "render_ms": 90.55929398164153
+  },
+  "B4": {
+    "coverage": 0.9822767710387904,
+    "submitted_points": 306215.5,
+    "available_observations": 2711.0,
+    "frustum_rejected": 0.0,
+    "backface_in_frustum": 6.333333333333333,
+    "unselected_pieces": 3.6666666666666665,
+    "fallback_pieces": 0.0,
+    "fallback_points": 0.0,
+    "continuous_pieces": 2156.0,
+    "source_switch_pieces": 92.66666666666667,
+    "collisions": 19398.0,
+    "render_ms": 89.92284414125606
+  },
+  "comparison": {
+    "different_piece_selections": 204.0,
+    "shared_coverage_fraction": 0.9681567430966469,
+    "changed_winner_on_shared": 90036.16666666667
+  },
+  "frame_count": 8,
+  "source_switches_full_path": {
+    "B3": 149,
+    "B4": 556
+  }
+}

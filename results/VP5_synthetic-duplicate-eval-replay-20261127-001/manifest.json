@@ -1,0 +1,13 @@
+{
+  "stage": "VP5",
+  "status": "passed",
+  "reference_sha256": "afadd2ddf2af251ab932e267d07cc0a9174afbf8a67c7492ffd1d88d9ff68eeb",
+  "camera_path_sha256": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1",
+  "render_sha256": {
+    "results/VP2_synthetic-duplicate-replay-20261127-001/manifest.json": "37cbaee18895efc17696acab21d9c75d57768f4a585c170ccc032f7f782897e6",
+    "results/VP5_synthetic-duplicate-uniform-replay-20261127-001/manifest.json": "2603402b8b5ce73bd38e4d7b7950a8652438450c75f11bb92cadc3412d3823f2"
+  },
+  "selection_arrays_exact": 60,
+  "coverage": "nearest-pixel validity for point, alpha >= 0.5 for 3DGS",
+  "code_sha256": "c62dbe51a9409b60016157c9fe5b3769b6bb08f96093ba2083fb14a753593aa4"
+}

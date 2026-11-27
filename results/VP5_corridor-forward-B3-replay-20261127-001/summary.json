@@ -1,0 +1,12 @@
+{
+  "point_coverage": 0.4817290998931624,
+  "gaussian_coverage": 0.9971257698214581,
+  "submitted_points": 192457.125,
+  "frames": 60,
+  "gpu_ms_p50_p95": [
+    1.6025919914245605,
+    2.242096066474914
+  ],
+  "peak_cuda_allocated_bytes": 110222336,
+  "observation_selection_identical": true
+}

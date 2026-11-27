@@ -1,0 +1,17 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "reference_kind": "passed_real_holdout",
+  "metric_scope": "mean over central frames with 0.1 <= path alpha <= 0.9; source-change MAE conditional",
+  "rgb_mae": "8-bit channel average; common mask per backend; full-raster missing pixels penalized 255",
+  "reference_rgb_edge_band": "top 10% GT luminance gradients dilated by 2 pixels; common-valid only",
+  "coverage": "point winner or Gaussian alpha >= 0.5",
+  "camera_path_sha256": "c56dc170273a8629a3ac743cb54b91669617cd703eb56e58036735be8f71fb3b",
+  "inputs": {
+    "results/VP2_office-diverse-replay-20261127-001/manifest.json": "2ae6874d3bdad7d1da93d108b0236e008059b1ab5db74634a02c53ff9ba8b290",
+    "results/VP5_office-diverse-B3-replay-20261127-001/manifest.json": "971938a6942e277c5295e577e76da29fcde8cd62ee373c2b1588ed3a81d2e6d2",
+    "results/VP5_office-diverse-B4-replay-20261127-001/manifest.json": "6797c2cd5f1a30530085191a3b0cf226cb5700dcafa2e45b5ef926c87c3eb117",
+    "results/VP0_office-diverse-aligned-20261127-001/manifest.json": "703f9f06ddaaadcc96693440d8a0971863001ac1228ee8ecf11c8cc515bbf7ba"
+  },
+  "code_sha256": "b35b378bb3d1cfedfd5e5527058304d15a11c43a52d4b7ee3b2090c16c3a33ae"
+}

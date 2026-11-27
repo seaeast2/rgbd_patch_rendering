@@ -1,0 +1,13 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP5_gaussian_render.render_gaussians", "--method", "B4", "--patches", "results/VP1_office-diverse-replay-20261127-001", "--path", "results/VP0_office-diverse-aligned-20261127-001/camera_path.json", "--point-render", "results/VP2_office-diverse-replay-20261127-001", "--footprint", "source-pixel", "--scale", "1.5", "--out", "results/VP5_office-diverse-B4-replay-20261127-001"]
+{
+  "point_coverage": 0.7178703874917818,
+  "gaussian_coverage": 0.9058583477153189,
+  "submitted_points": 369710.0,
+  "frames": 3,
+  "gpu_ms_p50_p95": [
+    2.819151997566223,
+    3.0423088908195495
+  ],
+  "peak_cuda_allocated_bytes": 204046848,
+  "observation_selection_identical": true
+}

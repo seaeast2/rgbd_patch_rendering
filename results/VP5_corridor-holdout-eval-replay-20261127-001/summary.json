@@ -1,0 +1,29 @@
+{
+  "point_B4": {
+    "common_fraction": 0.893379407051282,
+    "coverage": 0.893379407051282,
+    "roi_mae": 40.49833836702827,
+    "common_mae": 14.898582908953445,
+    "common_mse": 493.65040152589904,
+    "common_psnr_db": 21.196608662707952,
+    "common_psnr_is_infinite": false
+  },
+  "fixed_3DGS": {
+    "common_fraction": 0.893379407051282,
+    "coverage": 0.9972263313609467,
+    "roi_mae": 15.594736193293885,
+    "common_mae": 14.055980773902181,
+    "common_mse": 420.2590765551133,
+    "common_psnr_db": 21.89563258970007,
+    "common_psnr_is_infinite": false
+  },
+  "optimized_3DGS": {
+    "common_fraction": 0.893379407051282,
+    "coverage": 0.997103057199211,
+    "roi_mae": 15.213849852071005,
+    "common_mae": 13.527950140932932,
+    "common_mse": 397.2053466835125,
+    "common_psnr_db": 22.140652750739783,
+    "common_psnr_is_infinite": false
+  }
+}

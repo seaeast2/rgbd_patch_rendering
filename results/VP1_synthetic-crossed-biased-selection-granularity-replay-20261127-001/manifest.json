@@ -1,0 +1,43 @@
+{
+  "stage": "VP1",
+  "status": "passed",
+  "schema_version": 2,
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "904a80c7bad26e66573adbe6bf7d305add027613"
+  },
+  "vp0_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_synthetic-crossed-biased-selection-granularity-20261127-001/manifest.json",
+  "vp0_manifest_sha256": "4570c1918e0ef31256bd69248d91d4ad75688608d5b4b7b8fc6fbd1bcc2f393f",
+  "labels": {
+    "policy": "controlled synthetic labels"
+  },
+  "anchor_order": [
+    "synthetic_0",
+    "synthetic_1"
+  ],
+  "intersection": "footprint",
+  "depth_threshold": 0.05,
+  "coordinate_convention": "world, camera-Z",
+  "relation_candidate_status": {
+    "0": "accepted",
+    "1": "failed_reciprocal_visibility",
+    "2": "failed_depth_agreement",
+    "3": "failed_round_trip"
+  },
+  "code_sha256": {
+    "build_patches.py": "d8493fed1269f478ed150f9dff5499ba4e3eb5648534c89d485eb1dea2b5ec93",
+    "correspondence.py": "937033930c5a4875b3fe962056c1be0baa635b90f69dfe9900b345b7dc0e151f",
+    "freeze_manifest.py": "02b91743e49860625f459e8627f4adf94c91e7c7db106fb1089fd81d9d8b2805",
+    "footprint_projection.py": "a0ec44b9190aa064338011c1048334f50bcbd41fcc40da74da72b2244df0420a"
+  },
+  "intersection_rule": "triangulate adjacent same-patch source pixels with compatible depth; project and depth-test whole native support before intersecting native anchor labels",
+  "output_sha256": {
+    "relations.npz": "c0b40c2a414dca1d27e6c1c8f13602746ff8e99e7a84c2c7b9d78b53ab534cb6",
+    "pieces.npz": "a10d20f27a390961568512f2d0f0a7e04fa027eb5054bc412d686e47e438863a",
+    "observations.npz": "6f9fdd7a140a090e16030e56a857f4791dd83051247ea67700b771b11f3a3492",
+    "points.npz": "c6df5478b106e94154c8c00a1a48eef883de18930aa4a9c3a44861eb8ca00783"
+  }
+}

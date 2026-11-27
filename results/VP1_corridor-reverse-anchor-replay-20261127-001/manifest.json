@@ -1,0 +1,62 @@
+{
+  "stage": "VP1",
+  "status": "passed",
+  "schema_version": 2,
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "904a80c7bad26e66573adbe6bf7d305add027613"
+  },
+  "vp0_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_corridor-20261127-001/manifest.json",
+  "vp0_manifest_sha256": "0e8c3172a711c0749bcc0dcf73c59403376a6f9f177053b05bdfa2475fa20ca6",
+  "labels": {
+    "summary": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001/summary.json",
+    "summary_sha256": "af2dac0ddb3cbbcab1e65db64aa7ca4dd504534b54323d286aac1e18e5ed7201",
+    "imported_array": "native_full, independent of source projection footprint",
+    "native_label_sources": {
+      "delivery_DSC_0701": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001/delivery_DSC_0699__to__delivery_DSC_0701/pair.npz": "534a551aecec8c5ca8614f9921d127466ea8ed78de3fe0e8d85aae4e5d0b2be6",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001/delivery_DSC_0702__to__delivery_DSC_0701/pair.npz": "8c2bd622e9e3c799132a8aa89ee0905f8d79edf2a771da23e5f8b0f454915c37"
+      },
+      "delivery_DSC_0702": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001/delivery_DSC_0699__to__delivery_DSC_0702/pair.npz": "babcb2d409ec6bab25a3db185b73f3c26e70efe8eb13526c0acb0f18c3704c12",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001/delivery_DSC_0701__to__delivery_DSC_0702/pair.npz": "2c0605a6b7766e1d3613e6dc8f792579ba42f9fafa759212f318a6ecc6506967"
+      }
+    },
+    "graph_parameters": [
+      1.0,
+      1000,
+      1.0
+    ],
+    "graph_sha256": "799e4ea27efe5e6807752a4f136645850e81b6f3a0427e039a092324e9bbd3ed",
+    "config_sha256": "7552ceb953f6c7177a03f198bb97caa3713b56e916c2102f5df2ff8361c67deb"
+  },
+  "anchor_order": [
+    "delivery_DSC_0702",
+    "delivery_DSC_0701"
+  ],
+  "intersection": "footprint",
+  "depth_threshold": 0.05,
+  "coordinate_convention": "world, camera-Z",
+  "relation_candidate_status": {
+    "0": "accepted",
+    "1": "failed_reciprocal_visibility",
+    "2": "failed_depth_agreement",
+    "3": "failed_round_trip"
+  },
+  "code_sha256": {
+    "build_patches.py": "d8493fed1269f478ed150f9dff5499ba4e3eb5648534c89d485eb1dea2b5ec93",
+    "correspondence.py": "937033930c5a4875b3fe962056c1be0baa635b90f69dfe9900b345b7dc0e151f",
+    "freeze_manifest.py": "02b91743e49860625f459e8627f4adf94c91e7c7db106fb1089fd81d9d8b2805",
+    "footprint_projection.py": "a0ec44b9190aa064338011c1048334f50bcbd41fcc40da74da72b2244df0420a"
+  },
+  "intersection_rule": "triangulate adjacent same-patch source pixels with compatible depth; project and depth-test whole native support before intersecting native anchor labels",
+  "output_sha256": {
+    "relations.npz": "e77dbfc77660d4516e0d3c6acf90fc7cea321d2ef93ddf92f62ce9e93cf3da1b",
+    "pieces.npz": "07347816ce970adefab1d4b241de1cfc80d0367c55c27e0c81ffe04db7af1e24",
+    "observations.npz": "bdc7b7f3ea098b03393d7bafa3a6329b8760d4c80f401d73646f377b8d00bf1f",
+    "points.npz": "bf390ab30cda045aa8cf685cfe0e0c6a3d5b11de4d186ab47a98b7083bb355b9"
+  }
+}

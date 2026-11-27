@@ -1,0 +1,56 @@
+{
+  "stage": "VP4",
+  "status": "parity_and_benchmark_passed",
+  "execution_context": "CPU workspace sandbox",
+  "python": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "904a80c7bad26e66573adbe6bf7d305add027613"
+  },
+  "binary_sha256": "ae50c4bcec1d2f5a47af3fff50a54de94b065f35de798ac4c6ce9c18aee38b75",
+  "code_sha256": {
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/experiments/VP4_cpp_renderer/verify.py": "43fbc0160ab9331aa324c1a5da517e7c6e4a2cfc3268ebab54f8f488f5e36cb9",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/experiments/VP4_cpp_renderer/main.cpp": "73876609f01105015b5c889a24dcd05be4f880eae559722b5f2ddf0724dc640d",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/experiments/VP4_cpp_renderer/CMakeLists.txt": "141157a1fb474d071db5dcffc89378710f7db17346a0e94aa7f6270dc031e11c"
+  },
+  "host_cpu": "Intel(R) Core(TM) Ultra 5 225",
+  "compiler": "c++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "build": "CMake Release; -ffp-contract=off",
+  "normal_checks": false,
+  "path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6",
+  "patch_manifest_sha256": "a84581c90c76dd2110bef585075f60970f913df5aaba87ede00617c343c8f1a8",
+  "depth_atol": 1e-06,
+  "depth_rtol": 1e-06,
+  "parity": {
+    "B0": {
+      "frames": 60,
+      "different_selection": 0,
+      "different_valid": 0,
+      "different_winners": 0,
+      "different_source_frame": 0,
+      "different_source_pixel": 0,
+      "different_rgb_pixels": 0,
+      "invalid_pattern_differences": 0,
+      "depth_outside_tolerance": 0,
+      "max_depth_abs_error": 0.0,
+      "max_depth_rel_error": 0.0,
+      "passed": true
+    },
+    "B4": {
+      "frames": 60,
+      "different_selection": 0,
+      "different_valid": 0,
+      "different_winners": 0,
+      "different_source_frame": 0,
+      "different_source_pixel": 0,
+      "different_rgb_pixels": 0,
+      "invalid_pattern_differences": 0,
+      "depth_outside_tolerance": 0,
+      "max_depth_abs_error": 0.0,
+      "max_depth_rel_error": 0.0,
+      "passed": true
+    }
+  }
+}

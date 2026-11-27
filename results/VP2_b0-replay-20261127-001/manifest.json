@@ -1,0 +1,33 @@
+{
+  "stage": "VP2",
+  "status": "passed_B0_pilot",
+  "method": "B0",
+  "raster": "nearest pixel, camera-Z z-buffer, source pixel ID tie-break",
+  "near": 1e-09,
+  "source_ids": [
+    "delivery_DSC_0701",
+    "delivery_DSC_0702"
+  ],
+  "invalid_buffer_values": {
+    "camera_z": "NaN",
+    "source_id": -1,
+    "source_pixel": -1
+  },
+  "vp0_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_corridor-20261127-001/manifest.json",
+  "vp0_manifest_sha256": "0e8c3172a711c0749bcc0dcf73c59403376a6f9f177053b05bdfa2475fa20ca6",
+  "camera_path": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_corridor-20261127-001/camera_path.json",
+  "camera_path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6",
+  "code_sha256": {
+    "renderer": "b06b39bf50ba5ef7e9b88bd859135e281a5622a920a6c70321546f21aa6b7942",
+    "projection": "02b91743e49860625f459e8627f4adf94c91e7c7db106fb1089fd81d9d8b2805"
+  },
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "904a80c7bad26e66573adbe6bf7d305add027613",
+    "pillow": "13.0.0"
+  },
+  "synthetic_collision_check": "passed"
+}

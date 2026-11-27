@@ -1,0 +1,67 @@
+{
+  "stage": "VP1",
+  "status": "passed",
+  "schema_version": 2,
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "904a80c7bad26e66573adbe6bf7d305add027613"
+  },
+  "vp0_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_kitti-20261127-001/manifest.json",
+  "vp0_manifest_sha256": "fa6f20b6e898885353fa25c087e77d110b5707dba8e71de0cd24485ad504ee6c",
+  "labels": {
+    "summary": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/summary.json",
+    "summary_sha256": "27cf31bbf5a2e271386f25a91d3f6776cc6964f5eae389ef5ed201b3a8ed0dbf",
+    "imported_array": "native_full, independent of source projection footprint",
+    "native_label_sources": {
+      "kitti_drive0005_0000000030": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000040__to__kitti_drive0005_0000000030/pair.npz": "7cacc9b3f9ffde71822d3e7524a258bc32fb3522c93df15d8bb9718cf83a3521",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000050__to__kitti_drive0005_0000000030/pair.npz": "1523d0b84c1213892297dcc87296ab9460e9df8d5d0424f2eef22c717a92453c"
+      },
+      "kitti_drive0005_0000000040": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000030__to__kitti_drive0005_0000000040/pair.npz": "94b5c93b7dc70dfc0149d2ca2c17b46197a091a525e1fb47d446f049d61a2100",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000050__to__kitti_drive0005_0000000040/pair.npz": "db06fc54f73379f8632d9fdaa1be7c7360a3e4c3b2a99b8fbe34a3c55612380c"
+      },
+      "kitti_drive0005_0000000050": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000030__to__kitti_drive0005_0000000050/pair.npz": "a628333b39b164ea5fef331f2e473af7ee45765b1c6e7ab8fd5cfe0353f29196",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000040__to__kitti_drive0005_0000000050/pair.npz": "01e96192a11b1ef376e0531e7a5c8445c0df49a35124330264016bd446241c1c"
+      }
+    },
+    "graph_parameters": [
+      1.0,
+      1000,
+      1.0
+    ],
+    "graph_sha256": "799e4ea27efe5e6807752a4f136645850e81b6f3a0427e039a092324e9bbd3ed",
+    "config_sha256": "7552ceb953f6c7177a03f198bb97caa3713b56e916c2102f5df2ff8361c67deb"
+  },
+  "anchor_order": [
+    "kitti_drive0005_0000000030",
+    "kitti_drive0005_0000000040",
+    "kitti_drive0005_0000000050"
+  ],
+  "intersection": "footprint",
+  "depth_threshold": 0.05,
+  "coordinate_convention": "world, camera-Z",
+  "relation_candidate_status": {
+    "0": "accepted",
+    "1": "failed_reciprocal_visibility",
+    "2": "failed_depth_agreement",
+    "3": "failed_round_trip"
+  },
+  "code_sha256": {
+    "build_patches.py": "d8493fed1269f478ed150f9dff5499ba4e3eb5648534c89d485eb1dea2b5ec93",
+    "correspondence.py": "937033930c5a4875b3fe962056c1be0baa635b90f69dfe9900b345b7dc0e151f",
+    "freeze_manifest.py": "02b91743e49860625f459e8627f4adf94c91e7c7db106fb1089fd81d9d8b2805",
+    "footprint_projection.py": "a0ec44b9190aa064338011c1048334f50bcbd41fcc40da74da72b2244df0420a"
+  },
+  "intersection_rule": "triangulate adjacent same-patch source pixels with compatible depth; project and depth-test whole native support before intersecting native anchor labels",
+  "output_sha256": {
+    "relations.npz": "2d94e02159c6747fa28f94e3dbeacf8582627872f285c69b752bc3f05eeb7e56",
+    "pieces.npz": "235cdb119f133a4618a92e7943cfc93b4fcaa28d444c3204f3aca832e45c7430",
+    "observations.npz": "f4ce5cd773147d41d3e4cb139935d342d1094ca4714a0efa33fecb154dba02ca",
+    "points.npz": "b95eee1fd07de19360588640478c6dc96278dbfc8db431fa1fff8dd92f64269a"
+  }
+}

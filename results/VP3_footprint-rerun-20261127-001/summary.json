@@ -1,0 +1,946 @@
+{
+  "run_tag": "20261127-001",
+  "stage": "VP3",
+  "status": "passed",
+  "inputs": "Frozen VP0 RGB, model depth, camera poses and evaluation paths. Rerun starts at VP1. No new model inference.",
+  "core_scenes": [
+    "corridor",
+    "corridor-holdout",
+    "office-diverse",
+    "pipes-diverse",
+    "terrace-diverse",
+    "meadow-diverse",
+    "synthetic-aligned",
+    "synthetic-angled",
+    "synthetic-crossed",
+    "synthetic-crossed-biased-selection-granularity",
+    "synthetic-disocclusion",
+    "synthetic-duplicate",
+    "synthetic-duplicate-neg10",
+    "synthetic-duplicate-neg5",
+    "synthetic-duplicate-pos10",
+    "synthetic-duplicate-zero",
+    "office",
+    "kitti",
+    "corridor-floor-near",
+    "corridor-floor-wide"
+  ],
+  "extra_routes": [
+    "corridor-forward",
+    "corridor-forward-halfsec",
+    "corridor-actual-endpoints-halfsec",
+    "corridor-side_step",
+    "corridor-outside_support",
+    "corridor-saved-viewer"
+  ],
+  "original_patch_manifest_and_table_hashes_verified": true,
+  "patch_store_modes": {
+    "VP1_corridor-depth3pct-replay-20261127-001": "footprint",
+    "VP1_corridor-floor-near-point-control-replay-20261127-001": "point",
+    "VP1_corridor-floor-near-replay-20261127-001": "footprint",
+    "VP1_corridor-floor-wide-point-control-replay-20261127-001": "point",
+    "VP1_corridor-floor-wide-replay-20261127-001": "footprint",
+    "VP1_corridor-holdout-replay-20261127-001": "footprint",
+    "VP1_corridor-point-control-replay-20261127-001": "point",
+    "VP1_corridor-replay-20261127-001": "footprint",
+    "VP1_corridor-reverse-anchor-replay-20261127-001": "footprint",
+    "VP1_kitti-replay-20261127-001": "footprint",
+    "VP1_meadow-diverse-replay-20261127-001": "footprint",
+    "VP1_office-diverse-replay-20261127-001": "footprint",
+    "VP1_office-replay-20261127-001": "footprint",
+    "VP1_pipes-diverse-replay-20261127-001": "footprint",
+    "VP1_synthetic-aligned-replay-20261127-001": "footprint",
+    "VP1_synthetic-angled-replay-20261127-001": "footprint",
+    "VP1_synthetic-crossed-biased-selection-granularity-replay-20261127-001": "footprint",
+    "VP1_synthetic-crossed-replay-20261127-001": "footprint",
+    "VP1_synthetic-disocclusion-replay-20261127-001": "footprint",
+    "VP1_synthetic-duplicate-neg10-replay-20261127-001": "footprint",
+    "VP1_synthetic-duplicate-neg5-replay-20261127-001": "footprint",
+    "VP1_synthetic-duplicate-pos10-replay-20261127-001": "footprint",
+    "VP1_synthetic-duplicate-replay-20261127-001": "footprint",
+    "VP1_synthetic-duplicate-zero-replay-20261127-001": "footprint",
+    "VP1_terrace-diverse-replay-20261127-001": "footprint"
+  },
+  "six_method_cases": [
+    "corridor-holdout",
+    "office-diverse",
+    "pipes-diverse",
+    "terrace-diverse",
+    "meadow-diverse",
+    "synthetic-aligned",
+    "synthetic-angled",
+    "synthetic-crossed",
+    "synthetic-crossed-biased-selection-granularity",
+    "synthetic-disocclusion",
+    "synthetic-duplicate",
+    "synthetic-duplicate-neg10",
+    "synthetic-duplicate-neg5",
+    "synthetic-duplicate-pos10",
+    "synthetic-duplicate-zero"
+  ],
+  "point_gaussian_paired_cases": [
+    "corridor-holdout",
+    "office-diverse",
+    "pipes-diverse",
+    "terrace-diverse",
+    "meadow-diverse",
+    "synthetic-aligned",
+    "synthetic-angled",
+    "synthetic-crossed",
+    "synthetic-crossed-biased-selection-granularity",
+    "synthetic-duplicate",
+    "corridor-forward"
+  ],
+  "actual_photos": 13,
+  "primary_photo_table": "results/VP3_eth3d-13-replay-20261127-001/per_target.csv",
+  "heldout_scene_balanced": {
+    "point": {
+      "coverage_delta_pp": 7.99032297830375,
+      "common_mae_reduction_pct": 4.6242024163851445,
+      "full_mae_reduction_pct": 19.600680068391462,
+      "reference_rgb_edge_mae_reduction_pct": 1.5095781090174873
+    },
+    "gaussian": {
+      "coverage_delta_pp": 0.015666091387243834,
+      "common_mae_reduction_pct": 1.1916969200332004,
+      "full_mae_reduction_pct": 1.3913467259458425,
+      "reference_rgb_edge_mae_reduction_pct": 0.4363014952596759
+    }
+  },
+  "frozen_inputs": {
+    "corridor": {
+      "manifest.json": "0e8c3172a711c0749bcc0dcf73c59403376a6f9f177053b05bdfa2475fa20ca6",
+      "camera_path.json": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6"
+    },
+    "corridor-holdout": {
+      "manifest.json": "202354c14510979047488ca16da0d35bdcffb1fd0cc867ba45b1384e7e851978",
+      "camera_path.json": "2691eed137943af9ae192f7d4c822337db7b83e3630e7cc396e38ebf43cb77b0"
+    },
+    "office-diverse": {
+      "manifest.json": "703f9f06ddaaadcc96693440d8a0971863001ac1228ee8ecf11c8cc515bbf7ba",
+      "camera_path.json": "c56dc170273a8629a3ac743cb54b91669617cd703eb56e58036735be8f71fb3b"
+    },
+    "pipes-diverse": {
+      "manifest.json": "25346493130d2771643f4ac38aa3e6df03c3e09c585f8cfef0095935ba8537b5",
+      "camera_path.json": "6fbec1f632cb8c4418e22e9eee1086b2a2df31e20e6a1e9a6208662a13a937a9"
+    },
+    "terrace-diverse": {
+      "manifest.json": "20aa18e29d684357291c32f498a4e650d9b56813eed80b869d9f733964f8cdef",
+      "camera_path.json": "7fb57a1786d24299dfed03cb77397fb3d22ec308e798f465d9a239ebbb9b435c"
+    },
+    "meadow-diverse": {
+      "manifest.json": "a6e9c3eecd16de70cc240cfd920cb0fd84efc7f790cba9a394d9ffbe8caf5fb8",
+      "camera_path.json": "250539a4c4b292bdba19ccef92df7e38effdd88763b3145c6747b89bd12312ec"
+    },
+    "synthetic-aligned": {
+      "manifest.json": "efd3936de33d0363d26f6779430c09875c24cd4dfc3132d40d3d9d73ac314a06",
+      "camera_path.json": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1"
+    },
+    "synthetic-angled": {
+      "manifest.json": "5982404c759a144de218c0d15fa1a084af9e3b94baf7d8928e60c0e72071c30f",
+      "camera_path.json": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1"
+    },
+    "synthetic-crossed": {
+      "manifest.json": "107940e3d0ed729375a0b4ed9c62e2882f3d188b649ef56f900eade1806c89b7",
+      "camera_path.json": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1"
+    },
+    "synthetic-crossed-biased-selection-granularity": {
+      "manifest.json": "4570c1918e0ef31256bd69248d91d4ad75688608d5b4b7b8fc6fbd1bcc2f393f",
+      "camera_path.json": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1"
+    },
+    "synthetic-disocclusion": {
+      "manifest.json": "092926ea15a3efff94733dc21962aee8e24d807ee25fc5e1bad8942784c64896",
+      "camera_path.json": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1"
+    },
+    "synthetic-duplicate": {
+      "manifest.json": "afadd2ddf2af251ab932e267d07cc0a9174afbf8a67c7492ffd1d88d9ff68eeb",
+      "camera_path.json": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1"
+    },
+    "synthetic-duplicate-neg10": {
+      "manifest.json": "5a77af0c2d98692998a93af80b2ec1cbf3ed8bd61112d8b76df2dcadde084852",
+      "camera_path.json": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1"
+    },
+    "synthetic-duplicate-neg5": {
+      "manifest.json": "6caf332ba322db0713d3ae457e6f2037a25cde642a449c55b392b2e0b3dd8bc6",
+      "camera_path.json": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1"
+    },
+    "synthetic-duplicate-pos10": {
+      "manifest.json": "8ff06044440fdea2161903842f56aaa94c5beea64af6031bd89438d93b972866",
+      "camera_path.json": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1"
+    },
+    "synthetic-duplicate-zero": {
+      "manifest.json": "a1cfa93438bfd378833ad7751696619b740e353e2c4d79aec5651caa622fed3c",
+      "camera_path.json": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1"
+    },
+    "office": {
+      "manifest.json": "20b93ec0f27367b499e4d3483d398e6906f8df4034bf7c6eb4681bbd8177f9bf",
+      "camera_path.json": "7916870d1b7f355319255a83a3adbd11a2c94582556488de4aa130ed1200724e"
+    },
+    "kitti": {
+      "manifest.json": "fa6f20b6e898885353fa25c087e77d110b5707dba8e71de0cd24485ad504ee6c",
+      "camera_path.json": "4611363e8ef95d507b92534042ed7da8cea521396777c400a8b37040303aa402"
+    },
+    "corridor-floor-near": {
+      "manifest.json": "1f7452b84ca200a63b26e90f3827067e7f796645c034e43f72ceedc6754f30a7",
+      "camera_path.json": "a1b8c6493e08afa70b8c294181c56b843331347a03b5085e7751d354b12fd6ee"
+    },
+    "corridor-floor-wide": {
+      "manifest.json": "55e0e601ab5fa6b2c2e2b09a1cee35eb777c24dd89003a984695a9d2452aa102",
+      "camera_path.json": "c297737aaca2a8c59849def58b3b04127850fabe09055463f2436dea76451bce"
+    },
+    "corridor-forward": {
+      "manifest.json": "d5becd5646793b7bb001bd541a5a3b5277f358bc1190580de9e8837cd14d2d21",
+      "camera_path.json": "0a4efa7013921be93fcdbdaac5f01d2e7fb61176f6938ef6f42e4ad76fded3f7"
+    },
+    "corridor-forward-halfsec": {
+      "manifest.json": "eed5c3ed88d96202996afd723242cdfebd61b02b316950e2b3603cc555be8cbe",
+      "camera_path.json": "94f1ef0eb737ccf9715d0cb095541602a7be1066870bee70f3a72f9f14a4aaf4"
+    },
+    "corridor-actual-endpoints-halfsec": {
+      "manifest.json": "8e875d52ae063af6b29cc35235d98fafbabaf26512d9630ce6c0465bb6606612",
+      "camera_path.json": "6bd2a8f5c24c672b5ba9efa1cf5c6d82e38ecf3d86495e74fbd237dd6c957321"
+    },
+    "corridor-side_step": {
+      "manifest.json": "90f5e3554f1565a708e3989cf917320b7dced4a9e64c19c21c5ee58ee3e74dbb",
+      "camera_path.json": "d3722f824523a5b002bf4bd91a87b6b22d01a3beb6a2a73f9462d6719bb27c02"
+    },
+    "corridor-outside_support": {
+      "manifest.json": "c8557285b7a78337e7b62d81f801fbf5be0ee03e3bd07bb2b74e37b51e60e9b7",
+      "camera_path.json": "4f3163a560034dd29c1c009754ff092907ace9106f19016e664179784be8993b"
+    },
+    "corridor-saved-viewer": {
+      "manifest.json": "29284eb9d6e4d94f58efbf6eb3f58b543def03d71c17b9d6347da18fc4543e15",
+      "camera_path.json": "65742eb26635899e36e898cc8620190c99f5f26598a2bd8dc39f49b684c78b23"
+    }
+  },
+  "negative_controls": {
+    "cases": [
+      "synthetic-aligned",
+      "synthetic-crossed",
+      "synthetic-crossed-biased-selection-granularity"
+    ],
+    "poses": 60,
+    "aligned_B3_B4_geometry_and_selections_match": true,
+    "aligned_gaussian_buffers_match": true,
+    "crossed_vs_biased_target_and_point_buffers_match": true,
+    "biased_source_pixels": 9600
+  },
+  "final_ply_capture": "results/VP3_corridor-ply-overlay-replay-20261127-002",
+  "result_directory_evidence_sha256": {
+    "VP1_corridor-depth3pct-replay-20261127-001": {
+      "manifest.json": "8da29f0708a55aea0f9647e62f9e5acb7f1c99a0875fdca0cad5c8228f344e20",
+      "summary.json": "fb1e8498c69bcf95723bbec159bb6bee0787fb15caf981fa2968ca276c67f819"
+    },
+    "VP1_corridor-floor-near-point-control-replay-20261127-001": {
+      "manifest.json": "91e3fff14b166ac19801608ef2891309b5a6b80ba025c43c61773174b109c0b7",
+      "summary.json": "deab63ee4de40ab0a7940501138fa6b80d31f4c585347b9054c50047543bbc1c"
+    },
+    "VP1_corridor-floor-near-replay-20261127-001": {
+      "manifest.json": "440edce26f23c8f36c61a4c1be1b73b02b138315bcf11b13fd55b1919d592a5d",
+      "summary.json": "953ac3a2185f087a244ebe4c3f4b7ab9af74d593a90392e18505ae6dbed511f6"
+    },
+    "VP1_corridor-floor-wide-point-control-replay-20261127-001": {
+      "manifest.json": "e91d0a78d4e1a9b283daa5b89455cc11914b27317a5db36a8776b743aadd87cd",
+      "summary.json": "027af1b6c95392ecd3597c58dee1de48d5792f410b9f0c269e906daeae120fe5"
+    },
+    "VP1_corridor-floor-wide-replay-20261127-001": {
+      "manifest.json": "78b150e4401338bc9cac82d5e39d99ed9023bbe6037d477a3d0a5e18454326d9",
+      "summary.json": "e571e24b8a63244ce5d51c9812c8855efe3ede229cc8b5e76e948fa38e9591e5"
+    },
+    "VP1_corridor-holdout-replay-20261127-001": {
+      "manifest.json": "33d1fac535631932aedae52229b1294bb8370fefcf28cf55ccefb3af512693a0",
+      "summary.json": "0b567debf46162d70c67a50eeff67aed08f91c249abd3f71b8d53a9d850e7f76"
+    },
+    "VP1_corridor-point-control-replay-20261127-001": {
+      "manifest.json": "51c4485dc075ef5d6d491fbb9c1b2224d74f15df6e8a228ea328654e2001c0a3",
+      "summary.json": "9a5281ec3d1214ec59425a1b36c2fe48d76170a216785b131dfc6f59f700a339"
+    },
+    "VP1_corridor-replay-20261127-001": {
+      "manifest.json": "a84581c90c76dd2110bef585075f60970f913df5aaba87ede00617c343c8f1a8",
+      "summary.json": "da2de5ac66f3ad5db48b3ec3b41e69637d2b82f4f1724b6f7848a12a7b7a9e68"
+    },
+    "VP1_corridor-reverse-anchor-replay-20261127-001": {
+      "manifest.json": "46e40d6ed29684cc232a6016f1e660482330e7cbfe479da8811921dce279faec",
+      "summary.json": "ffa2ad992c53f909de810532a27276aad3cff721712c6390c4d63f7b02184b5c"
+    },
+    "VP1_corridor-statistics-replay-20261127-001": {
+      "manifest.json": "4699693b4cdd07fb2b824baba4735679ae2b45123f3f5ff1683a542416a97bd5"
+    },
+    "VP1_kitti-replay-20261127-001": {
+      "manifest.json": "2bef6ecf7502266e8faf4caa28ddca026fd0b8d5cd067e871af0c12ad03f2e32",
+      "summary.json": "852d74f097e24f980d025459287521e28d72522a5579c7c819e9b7670180e2d3"
+    },
+    "VP1_meadow-diverse-replay-20261127-001": {
+      "manifest.json": "bc17e063010ad4bb5f92081871e61afa66dc7d82d15d20577b669ff2011f8d63",
+      "summary.json": "dc71a53da44fd7b5abed3ed9d2b845b5c2f1684417dac294945fffccae5c93d9"
+    },
+    "VP1_office-diverse-replay-20261127-001": {
+      "manifest.json": "17aa303ae705fd3e660489e7cdb520dde883ddb9e47cceb6730c8459909f3c50",
+      "summary.json": "5595d04ddfe28cd4c54b4b91c5efdface05add85e1ef8144ade4f34057c89c8b"
+    },
+    "VP1_office-replay-20261127-001": {
+      "manifest.json": "a027f273d5453ffe64a180bab1afec5ed9b9d87a3764aba00ed6f0bb94301453",
+      "summary.json": "fe4ccdbacbdab902e349e2ef6383a61001460f8ac7bb341d539de33a2e5553cc"
+    },
+    "VP1_pipes-diverse-replay-20261127-001": {
+      "manifest.json": "d751766106b4d735f0e87147a9e91318a98713502d03afc7595063a6e2e862c0",
+      "summary.json": "02c3322acba20e1ee338a7d0b72f3b21f3e058a2c499509c83f42f1315c960c0"
+    },
+    "VP1_synthetic-aligned-replay-20261127-001": {
+      "manifest.json": "aaa216748ad529b4711dea1e69b16736c6ae88997514a9b26f55073bdb9b162f",
+      "summary.json": "86db06d7dc8daaec2ce5d7a848c6df98c8e854da7faf8d61823104c2347421d9"
+    },
+    "VP1_synthetic-angled-replay-20261127-001": {
+      "manifest.json": "07156f14714d7cc6412e5fbe659c4a9c39bd444e8b50e02493ed6d6c6219f4d8",
+      "summary.json": "164a9024a9756395bb546b73a3e2c15a4b195eb0500b2eb0b68303542c32dfa8"
+    },
+    "VP1_synthetic-crossed-biased-selection-granularity-replay-20261127-001": {
+      "manifest.json": "009889047d10ec783e00dbddb1472e1f8c5a7a87a7bf83b5fd8b0dd17fd6e2f9",
+      "summary.json": "49c6ebf4f30a8a32eaff7a02a57d54ac6f5cad6458249e31d44993eb273f1574"
+    },
+    "VP1_synthetic-crossed-replay-20261127-001": {
+      "manifest.json": "81a8d341c65a55214db4aab5a534c58ef3f1fe75add0138ee30e06939d13cf6c",
+      "summary.json": "49c6ebf4f30a8a32eaff7a02a57d54ac6f5cad6458249e31d44993eb273f1574"
+    },
+    "VP1_synthetic-disocclusion-replay-20261127-001": {
+      "manifest.json": "3613cb3e00af5a9c435c65036f173d2c303397cb91c6e4aa1ec05ef09597f164",
+      "summary.json": "a4a74ddac9dbf6078426fd09bbc69ce9ffc9a50acf352ee46b35b10608eaae75"
+    },
+    "VP1_synthetic-duplicate-neg10-replay-20261127-001": {
+      "manifest.json": "03df5323f85f46ee50ba55b894e2e284182b89a16d07026f2446356e65dc58df",
+      "summary.json": "403aa6c556d47a498fe55ea3f614cc3c52ac9e07bc607b1c40d0fb37c96c4238"
+    },
+    "VP1_synthetic-duplicate-neg5-replay-20261127-001": {
+      "manifest.json": "22a07970b14200c4a3dd74aa129d52993e71c3fb79213294c3f1fd4dd1836070",
+      "summary.json": "060586129ee179a00b6a14ef8f020497ef6fee3048ab9e69f4c5065754a9961f"
+    },
+    "VP1_synthetic-duplicate-pos10-replay-20261127-001": {
+      "manifest.json": "fee5b0ba0e84029fcdff8671c4f3468307fa6e08d3b90efed19781582f4c997b",
+      "summary.json": "060586129ee179a00b6a14ef8f020497ef6fee3048ab9e69f4c5065754a9961f"
+    },
+    "VP1_synthetic-duplicate-replay-20261127-001": {
+      "manifest.json": "b5636544f60273ae30a4b03e6db5268fe2203e2d9a8e3fb535261d8aa0bd8451",
+      "summary.json": "21f152ea13d8f389ba23e2664a90f286ce5bd8978b91b06f71918ba7ba2b0888"
+    },
+    "VP1_synthetic-duplicate-zero-replay-20261127-001": {
+      "manifest.json": "74c250fe5d8a2236d4f02e46af62ad97a8a5206a4cd16fb1886aaccb96fa2549",
+      "summary.json": "a4a74ddac9dbf6078426fd09bbc69ce9ffc9a50acf352ee46b35b10608eaae75"
+    },
+    "VP1_terrace-diverse-replay-20261127-001": {
+      "manifest.json": "7449cf61e963747b0daf55d484bdf37f87d0787eaea2e14e495b6f359c175fa2",
+      "summary.json": "f94fe6c22ce59195c16960f4ec7b36bbd844ea2792c8aea1d9333cc4f586ca50"
+    },
+    "VP2_2x2-corridor-controls-replay-20261127-001": {
+      "manifest.json": "00f7b7801d7da95794bb2ce869ef722ab99c1831fe50df032b83decfee217b86",
+      "summary.json": "7e65533fd93f5605f085a02f98631bb406fd4ef2daaeaa1ccdf9fac1619bbb20"
+    },
+    "VP2_2x2-corridor-forward-replay-20261127-001": {
+      "manifest.json": "e5d66c089ae5e0d117292d65f4b9487228514536e24fec8ce83d07c96ec75abc",
+      "summary.json": "cda91ca18c0006c700545b4c2a1ad505459609df40572f71f00cda71e18fe312"
+    },
+    "VP2_2x2-corridor-holdout-controls-replay-20261127-001": {
+      "manifest.json": "1e91faad0bdc148698c40b38400c89cf46c564a4f8d35fa781a154e8aa38b10c",
+      "summary.json": "1ff258e28f1931658d87068476d62ae8a81cae1c7901108714efcdbb8d94ee63"
+    },
+    "VP2_2x2-corridor-holdout-replay-20261127-001": {
+      "manifest.json": "365d97ed444969955ecedb94b2b73bfe8cd1f997db9d0985abe64e8bf047f9d5",
+      "summary.json": "342dd7978ae8128e965dadda1f41b752c067910251153abea1b024d55bd1cc52"
+    },
+    "VP2_2x2-corridor-replay-20261127-001": {
+      "manifest.json": "36312cf8d8c75b574d272eadc108a5110e717dce5acd086d0bac30ed5b9c7551",
+      "summary.json": "5481e13c0ea7e4dbb4d28e3fa1ef1d3cf0f474df46c6580e0715be753d2e52d9"
+    },
+    "VP2_2x2-synthetic-duplicate-neg10-controls-replay-20261127-001": {
+      "manifest.json": "f81da57c99f6f28c4e2c0da50e93ab89b3c11b89e807263d3f2c261f098669c4",
+      "summary.json": "ef226da68e914fcf5a1ffbe38659fc9f72c87964b4ad44726f3163e639b9699b"
+    },
+    "VP2_2x2-synthetic-duplicate-neg10-replay-20261127-001": {
+      "manifest.json": "aeacd0b4e159b1ad5a721c90a8e55280e17c6048a0cda5687dd001ec4db8fc1c",
+      "summary.json": "3ed028ef2920cfc1a45acd9695d938cfcfe51aa0027ba24fee1716581873a1bf"
+    },
+    "VP2_b0-replay-20261127-001": {
+      "manifest.json": "1969b33ce7b21156a8e74c58ba19c575026e9bf0f55eed3b7385076bacef9210",
+      "summary.json": "950097dff9f7c29c539fd5b7c6721a67009e81cef71a79a38b66ddc30a4962d7"
+    },
+    "VP2_corridor-actual-endpoints-halfsec-replay-20261127-001": {
+      "manifest.json": "6d1a363262e48849049624ffa4b5c1559764a32ef6267f637fe5d2ee50f1aeb9",
+      "summary.json": "3e8bb55128812bdf7729481ccbc5b9be282f09b8ebeacb4ed523e96669232735"
+    },
+    "VP2_corridor-angle-replay-20261127-001": {
+      "manifest.json": "fef4832520c2c7ba2284993f2b64acd6ffb51f39acdf4c298a728a3d2eec60f9",
+      "summary.json": "04c7d297cf39968f27e3de2bc14205a89168d17bf77900386020dec2174930e2"
+    },
+    "VP2_corridor-combined-replay-20261127-001": {
+      "manifest.json": "b945e2453664abd29d039695ac871f9e337b890a6629956f70a83e87e7e206a3",
+      "summary.json": "763428b037124c2798c1db23b9e10b5b8445447d7558c1679f1701340ed0b011"
+    },
+    "VP2_corridor-controls-replay-20261127-001": {
+      "manifest.json": "4a77fd5a8c796312d586e0bdaccf1a12ba7e4f26685d300b8d0c0697240d58ee",
+      "summary.json": "e13c49760d66fc076a6b19a6694a6bd93ff42828f4dca65332e5fc96ac0820be"
+    },
+    "VP2_corridor-depth3pct-replay-20261127-001": {
+      "manifest.json": "0d1048829ee1d031eff8aab5886d324dc99849c51ac51b675d13b0a2b387f2ff",
+      "summary.json": "aa19ef194e02a6f1e329ef6c76fdbf18181620f73ad700d87583c486c568a6d4"
+    },
+    "VP2_corridor-forward-halfsec-replay-20261127-001": {
+      "manifest.json": "5d84d7681a2902c97ebe3bed9167972566d575ae60a47afd26988cce74eece79",
+      "summary.json": "63c2e8a5ce9322bfa7f3f1d517b204664e37593ca189cbcdc2b8a456bce61663"
+    },
+    "VP2_corridor-forward-replay-20261127-001": {
+      "manifest.json": "56278b6ed5d01bddf0dfad4695c6a90f204f700dd4e2dd96619762dcb9af4bff",
+      "summary.json": "fcd8c69bd52df8f7ce147975bff43af3cd463ef54e72236ded975b4ca95ded5a"
+    },
+    "VP2_corridor-holdout-controls-replay-20261127-001": {
+      "manifest.json": "e523d3d02b2ac3a8ade8f4b322618f3451cd252c413485e7e1d93e5b6dda6d7b",
+      "summary.json": "f929c93cd2cf80b2408322656cd09fd8f175670f18723d78f186fb11ce26ef8e"
+    },
+    "VP2_corridor-holdout-replay-20261127-001": {
+      "manifest.json": "356d90fecd52a9bb8804d6b0e365c3851353fcb807d87a677bbe2cc1a13ed469",
+      "summary.json": "96706ab7e09c792fce96a09aa6b3f9d6464b56f8e90562d9107b91cce33dc202"
+    },
+    "VP2_corridor-hysteresis-replay-20261127-001": {
+      "manifest.json": "32b8ef45db420216042efb62962805e41b81deccbc98088b48fea1eef8d18536",
+      "summary.json": "9c6b7d29ce2dbfcbbc3544848c5c2527509d7e6bbb2c97a3b4243242d09a0226"
+    },
+    "VP2_corridor-hysteresis-reverse-replay-20261127-001": {
+      "manifest.json": "0614f0f2f6370c2259582c52f7daaa191d73b5b20d082888978b5c4ad4917c10",
+      "summary.json": "272faa97bea3e2e38cf06eebb61226dddc6bb2200f9072cdf016cf74d0019486"
+    },
+    "VP2_corridor-no-normals-replay-20261127-001": {
+      "manifest.json": "69ab81aa389f0de5ffed962375b6940a0eaaeeadf9174aea41e018a144017e2a",
+      "summary.json": "908127809f1b1d76670dca2c309b00181c77af142230f8e5bc32b5009cd65370"
+    },
+    "VP2_corridor-outside_support-controls-replay-20261127-001": {
+      "manifest.json": "d67f88af43cb04e00e5e90076ef35d29f856b7e91357e3fe1f509a62e0157d87",
+      "summary.json": "ad494939f30eb03d22d2cbeb63cf8b9d518d6450b5316889c3e4d3061c00f08c"
+    },
+    "VP2_corridor-outside_support-replay-20261127-001": {
+      "manifest.json": "ae8a020eb53c4a5d6bf3f72b32f1f529f6b0666dd64888504dff412430bee8fc",
+      "summary.json": "a80f38749dc33dbbf55325e69bfeab7a8032078294a5aab164d39c245544d767"
+    },
+    "VP2_corridor-replay-20261127-001": {
+      "manifest.json": "d12ccd82d72bbfaae473180102a138c742fd94bd24d6cc0cc6513803c00853ac",
+      "summary.json": "5a84fdc3f7168c2fa853fd0fcc5177cd62d4575033fbf7d46c2419f0a4c3054f"
+    },
+    "VP2_corridor-reverse-anchor-replay-20261127-001": {
+      "manifest.json": "470979b4f274b2bcee2c7be789a8a6a52d00c27b57114ffbd110371bd959cf16",
+      "summary.json": "51c52527fb20c8cc24202943165f384f4e3f5c761339669a7b83a999a93eb7d4"
+    },
+    "VP2_corridor-saved-viewer-controls-replay-20261127-001": {
+      "manifest.json": "e822983e0e75b6c112ed0f4a43fad85888ed8fc3d5d90c8f37dd517d2028d18f",
+      "summary.json": "7a6333a95d8749c3a7476fc1b90a1fd3b432c3044cd03c07a32eda1ff0f26e9c"
+    },
+    "VP2_corridor-saved-viewer-replay-20261127-001": {
+      "manifest.json": "35e60855bb6520aade1231e5128a48823e73db98206a288e4042e7f2778804bd",
+      "summary.json": "cae74a45f5233ea0d711b7b9a47f31d903fca81d49f4d13084d2e0b76e76bdc9"
+    },
+    "VP2_corridor-side_step-controls-replay-20261127-001": {
+      "manifest.json": "c7aaa9c97361b211725103f28c1aef88bc40fde7c7f77e9474528b8a80b3552c",
+      "summary.json": "9613aed18a3b5c7794ad586252f4fdce7bb29554ed2feb0c9c79a8e3a03df080"
+    },
+    "VP2_corridor-side_step-replay-20261127-001": {
+      "manifest.json": "f9848bbb100b7fd8efa7995363a74689f5877aacf36af437e7c903c28bba16ca",
+      "summary.json": "251a359b8d466e7455964b2a93f66f420b9eff4317a658a4c17258ed10d2bc09"
+    },
+    "VP2_kitti-controls-replay-20261127-001": {
+      "manifest.json": "51fa5ad08d6c8aaa6fe77e020966b85b283a26a0919e1a4eb2d1e3034511bfa1",
+      "summary.json": "2d0dfd4ca3638d2829e283ad8980384dd0af5a79901582ffda31ed84c3d98629"
+    },
+    "VP2_kitti-replay-20261127-001": {
+      "manifest.json": "b669cb2601ad003c1c23d4429b127547783f86debc65bf10eb189e6bf3dd4d4f",
+      "summary.json": "17d3a5e0e1fde2c38a025f9675db979b8193779743bba2f8f9be464cf0978aca"
+    },
+    "VP2_meadow-diverse-controls-replay-20261127-001": {
+      "manifest.json": "645ff1541ba6bd6853c675be4ddf64301805dd256048f0d606f1be399552b26e",
+      "summary.json": "958d086cc3454400f9369a61e60b840a8a9fa3b9d217536b75ca7c204f17e1de"
+    },
+    "VP2_meadow-diverse-replay-20261127-001": {
+      "manifest.json": "e0752abb311e8bdbeaff0e766f269fc25a63d531be8f7e89288fefec5617ffcd",
+      "summary.json": "8e11e6308d4efaf76d3ee554bc0af28a0a8389b08fe49d6d819dd3d37df90683"
+    },
+    "VP2_office-controls-replay-20261127-001": {
+      "manifest.json": "7f2d7709b55231c739d403a17df35cc8db35b6e3484b6514bebfdb473bc8aac7",
+      "summary.json": "3f9a10e4aa973515f6349a0dd3969844b8e5f65a2f7096e8413d6ed13baa351c"
+    },
+    "VP2_office-diverse-controls-replay-20261127-001": {
+      "manifest.json": "957ae6ffad16b07c2fbce45318239b90a9920fde7a62b46be1494bb22b4f002a",
+      "summary.json": "00ae3c1a4925871e0096e06897b0c6d48720787ff539dbdf804b46f7fc9c3d5c"
+    },
+    "VP2_office-diverse-replay-20261127-001": {
+      "manifest.json": "2ae6874d3bdad7d1da93d108b0236e008059b1ab5db74634a02c53ff9ba8b290",
+      "summary.json": "517cce0eb497edcb1e4d5fe76f292b9b2f7cb59774074099cbdcb91462f1743d"
+    },
+    "VP2_office-replay-20261127-001": {
+      "manifest.json": "98569198bac979e2a359c806640343c7f3ab953f5f70c0dae7c2973e264d96aa",
+      "summary.json": "0b8e91e2581bf5ae2fde10caab50724eaf7ea8e06a674c34bc046a9c4d2c0084"
+    },
+    "VP2_pipes-diverse-controls-replay-20261127-001": {
+      "manifest.json": "002910664746e1e685027364756e9352c132ef729c7b22ac1ab73c3b40bc5ee1",
+      "summary.json": "0d570f79a74909eb5885ad6924e70aae17fa9dd58161b3206e9072721ab5340f"
+    },
+    "VP2_pipes-diverse-replay-20261127-001": {
+      "manifest.json": "9f7b7e1bd29fe5ffd46755fcbae6ab5491dd5d790d3c982f277a3f6f706911a0",
+      "summary.json": "ee79719210eec6f7d5a40146affdadbd38ffa98bf6f54c4fdea58db69a5d3286"
+    },
+    "VP2_priority-replay-20261127-001": {
+      "manifest.json": "09c7aa78a9ced7a2a9a3a8531073c24d78853cf131a54113bfa3d70f23b678d2",
+      "summary.json": "5d95bb4fca33819d076f7d1dd138209b5a617003190834c5fe38a9cb8589b40e"
+    },
+    "VP2_synthetic-aligned-controls-replay-20261127-001": {
+      "manifest.json": "4496abde43d33aa2e82545d538357216d3b3cdbe08cf1037fb26b7c14a5fa903",
+      "summary.json": "422dc84111622202c90c2efeac0b3d9bd42ec0bd4decc9346223abb61e0f0d6d"
+    },
+    "VP2_synthetic-aligned-replay-20261127-001": {
+      "manifest.json": "00d1864e255077f81cdb5edf7cc3400ea974fbcbb64ae046337d2521436ee4e4",
+      "summary.json": "b43d1233da07ff749e4b0b161ba1c38d8d7243e5a91424dfd6ea2dabaaedc675"
+    },
+    "VP2_synthetic-angled-controls-replay-20261127-001": {
+      "manifest.json": "d678abf7e2dcfaeddeeb2bb458b60e9d3471b482d54b8addb01ab4bdbdf9e4dc",
+      "summary.json": "3965e57326455a3e4da76c4b60d0dce73db7e2ff22afa61f69bed17468a33a2a"
+    },
+    "VP2_synthetic-angled-replay-20261127-001": {
+      "manifest.json": "eb1937bf46755bc86bb0eab05a86b2e62a8b588d259c62939161a8479be4c3c7",
+      "summary.json": "7bfe3374aca40211dedd5d7b83abc8c46cefdf00c34530b74ad7f2b594b17b05"
+    },
+    "VP2_synthetic-crossed-biased-selection-granularity-controls-replay-20261127-001": {
+      "manifest.json": "fa0489b86d3baba06de3298c6f9bdaf1a29bcac8e215dec8848dcc11b835f46d",
+      "summary.json": "422dc84111622202c90c2efeac0b3d9bd42ec0bd4decc9346223abb61e0f0d6d"
+    },
+    "VP2_synthetic-crossed-biased-selection-granularity-replay-20261127-001": {
+      "manifest.json": "2057e5d83db3a90e30c92de9219776129ea60b965ae3a49fd322cb66ac4fb361",
+      "summary.json": "9d0408d9cb61dec0f7f43ee18ba105e443730afeb7619dd5f9a059894e22e6d1"
+    },
+    "VP2_synthetic-crossed-controls-replay-20261127-001": {
+      "manifest.json": "46f2fdd4214d16223d95d9a1e7d95488dde03469609ef0228936236b04813c61",
+      "summary.json": "422dc84111622202c90c2efeac0b3d9bd42ec0bd4decc9346223abb61e0f0d6d"
+    },
+    "VP2_synthetic-crossed-replay-20261127-001": {
+      "manifest.json": "e2597fe479661cccf5a5e9231ddebe8adbe1be8082cdc5c94231442a637ffe66",
+      "summary.json": "9662a2ddca01db7e0d25ad9fcaf942b5aac94b8cec9261adc49b5aca65b2ec18"
+    },
+    "VP2_synthetic-disocclusion-controls-replay-20261127-001": {
+      "manifest.json": "f27000724e99b6dea11c4ce51946288c9c7a7913a935f3c0c00628b9e47b6247",
+      "summary.json": "e1bbc61ff42108424cac89e574674afbc0552af77e5854e3e1683efc76bbb616"
+    },
+    "VP2_synthetic-disocclusion-replay-20261127-001": {
+      "manifest.json": "3c7ba3d9c84cf8e429faa738f96914429e8de25bf85d0daaadf03a7c6d51dc56",
+      "summary.json": "595b18bc2da5c61b2c6539c155eff2e1b2d6b8af61c5935c98fa010ae45a9a35"
+    },
+    "VP2_synthetic-duplicate-controls-replay-20261127-001": {
+      "manifest.json": "930559081e5176d2b848d1def5a015d7c9da5162a597f1c908c99b851ba25566",
+      "summary.json": "934fd60efdb8c1730a160b78249c34622a0dbdb5461e565ff8dc102d24f3f2f8"
+    },
+    "VP2_synthetic-duplicate-neg10-controls-replay-20261127-001": {
+      "manifest.json": "5e3f1d454a17700545ac06d0baf8c8e80c6c2b6c0cf30eadce069244469c2c0d",
+      "summary.json": "78c3ce79ec42845add70ec619fe1dcdbd4702279c6ea9241e9458c836a45d01a"
+    },
+    "VP2_synthetic-duplicate-neg10-replay-20261127-001": {
+      "manifest.json": "064dff5ddb5eb314dbb641b0b3055534d326ef252c3625b4dc52dac8d7351079",
+      "summary.json": "7976c16444054de733d3ce38ec33202cc209640907d0f322f58c591ca74986ce"
+    },
+    "VP2_synthetic-duplicate-neg5-controls-replay-20261127-001": {
+      "manifest.json": "c62e4b61a3e709fbf59750705c9f11cb653f98af52d612ce4a1b2fd041906828",
+      "summary.json": "5e2638ca25b308cfc9119ae6ce84674765b92b5636392f7e0739273dead32bbc"
+    },
+    "VP2_synthetic-duplicate-neg5-replay-20261127-001": {
+      "manifest.json": "0f9759dd3dd8ce041cc7466451ee7f0d69d651eef583da5fc8378015333ae626",
+      "summary.json": "b5ffb1f4a17af9b0997137de6fd8ffe9923bce02b832d98311388fea18c0f65d"
+    },
+    "VP2_synthetic-duplicate-pos10-controls-replay-20261127-001": {
+      "manifest.json": "a8ab129014015da6efbc4488b3b1bf588628a012e51c0beebda0bb832962695b",
+      "summary.json": "6b25079050c503f016891480c083c0fda450e2e639a5d251aa86d73d0a231ebe"
+    },
+    "VP2_synthetic-duplicate-pos10-replay-20261127-001": {
+      "manifest.json": "c10e88817eaa31fad1aa83acbfc1c31b34658dbfd008e4f2e2b7e7cff8098029",
+      "summary.json": "67c784e3e6bf41a2690173776a518399a71e0918731d019b226e7f5e6c24d400"
+    },
+    "VP2_synthetic-duplicate-replay-20261127-001": {
+      "manifest.json": "37cbaee18895efc17696acab21d9c75d57768f4a585c170ccc032f7f782897e6",
+      "summary.json": "86c1fd7cd654082718bb32b49461a966fbc03787e87da137ee0445fa84ecb16e"
+    },
+    "VP2_synthetic-duplicate-zero-controls-replay-20261127-001": {
+      "manifest.json": "27699fcd507529082a377c46f1cc2d44fc22a2a8d87b9cc0f04ad07bb2eb6c93",
+      "summary.json": "e1bbc61ff42108424cac89e574674afbc0552af77e5854e3e1683efc76bbb616"
+    },
+    "VP2_synthetic-duplicate-zero-replay-20261127-001": {
+      "manifest.json": "a338b1a1260532c568586a5ee477cfda8f19db403bbaf3251ad42db8a84a1de4",
+      "summary.json": "eaec0db971daf8a8e7774bfb7d8439c642a0e87aeb824a0e36477ffaa4dffcf6"
+    },
+    "VP2_terrace-diverse-controls-replay-20261127-001": {
+      "manifest.json": "604b45954fcffbe49740cdd4d796021c299754a1cf6e8c378c3a0be51220f52e",
+      "summary.json": "4111d9612e41f5f4889b68039ff9855294bfbb57eb837e5c9eb00802e22afea1"
+    },
+    "VP2_terrace-diverse-replay-20261127-001": {
+      "manifest.json": "7a82273f0aa5198e498ea52b66eabdb980fd628976aea621eab008cbb9270276",
+      "summary.json": "09aebf80a5251bb2a510ee28a0bbd2bf8b1267700a47065fe1eb60ac5c5ba990"
+    },
+    "VP2_voxel-calibration-replay-20261127-001": {
+      "manifest.json": "b9220a4041a10faee5723aaa977e2305c2b6d7bd64a4301118d379cb6f6e3047",
+      "summary.json": "ef24d6a25cb7ea06466882adcea26c561acb82284f68db8de1c690b48b99a114"
+    },
+    "VP3_2x2-corridor-holdout-replay-20261127-001": {
+      "manifest.json": "f52e0b7a2004bbf52131ee7d6e23e81eddbe43be1ca8cc031cf42431924c306a",
+      "summary.json": "1f945b3f132dd1457434c6a57fdde8a9458f3eed796045588f49782cb01b20e8"
+    },
+    "VP3_2x2-synthetic-duplicate-neg10-replay-20261127-001": {
+      "manifest.json": "23c724f73718ed0de1f03535306c5c0ca3d03675cf317f450b4601046378009a",
+      "summary.json": "65ed07c1af7a5d0d684474c07dd739ba10af6b4fde58efea258d2a6afc014dec"
+    },
+    "VP3_corridor-floor-near-color-replay-20261127-001": {
+      "manifest.json": "ea50bf831a81e5e2880d481d0219ceb8298c1bd6b31295198e281b57fbadbcdd"
+    },
+    "VP3_corridor-floor-near-replay-20261127-001": {
+      "manifest.json": "7d183690ea2061c87c0e995af0df749d856a6806c7405a31113517655112e865"
+    },
+    "VP3_corridor-floor-wide-color-replay-20261127-001": {
+      "manifest.json": "f07614055df56b61001ba87d9b8e9b99f113811ef4a44e654bf501f5fd342f4c"
+    },
+    "VP3_corridor-floor-wide-replay-20261127-001": {
+      "manifest.json": "c4821183208f9641921e42510c11d998b8b466af9963f398bceb680aefb06349"
+    },
+    "VP3_corridor-forward-paired-replay-20261127-001": {
+      "manifest.json": "25c6411ae947029cd8b50e5aad3dce7c6c558e8794019eb150993a86d3ec8d9d",
+      "summary.json": "bf86ce565705a9bf679f0ff2a28c6172218bf1c41936dc90435761422a9ce2bf"
+    },
+    "VP3_corridor-holdout-paired-replay-20261127-001": {
+      "manifest.json": "83ce77cf7809d6c1a84c25e4506c167989227a83ba30177f2cfde07cec1ed9c0",
+      "summary.json": "2867802b50b54f6920cc76abb317ee02699c188c788a0753179194bed1816e0a"
+    },
+    "VP3_corridor-holdout-six-replay-20261127-001": {
+      "manifest.json": "0285a9e111d99e2da48f6449905592b7bdb2889da7034e04db0d01112c6ed631",
+      "summary.json": "d8ad7376c04d7f690f1ae01dd0335dd45c706e45c0a95e06fb7e0206987b8030"
+    },
+    "VP3_corridor-ply-overlay-replay-20261127-001": {
+      "manifest.json": "b3b1e4b5a221dc976fcb2ed57a0160cd0f73f84bcb61a68d27594083dfe03cb8"
+    },
+    "VP3_corridor-ply-overlay-replay-20261127-002": {
+      "manifest.json": "dd1a4e3c9bf874bbdb6c136d04f7316753391b928ff0b72f930213d522f758ba"
+    },
+    "VP3_corridor-replay-20261127-001": {
+      "manifest.json": "d0b05b5760196365ff7eb0bef9c7c9179d62e05d61a7751290ae72915d2ef037"
+    },
+    "VP3_endpoint-confidence-replay-20261127-001": {
+      "manifest.json": "84f23240bf278db2a135a7d361101be7527bb08ea18620c44c43a45ad136ac54"
+    },
+    "VP3_eth3d-13-replay-20261127-001": {
+      "manifest.json": "8fa826a1c99614d8b1cfe3170efedeb96fd2881a3fcb8839a8cd9392a836611f",
+      "summary.json": "f94e0837ce662f73d3e5090e4985b6ca4cb3d8a3ddc5da668370a8da8b7fc2a1"
+    },
+    "VP3_geometry-synthetic-angled-replay-20261127-001": {
+      "manifest.json": "ce527d18d4803d7b0d00b4d8c959a3337e906eaea315bf1aca25c5dbf6b7bb47",
+      "summary.json": "02a56e764830896aa261f04c1f8ba3396d4eff41f9f65b9e370591dc6b04b2a5"
+    },
+    "VP3_geometry-synthetic-disocclusion-replay-20261127-001": {
+      "manifest.json": "5e0a4f7f0fb7136c2ee55212ad0cab07fb35af4b6fe971e3a44e7fdd2420a5f7",
+      "summary.json": "e6dbc6030186be17c386e18a51bdd33e6a8bcd47b6b06f9530242dbc98e70f91"
+    },
+    "VP3_geometry-synthetic-duplicate-neg10-replay-20261127-001": {
+      "manifest.json": "40ea0506b4c868c3005df3c108cb769dd3f41a0bf4a45cb4b00bca01fa136722",
+      "summary.json": "0c351dba4810f810521d1a09d5a20724f12b6fdd51dea206949e4c48b6dd1d6d"
+    },
+    "VP3_geometry-synthetic-duplicate-neg5-replay-20261127-001": {
+      "manifest.json": "7cc6ffffd191ac558b06b90c29670bc347f5ae191ce185ee2a433fb20957a807",
+      "summary.json": "b481d7a97483a1613410d9821d7c59414ea1ded124e7c7ff4085aab336b87547"
+    },
+    "VP3_geometry-synthetic-duplicate-pos10-replay-20261127-001": {
+      "manifest.json": "9252cdd54b8e99687798a6ac58bdf0c44608eaa00cbd147cc474cdf73adc28b7",
+      "summary.json": "e4fc77ff9ff62d053b82b068584fced6ab60d59189f5924eb005b8524d6fb945"
+    },
+    "VP3_geometry-synthetic-duplicate-replay-20261127-001": {
+      "manifest.json": "ec8946245df783c0321eaef8e94b9d9e92515c8e8d59fecd0fe3c66f50bd7d04",
+      "summary.json": "d100de68113418450eceed97d0ac35abbcbbaff6e63afaca5936bdb834742af5"
+    },
+    "VP3_geometry-synthetic-duplicate-zero-replay-20261127-001": {
+      "manifest.json": "fa77a0cc84fb19fbf9ffecc61276f94b51d57b6bd751f312c2fa781d96c436cb",
+      "summary.json": "e6dbc6030186be17c386e18a51bdd33e6a8bcd47b6b06f9530242dbc98e70f91"
+    },
+    "VP3_kitti-replay-20261127-001": {
+      "manifest.json": "e73eaadf126d9571924da61409e906b11d7ef90ceaef180d7e9982357c88d71b"
+    },
+    "VP3_meadow-diverse-paired-replay-20261127-001": {
+      "manifest.json": "7f52b87f1f6590a0ed081677f75af9d8112558695eb2800821b033b2bf365eb9",
+      "summary.json": "ea332b1d448de406947ca31fcbb1dd037679b9f3eb8fad2110f46ea66dc9a251"
+    },
+    "VP3_meadow-diverse-six-replay-20261127-001": {
+      "manifest.json": "1e56ac86abb017800a2c900fd5521acdcb57f219dc65c499b09ab806c0cd68c7",
+      "summary.json": "25216c5ae69096c2ce5fd71ec19aeace4a5e108dbcc1f5b82abee517be5faf0c"
+    },
+    "VP3_office-diverse-paired-replay-20261127-001": {
+      "manifest.json": "ea8c937a787406469cd0594a0f93d37d36150c6095573f817b81b84bc632ee82",
+      "summary.json": "1e05f5239d2d1f8c0939e02a1a7264d7c263ffe729d87769d1a177270d1432e0"
+    },
+    "VP3_office-diverse-six-replay-20261127-001": {
+      "manifest.json": "28149cc51ffd35f9182a0ea2cd03b0a98716a64ce847d573bfdb6735093177d8",
+      "summary.json": "d2bbee31abe255c7a9044bb895eb063ca0c2b7e2e7cb591a12e776b545cab821"
+    },
+    "VP3_office-replay-20261127-001": {
+      "manifest.json": "7ec7e8fcec89d51ba8d35fdca3dfa57cabdf9473c0f2d250c67582927993eb1f"
+    },
+    "VP3_pipes-diverse-paired-replay-20261127-001": {
+      "manifest.json": "c2a846fc0eb0239d0f46b6f8a47936b5e8a280a4efa4e230157054e86df85015",
+      "summary.json": "3106ff633262c48458b4fef053501f08f135eb16b934874b79963eb504c03dd3"
+    },
+    "VP3_pipes-diverse-six-replay-20261127-001": {
+      "manifest.json": "1f43c38110917667a1fadbca656f31c61d062924fa65178b8517c9393e7ee7b8",
+      "summary.json": "4b2409081a09b5d161424cde9aafa8ec269adcf44ec41a8f79a0a27d424d0748"
+    },
+    "VP3_synthetic-aligned-paired-replay-20261127-001": {
+      "manifest.json": "bc9692ef4c2f5a2eadba0053914691b91d437a709863f1b87068fdc74dd59513",
+      "summary.json": "864f84fe57fb9a9c603a33fac5a6d066cce43add288b9e9651290b509e1f368b"
+    },
+    "VP3_synthetic-aligned-six-replay-20261127-001": {
+      "manifest.json": "a0bc7cf0238a54a34a078355790dacd5563c70f9f0d05789d9d6609006b83389",
+      "summary.json": "1d465a3fab486d00bfa28749e705290419c2b90aa105f50ef52c35d95c2f2eb1"
+    },
+    "VP3_synthetic-angled-paired-replay-20261127-001": {
+      "manifest.json": "617f8a1be2f3b9a3d6c8539591c0e90788dd24f6f37d9435fb9985626e7130e2",
+      "summary.json": "fb7b172a04e239ea920094b45bfe927dccd2241bb78d2fcbe83e4267bc47123d"
+    },
+    "VP3_synthetic-angled-six-replay-20261127-001": {
+      "manifest.json": "4ff385bffec8865f7d44b69b75c80fa42664f5d6b47df333acb30c85d3f78bd4",
+      "summary.json": "b424658c7527f1fe2bb7a9bd7cbb3a07ab445ef455cdc4da4724dc0215f63d94"
+    },
+    "VP3_synthetic-crossed-biased-selection-granularity-paired-replay-20261127-001": {
+      "manifest.json": "2f0f3540fb6ca3ca1ac9ca78c5019f2d921c8a7b7ad44fed2a0a917a132de4ea",
+      "summary.json": "68b188261e1135052f81d2b35ebba7511b0ef12a3af06ecbdcccd2b3beed6660"
+    },
+    "VP3_synthetic-crossed-biased-selection-granularity-six-replay-20261127-001": {
+      "manifest.json": "74b404b3bc0c8c51b060b7c515f6ddbcbc065fecf10255a51346ef0ad1715cf2",
+      "summary.json": "ef335e50a1361b2abaaf378d7bcd070dcc79a399c34c621bde9a6a259e196b9d"
+    },
+    "VP3_synthetic-crossed-paired-replay-20261127-001": {
+      "manifest.json": "42c2c52cdfac58ffc2732c5a98ee85d0b67e0111978c82fc496e0bbe318e1578",
+      "summary.json": "0cd3099ec072bd5892b441b7dc4778b2bbc14b6dc04aa64dc48b4b6fd76f1ade"
+    },
+    "VP3_synthetic-crossed-six-replay-20261127-001": {
+      "manifest.json": "8827be4a9dab475c7ffe41065ba36982682d6d551ce9a813b07fb7099d72362a",
+      "summary.json": "f1c77e200028b87788c232975a745e0e857a58fbb7a53f8ccb4198d1630a4e0a"
+    },
+    "VP3_synthetic-disocclusion-six-replay-20261127-001": {
+      "manifest.json": "dd0a9c85ef789086e757989c526d06b94d1f1475c63b20af39fc55e4abc12843",
+      "summary.json": "21c97b0eb81c8c68935e7d8ddbd6b2d7734adfd45566b2720f0985d3ef6cfa8e"
+    },
+    "VP3_synthetic-duplicate-neg10-six-replay-20261127-001": {
+      "manifest.json": "fd54ebc6d5a95e6df8bdef2b8a5b9a1eeaca4a4b5bb6b35c9486076649598694",
+      "summary.json": "46e1003e411ed87024d6534db581ce69420884255e77ea3aa6c804d2922a18d3"
+    },
+    "VP3_synthetic-duplicate-neg5-six-replay-20261127-001": {
+      "manifest.json": "080585993c3ebf3224709888adb2a83b962a7d48ead78ea27d3c74a35cc5abbc",
+      "summary.json": "c810344b815c39e47443427ee65fa70ef7c1366691d8a933789f12a895f2b90a"
+    },
+    "VP3_synthetic-duplicate-paired-replay-20261127-001": {
+      "manifest.json": "35ed6570031a4b9d7e7b2316b6ad54798ad6496dd24ef225843645269d3bda0d",
+      "summary.json": "2ac0928ba20689bda263154b635f6c79458ecbb4e7dee062bc954eedfa556859"
+    },
+    "VP3_synthetic-duplicate-pos10-six-replay-20261127-001": {
+      "manifest.json": "c68ae0bfc754dec74ff4faa1aabfa9316c9b72b0c01b4ba019fc98ba2ea1f607",
+      "summary.json": "a9d54fbe07e89f7305f39ba20e01c318d7af7cef77315d4d596c64cc5dcd4995"
+    },
+    "VP3_synthetic-duplicate-six-replay-20261127-001": {
+      "manifest.json": "ac668f78b6ebe3cc56c5b04ceb65917d3dbc389cd6e0c843bee4eb8ef00a1b9e",
+      "summary.json": "668d718069d9a7ede10fb770daacfbf593cbca5a42ffaa7101e769fd6b56f22b"
+    },
+    "VP3_synthetic-duplicate-zero-six-replay-20261127-001": {
+      "manifest.json": "15a042d41d013b40961f8577868c00419ab5ce1f6d4b38595ff88338d1516e62",
+      "summary.json": "21c97b0eb81c8c68935e7d8ddbd6b2d7734adfd45566b2720f0985d3ef6cfa8e"
+    },
+    "VP3_terrace-diverse-paired-replay-20261127-001": {
+      "manifest.json": "c8e0574a14f6111688743450a31b7aa592a2dfe79378b4dac905236af633ba71",
+      "summary.json": "312f975b511bace3cca723763c616b682e6f9a3b8f05f0367336a13ded935381"
+    },
+    "VP3_terrace-diverse-six-replay-20261127-001": {
+      "manifest.json": "da6e0acbc5b7e13c04af0938297869cd9294a9b2eb53cbc757c373beab874d50",
+      "summary.json": "3f79550a795f1458457386eb5f7cba7f37eefe373c1f19715a955a35aef43a5a"
+    },
+    "VP4_corridor-bvh-replay-20261127-001": {
+      "manifest.json": "0ed75952c6c8dc8fb7c344191beef33fd8d8d53d8b38053c43cef728cdd0cab7",
+      "summary.json": "3bd3d1a64e7dbae8c98496a06c28d822792f65c729f0847ad8db2b99277b05a9"
+    },
+    "VP4_corridor-stress-bvh-replay-20261127-001": {
+      "manifest.json": "4fff356c1b0a921020090ca639c51260ef4c6b2455f325bae933a00907499fe8",
+      "summary.json": "015bd9da97a93285cbabe2bedf071071a700ab6482f26259451aca785246522d"
+    },
+    "VP4_intersection-screen-replay-20261127-001": {
+      "manifest.json": "c681ae2e8888a43341a64a569957ab17eb091dc95402058c93cf5d1fcd13fa78",
+      "summary.json": "a9175b5ab2a852db6ced70f84f56da1346d45982bec1504b825d9e87a6f22be9"
+    },
+    "VP4_normal-turn-replay-20261127-001": {
+      "manifest.json": "9abc3fa6ee0f8f2288e662b62630c5b375f09edeef2afd71d786a440c8d9e517"
+    },
+    "VP4_office-bvh-replay-20261127-001": {
+      "manifest.json": "a611c23a72100a1e8029ceaadef4006ab318adbf2af34eb5dbe0ba6d65afb8d3",
+      "summary.json": "626abd42dac42ca253b78b9070a9e83c65c36c6a8039198e2cecc39dda9d9ace"
+    },
+    "VP4_office-screen-replay-20261127-001": {
+      "manifest.json": "355b49ed79f7ce8390b90150739447f1a7297553e8d64a215d2461c3556579ef",
+      "summary.json": "27904ff75f0a0bdb9572abcced200fb73f88a7b01d0db9ee439c5ed66df6230d"
+    },
+    "VP4_overhead-replay-20261127-001": {
+      "manifest.json": "fcb5624bd239fadcab0f7e9c0b6c1c44c7402d9df427cf97858ccf2f4496b933"
+    },
+    "VP4_parity-normals-off-replay-20261127-001": {
+      "manifest.json": "ac659b89f9927e9dda3d2cf1375c0686f24e42634d905320edeb9e719e8f67c2"
+    },
+    "VP4_parity-replay-20261127-001": {
+      "manifest.json": "a3051a9e7f8e593e2d9a844cfff8d180b2abe7974b674b7b8fa3bac788eb093f"
+    },
+    "VP4_partition-time-replay-20261127-001": {
+      "manifest.json": "a28a5564db0fc01a9c4834bfd7b36a4f03ff5348e8595c24ee9edcb99bcc52ba",
+      "summary.json": "04cdf99a0c1c396763b5d0174e6eb2aa7c0aad9f6a52a84c9bf0054681b5bf80"
+    },
+    "VP4_viewer-check-replay-20261127-001": {
+      "verification.log": "65f33d6e7839458744e3bdf050598b2d423aa9808b799aaf5af8bfe5c4f2090b"
+    },
+    "VP5_corridor-forward-B3-replay-20261127-001": {
+      "manifest.json": "7412033051e82dd0d1abaea21ff79935dbc61cee862ae6db0a75d5742806ff26",
+      "summary.json": "2e894a94e18d18d39e22e53f67c91d9633ade0295c1c582f9b7df519da55cebc"
+    },
+    "VP5_corridor-forward-B4-replay-20261127-001": {
+      "manifest.json": "8344fdb79c6bdf8156795dd10239431cdd37ed9536d3a083d4711e598abbeb12",
+      "summary.json": "3f74b995dd3ce97dcaf66e7bf6267be5a26c88297f095baed56205a0cf59bda4"
+    },
+    "VP5_corridor-holdout-B3-replay-20261127-001": {
+      "manifest.json": "de1e5f8c7b5e516f2e247e30e307b6c7308c4490ab1cc2d593dd6108008f6db7",
+      "summary.json": "31ebef0ddc3108ef095693d3769d1cc33a8c13498a4ff34063b8865aeda25ec9"
+    },
+    "VP5_corridor-holdout-B4-replay-20261127-001": {
+      "manifest.json": "65de3a207fe312e1b9b83aea72f37ba0e8bf663bd907b5e03e8a19b77c71ebae",
+      "summary.json": "3982efcb1d24be379b736eeeec0dee4fea6fc5ff82211d2a3a36fec1bf69f091"
+    },
+    "VP5_corridor-holdout-eval-replay-20261127-001": {
+      "manifest.json": "f4518ecdf0346a28cc9c07e19ef1d597c8efdb61a7e6ade015a837653cfd071f",
+      "summary.json": "ed7e1cbfa73905321aabb2f4c1dd2d2f13d4858090ba145054e53bb85ae770c7"
+    },
+    "VP5_corridor-holdout-uniform-replay-20261127-001": {
+      "manifest.json": "8fa951e3fc852e9c660968445ee44c085004e98efc2fcefe8984678a2c7de9d6",
+      "summary.json": "a2b75dfd522b91704fbc5dedc89e9de9a1689eccca071da207bc8aadf0c6cd49"
+    },
+    "VP5_corridor-optimized-replay-20261127-001": {
+      "manifest.json": "78a4d9afd10772174aad746c974b9ba928463ddef25bdf25d04493004e443ca1",
+      "summary.json": "7e8e0b80c9a40c54cb81caadca16971081f3ad78c8b054188b21df5125bc7136"
+    },
+    "VP5_corridor-replay-20261127-001": {
+      "manifest.json": "c4d7288937f07b89b8382e888c8a3c4278c7cc56620d6bc2f9a30f742a244f62"
+    },
+    "VP5_corridor-uniform-replay-20261127-001": {
+      "manifest.json": "48e738fcd4bbe09538c25f039e3f0350b9463e6baab7d38b760c8f84db911399",
+      "summary.json": "479764230c7096be313b43e2838262e6299266b60621096f54ff153e3e6eeb90"
+    },
+    "VP5_meadow-diverse-B3-replay-20261127-001": {
+      "manifest.json": "86e7b36daeac4df5fd285c4275698a15faf698d21dbf7d5b6b0f8edef0033b76",
+      "summary.json": "a386796108146c95a656741ee328c3420079750d3e99d942e0f7700436356582"
+    },
+    "VP5_meadow-diverse-B4-replay-20261127-001": {
+      "manifest.json": "94f9694eed1eec1aba4d00fbdc95de27c0f0417c9fbd0fe39b91f7b41bf1f324",
+      "summary.json": "313029e670c0d19acdbccc62049ed2ed397b701a50b2316d0b45440d6ef069a0"
+    },
+    "VP5_office-diverse-B3-replay-20261127-001": {
+      "manifest.json": "971938a6942e277c5295e577e76da29fcde8cd62ee373c2b1588ed3a81d2e6d2",
+      "summary.json": "3c6089783c1d4eef60a292b7b00ecbe2f1f487c1ff71b6be2b23c44a0663112e"
+    },
+    "VP5_office-diverse-B4-replay-20261127-001": {
+      "manifest.json": "6797c2cd5f1a30530085191a3b0cf226cb5700dcafa2e45b5ef926c87c3eb117",
+      "summary.json": "f6dd5c808c3d332d09b3be00c87826faa90a05056ae5773601a1d17abe5de2e0"
+    },
+    "VP5_pipes-diverse-B3-replay-20261127-001": {
+      "manifest.json": "c7182f523a742564d24ecd9a7b40956056a2b5a8197c605e19f94309475d5c72",
+      "summary.json": "e34ecbf58db117bd224c8d740babc63780350643adda2d30f8e84f472a5ee1a4"
+    },
+    "VP5_pipes-diverse-B4-replay-20261127-001": {
+      "manifest.json": "5ea142a58ef1337e5d56cf58909b08a6bf969a2d72c64a8bbf843c1c8f66c562",
+      "summary.json": "3f51bb13cd868d05cf4681df08df0534813d408e97285c8831eb2af4b3f9788f"
+    },
+    "VP5_synthetic-aligned-B3-replay-20261127-001": {
+      "manifest.json": "4a07abbf93c3352e3334a2d96e55f46befff3c96fdfa07aed29e2b0415f796c8",
+      "summary.json": "a7aacef538380f4f70b1ec48a99177e292791664bb713d637bdfb85f15ac6e4a"
+    },
+    "VP5_synthetic-aligned-B4-replay-20261127-001": {
+      "manifest.json": "a032eba1f7d986ed65953ad204fa800a76417e59f0cf2ec302e6d02b6cc2a129",
+      "summary.json": "4922b56906ab867e2101cec7e6035864a30a378427d7432d880cb46361af9131"
+    },
+    "VP5_synthetic-angled-B3-replay-20261127-001": {
+      "manifest.json": "800b54f0c718d73df422f3e5284ebf8153f89fc0ca0866c12a154bc92cff4a57",
+      "summary.json": "eab6fa7e8b98d0e37bb62cd4d84a980f38f7a443c692de95a2b3f73db71769ed"
+    },
+    "VP5_synthetic-angled-B4-replay-20261127-001": {
+      "manifest.json": "934e3ef828ed097d5a4a4f2a48be1f778c141431ad5cf2a2331e92e92a011347",
+      "summary.json": "fdde6d4933f8f25774bef8d8879b7b66fc4c96b8f0b313f236fa19c44d49f289"
+    },
+    "VP5_synthetic-angled-eval-replay-20261127-001": {
+      "manifest.json": "c357012e66840400b830ec174c5e3b8df03457441c3bd11dfc1a60658d558345",
+      "summary.json": "04aebc96d1182b2fec8e1d7100b567fdadc353600243e1f1276461c6cc8da622"
+    },
+    "VP5_synthetic-angled-uniform-replay-20261127-001": {
+      "manifest.json": "48c94cb15ebe7ec60249818811f1a308c4b8ea5c1f1459495803a7396683bb8a",
+      "summary.json": "466df9e443b028d7843620160888607341a57aee5b8ccc311039a79a4f53d444"
+    },
+    "VP5_synthetic-crossed-B3-replay-20261127-001": {
+      "manifest.json": "320235f2dc4ef8f8868138fe5ca1bc8ac7aefd7b8a354688fde976293cb3b160",
+      "summary.json": "b887854f11abedff5e1e510eaa534f86b11fae26d2b7ced98785de8ac6cee3fe"
+    },
+    "VP5_synthetic-crossed-B4-replay-20261127-001": {
+      "manifest.json": "f1aef2ba4741c6c74235fa0091c079bc6dc993a76ba57059a1055b982075110c",
+      "summary.json": "59826317dc78f0790182cbb66cf0ef44bfa231de2d3af78cee88db6067efec15"
+    },
+    "VP5_synthetic-crossed-biased-selection-granularity-B3-replay-20261127-001": {
+      "manifest.json": "b5692825f33d0d8d7ad57b7ef871cda80093144e643cb3e4cf607b32c1483818",
+      "summary.json": "612b739e3c6837db6b0fa1bc0a8f59819d8776f82ced77f5f41feac6b2e65f19"
+    },
+    "VP5_synthetic-crossed-biased-selection-granularity-B4-replay-20261127-001": {
+      "manifest.json": "f212240c590f7b7437cb39a1619507051e8f752a6129f9d59c6c8cef0a52bfaa",
+      "summary.json": "ba152368aa3edfd312de724df1b0b15033b3ce93949e80e4813a208646945212"
+    },
+    "VP5_synthetic-duplicate-B3-replay-20261127-001": {
+      "manifest.json": "987092d03e3a7e25f4a9b4f1478dcf927cde2796e644e0b4f8b49a66b04ffc5d",
+      "summary.json": "db2882875d8fff41bda32c75f01d4f26be43dd502bf134aa2fec6808f914f2e8"
+    },
+    "VP5_synthetic-duplicate-B4-replay-20261127-001": {
+      "manifest.json": "d970e30ef902a6639b5f2a0e2840578717a77776e59a1305acc38c8a874bc9b7",
+      "summary.json": "46ceae462a056077fd02a7473e93a7127d77b7878e81ef733cb71f6d114b9a8a"
+    },
+    "VP5_synthetic-duplicate-eval-replay-20261127-001": {
+      "manifest.json": "23747e4b6c69b1718c898a9caeb6455168323312c8ed0b2a3d9a32c320ff2d2c",
+      "summary.json": "b9424ee049d80382578f056574b9dd82d4e8e44521da03f80bda7768d6900140"
+    },
+    "VP5_synthetic-duplicate-uniform-replay-20261127-001": {
+      "manifest.json": "2603402b8b5ce73bd38e4d7b7950a8652438450c75f11bb92cadc3412d3823f2",
+      "summary.json": "4d30fb3111f5d64fae7c03a39aae196442c8c69be16c4968a00f58a306185250"
+    },
+    "VP5_terrace-diverse-B3-replay-20261127-001": {
+      "manifest.json": "5d8b77191b1fa3ea343436d0d80768ee9e70ff7c5a62aaf68ab2727770f65f03",
+      "summary.json": "cd1210812c911a520629e9718c496470d635dd844b466b8c39b7ddba67270cf3"
+    },
+    "VP5_terrace-diverse-B4-replay-20261127-001": {
+      "manifest.json": "1e57c3d866c38be233dc41d0e20f94aee84fe2fba65dd5d6a5a91cc92263bd1b",
+      "summary.json": "3068c39b726ed14e592c53e9019561e428fa357e4579094b73737917c246dea0"
+    },
+    "VP5_viewer-data-replay-20261127-001": {
+      "manifest.json": "6e29a43082014e67f3e5911b4357791ce02abfae939ace855ade83f9cc98282d"
+    },
+    "VP5_viewer-data-source-pixel-1.25-replay-20261127-001": {
+      "manifest.json": "508633692ddcfc5bfdb4e91bef6f5174640f57998f252a949944d9a659a65143"
+    },
+    "VP5_viewer-data-uniform-1.25-replay-20261127-001": {
+      "manifest.json": "9195de38b89a461f51980d4c9deb556ea2c30c70d0b507d87951eab6db2ea543"
+    },
+    "VP5_viewer-data-uniform-1.75-replay-20261127-001": {
+      "manifest.json": "32041efdb8297a4a0b5a9d8b2eb1ad7f2ebc85db90c3752408a0cfa430d78e14"
+    },
+    "VP5_viewer-source-pixel-1.25-replay-20261127-001": {
+      "verification.log": "75e7d5a3aea09106a565a901febea391bcca1e87ef2df441f27b1ebbe437e391",
+      "coverage.csv": "03de4d1dfb14fea5a545c8fdb9626fec67981f2452b25814051f2e1474ff49eb"
+    },
+    "VP5_viewer-source-pixel-1.5-replay-20261127-001": {
+      "verification.log": "75e7d5a3aea09106a565a901febea391bcca1e87ef2df441f27b1ebbe437e391",
+      "coverage.csv": "cca7a9826c03bd4f37ac1f6eae0791b2d23369da6e2aa2614eba27d09b943f5a"
+    },
+    "VP5_viewer-uniform-1.25-replay-20261127-001": {
+      "verification.log": "75e7d5a3aea09106a565a901febea391bcca1e87ef2df441f27b1ebbe437e391",
+      "coverage.csv": "f192131f050c8bab837078c80507a62c6b25aac4b31d82ceb5e085cc16c92ee1"
+    },
+    "VP5_viewer-uniform-1.75-replay-20261127-001": {
+      "verification.log": "75e7d5a3aea09106a565a901febea391bcca1e87ef2df441f27b1ebbe437e391",
+      "coverage.csv": "4ad2df7fcecbc225cc1ae445aad2444515cb0d8af919818c8b6fca55e901764d"
+    }
+  }
+}

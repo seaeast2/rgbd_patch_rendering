@@ -1,0 +1,23 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP1_patches.build_patches", "--manifest", "results/VP0_corridor-20261127-001/manifest.json", "--intersection", "footprint", "--grouping", "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001", "--out", "results/VP1_corridor-replay-20261127-001"]
+{
+  "points": 519168,
+  "observations": 2718,
+  "pieces": 2160,
+  "shared_pieces": 558,
+  "parents": 85,
+  "valid_normals": 317,
+  "multi_view_conflicts": null,
+  "matches": {
+    "v1_projected_to_v0": {
+      "overlap_pixels": 210362,
+      "assigned_existing_samples": 212719
+    }
+  },
+  "piece_size_quantiles": [
+    1.0,
+    3.0,
+    70.30000000000041,
+    6278.629999999994,
+    30704.0
+  ]
+}

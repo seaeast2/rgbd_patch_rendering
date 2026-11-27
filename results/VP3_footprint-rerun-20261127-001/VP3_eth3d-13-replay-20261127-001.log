@@ -1,0 +1,148 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP3_evaluation.diverse_holdouts", "--case", "corridor", "results/VP0_corridor-holdout-aligned-20261127-001/manifest.json", "results/VP3_corridor-holdout-paired-replay-20261127-001", "--case", "office", "results/VP0_office-diverse-aligned-20261127-001/manifest.json", "results/VP3_office-diverse-paired-replay-20261127-001", "--case", "pipes", "results/VP0_pipes-diverse-aligned-20261127-001/manifest.json", "results/VP3_pipes-diverse-paired-replay-20261127-001", "--case", "terrace", "results/VP0_terrace-diverse-aligned-20261127-001/manifest.json", "results/VP3_terrace-diverse-paired-replay-20261127-001", "--case", "meadow", "results/VP0_meadow-diverse-aligned-20261127-001/manifest.json", "results/VP3_meadow-diverse-paired-replay-20261127-001", "--out", "results/VP3_eth3d-13-replay-20261127-001"]
+{
+  "scenes": {
+    "corridor": {
+      "targets": 1,
+      "input_cameras": 5,
+      "target_ids": [
+        "delivery_DSC_0700"
+      ],
+      "max_track_p95_px": 0.2739594932779228,
+      "evaluation_dir": "results/VP3_corridor-holdout-paired-replay-20261127-001",
+      "point": {
+        "coverage_delta_pp": 6.990415433925051,
+        "common_mae_reduction_pct": 4.819222555261872,
+        "full_mae_reduction_pct": 30.415673862864292,
+        "reference_rgb_edge_mae_reduction_pct": 3.930629606099495
+      },
+      "gaussian": {
+        "coverage_delta_pp": -0.0007704635108467528,
+        "common_mae_reduction_pct": 1.1190749528796666,
+        "full_mae_reduction_pct": 1.0743536031465033,
+        "reference_rgb_edge_mae_reduction_pct": -0.27020469585778994
+      }
+    },
+    "office": {
+      "targets": 3,
+      "input_cameras": 5,
+      "target_ids": [
+        "office_DSC_0220",
+        "office_DSC_0250",
+        "office_DSC_0255"
+      ],
+      "max_track_p95_px": 0.326096713289974,
+      "evaluation_dir": "results/VP3_office-diverse-paired-replay-20261127-001",
+      "point": {
+        "coverage_delta_pp": 8.616863905325447,
+        "common_mae_reduction_pct": 7.66562935569334,
+        "full_mae_reduction_pct": 21.85050603054879,
+        "reference_rgb_edge_mae_reduction_pct": 2.3056240952434948
+      },
+      "gaussian": {
+        "coverage_delta_pp": 0.0011556952662677606,
+        "common_mae_reduction_pct": 0.20462106927411186,
+        "full_mae_reduction_pct": 1.8471603140208976,
+        "reference_rgb_edge_mae_reduction_pct": 0.13022067482321906
+      }
+    },
+    "pipes": {
+      "targets": 3,
+      "input_cameras": 5,
+      "target_ids": [
+        "pipes_DSC_0634",
+        "pipes_DSC_0644",
+        "pipes_DSC_0645"
+      ],
+      "max_track_p95_px": 0.2638989482185433,
+      "evaluation_dir": "results/VP3_pipes-diverse-paired-replay-20261127-001",
+      "point": {
+        "coverage_delta_pp": 0.7397733809993431,
+        "common_mae_reduction_pct": 4.957386242215927,
+        "full_mae_reduction_pct": 2.85724530622118,
+        "reference_rgb_edge_mae_reduction_pct": 2.813925471399031
+      },
+      "gaussian": {
+        "coverage_delta_pp": 0.02542529585799021,
+        "common_mae_reduction_pct": 3.5607453003710168,
+        "full_mae_reduction_pct": 2.96062825191134,
+        "reference_rgb_edge_mae_reduction_pct": 1.7165713728156455
+      }
+    },
+    "terrace": {
+      "targets": 3,
+      "input_cameras": 5,
+      "target_ids": [
+        "terrace_DSC_0277",
+        "terrace_DSC_0283",
+        "terrace_DSC_0285"
+      ],
+      "max_track_p95_px": 0.3054286692469111,
+      "evaluation_dir": "results/VP3_terrace-diverse-paired-replay-20261127-001",
+      "point": {
+        "coverage_delta_pp": 16.806248972715323,
+        "common_mae_reduction_pct": -0.42225843879375957,
+        "full_mae_reduction_pct": 28.11190420239931,
+        "reference_rgb_edge_mae_reduction_pct": -4.677909682516297
+      },
+      "gaussian": {
+        "coverage_delta_pp": -0.0020545693622627446,
+        "common_mae_reduction_pct": -2.1936644248082415,
+        "full_mae_reduction_pct": -2.4435420254219817,
+        "reference_rgb_edge_mae_reduction_pct": -1.2593342563377348
+      }
+    },
+    "meadow": {
+      "targets": 3,
+      "input_cameras": 5,
+      "target_ids": [
+        "meadow_DSC_6537",
+        "meadow_DSC_6541",
+        "meadow_DSC_6560"
+      ],
+      "max_track_p95_px": 0.28348178850877603,
+      "evaluation_dir": "results/VP3_meadow-diverse-paired-replay-20261127-001",
+      "point": {
+        "coverage_delta_pp": 6.798313198553584,
+        "common_mae_reduction_pct": 6.101032367548342,
+        "full_mae_reduction_pct": 14.768070939923733,
+        "reference_rgb_edge_mae_reduction_pct": 3.1756210548617125
+      },
+      "gaussian": {
+        "coverage_delta_pp": 0.054574498685070694,
+        "common_mae_reduction_pct": 3.2677077024494476,
+        "full_mae_reduction_pct": 3.518133486072453,
+        "reference_rgb_edge_mae_reduction_pct": 1.8642543808550394
+      }
+    }
+  },
+  "total_targets": 13,
+  "relative_reduction_sign": "positive values favor B4",
+  "point": {
+    "scene_balanced_means": {
+      "coverage_delta_pp": 7.99032297830375,
+      "common_mae_reduction_pct": 4.6242024163851445,
+      "full_mae_reduction_pct": 19.600680068391462,
+      "reference_rgb_edge_mae_reduction_pct": 1.5095781090174873
+    },
+    "targets_common_mae_decreased": 10,
+    "targets_common_mae_reduction_at_least_5pct_with_coverage_loss_at_most_2pp": 6,
+    "target_common_mae_reduction_range_pct": [
+      -12.317436020806396,
+      30.395347502160224
+    ]
+  },
+  "gaussian": {
+    "scene_balanced_means": {
+      "coverage_delta_pp": 0.015666091387243834,
+      "common_mae_reduction_pct": 1.1916969200332004,
+      "full_mae_reduction_pct": 1.3913467259458425,
+      "reference_rgb_edge_mae_reduction_pct": 0.4363014952596759
+    },
+    "targets_common_mae_decreased": 10,
+    "targets_common_mae_reduction_at_least_5pct_with_coverage_loss_at_most_2pp": 4,
+    "target_common_mae_reduction_range_pct": [
+      -16.668727395441906,
+      22.100519279806562
+    ]
+  }
+}

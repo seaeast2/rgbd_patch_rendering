@@ -1,0 +1,56 @@
+[
+  {
+    "target": "delivery_DSC_0700",
+    "method": "B0",
+    "coverage": 0.7859151565581854,
+    "common_all_methods_fraction": 0.6549671782544378,
+    "common_mae": 9.778116955555948,
+    "common_psnr_db": 24.476571837256476,
+    "full_roi_mae_missing_penalty": 62.44617285092045
+  },
+  {
+    "target": "delivery_DSC_0700",
+    "method": "B1",
+    "coverage": 0.9644777798323472,
+    "common_all_methods_fraction": 0.6549671782544378,
+    "common_mae": 18.955744161927,
+    "common_psnr_db": 19.98281594471522,
+    "full_roi_mae_missing_penalty": 30.348806808842866
+  },
+  {
+    "target": "delivery_DSC_0700",
+    "method": "B2",
+    "coverage": 0.8990384615384616,
+    "common_all_methods_fraction": 0.6549671782544378,
+    "common_mae": 18.10630576582617,
+    "common_psnr_db": 20.331974200451,
+    "full_roi_mae_missing_penalty": 44.04103617069362
+  },
+  {
+    "target": "delivery_DSC_0700",
+    "method": "B3",
+    "coverage": 0.8234752527120316,
+    "common_all_methods_fraction": 0.6549671782544378,
+    "common_mae": 13.415730006646315,
+    "common_psnr_db": 22.211773729199287,
+    "full_roi_mae_missing_penalty": 58.20037444526627
+  },
+  {
+    "target": "delivery_DSC_0700",
+    "method": "B4",
+    "coverage": 0.893379407051282,
+    "common_all_methods_fraction": 0.6549671782544378,
+    "common_mae": 11.802586769713972,
+    "common_psnr_db": 22.888016839415933,
+    "full_roi_mae_missing_penalty": 40.49833836702827
+  },
+  {
+    "target": "delivery_DSC_0700",
+    "method": "B5",
+    "coverage": 0.8991617357001972,
+    "common_all_methods_fraction": 0.6549671782544378,
+    "common_mae": 13.918197377940112,
+    "common_psnr_db": 22.95301085394327,
+    "full_roi_mae_missing_penalty": 40.91868399695924
+  }
+]

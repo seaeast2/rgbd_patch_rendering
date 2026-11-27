@@ -1,0 +1,164 @@
+[
+  {
+    "target": "meadow_DSC_6537",
+    "method": "B0",
+    "coverage": 0.6896418885601578,
+    "common_all_methods_fraction": 0.5729898607001972,
+    "common_mae": 13.635558483876679,
+    "common_psnr_db": 19.44043869918663,
+    "full_roi_mae_missing_penalty": 87.93752439801118
+  },
+  {
+    "target": "meadow_DSC_6537",
+    "method": "B1",
+    "coverage": 0.9182499691814595,
+    "common_all_methods_fraction": 0.5729898607001972,
+    "common_mae": 16.878659934516165,
+    "common_psnr_db": 18.030419961589136,
+    "full_roi_mae_missing_penalty": 36.84815705128205
+  },
+  {
+    "target": "meadow_DSC_6537",
+    "method": "B2",
+    "coverage": 0.8671952046351085,
+    "common_all_methods_fraction": 0.5729898607001972,
+    "common_mae": 17.083755213270674,
+    "common_psnr_db": 17.914866118960116,
+    "full_roi_mae_missing_penalty": 49.390446509286654
+  },
+  {
+    "target": "meadow_DSC_6537",
+    "method": "B3",
+    "coverage": 0.7790927021696252,
+    "common_all_methods_fraction": 0.5729898607001972,
+    "common_mae": 18.390612639141942,
+    "common_psnr_db": 17.32847425831833,
+    "full_roi_mae_missing_penalty": 71.73972073265944
+  },
+  {
+    "target": "meadow_DSC_6537",
+    "method": "B4",
+    "coverage": 0.835663985453649,
+    "common_all_methods_fraction": 0.5729898607001972,
+    "common_mae": 15.359488768917366,
+    "common_psnr_db": 18.406153169830365,
+    "full_roi_mae_missing_penalty": 56.14664103591387
+  },
+  {
+    "target": "meadow_DSC_6537",
+    "method": "B5",
+    "coverage": 0.8575759677021696,
+    "common_all_methods_fraction": 0.5729898607001972,
+    "common_mae": 12.821335807465875,
+    "common_psnr_db": 19.63561418134587,
+    "full_roi_mae_missing_penalty": 47.56065859220907
+  },
+  {
+    "target": "meadow_DSC_6541",
+    "method": "B0",
+    "coverage": 0.38997781065088755,
+    "common_all_methods_fraction": 0.24974959935897437,
+    "common_mae": 20.285562976559568,
+    "common_psnr_db": 17.46747571853177,
+    "full_roi_mae_missing_penalty": 162.6682037413708
+  },
+  {
+    "target": "meadow_DSC_6541",
+    "method": "B1",
+    "coverage": 0.5587940705128205,
+    "common_all_methods_fraction": 0.24974959935897437,
+    "common_mae": 19.8254898633884,
+    "common_psnr_db": 17.83194739674732,
+    "full_roi_mae_missing_penalty": 122.52973732330703
+  },
+  {
+    "target": "meadow_DSC_6541",
+    "method": "B2",
+    "coverage": 0.5502997103057199,
+    "common_all_methods_fraction": 0.24974959935897437,
+    "common_mae": 19.847603769801484,
+    "common_psnr_db": 17.818114113198725,
+    "full_roi_mae_missing_penalty": 124.5855304384451
+  },
+  {
+    "target": "meadow_DSC_6541",
+    "method": "B3",
+    "coverage": 0.35285687869822485,
+    "common_all_methods_fraction": 0.24974959935897437,
+    "common_mae": 23.051765359164598,
+    "common_psnr_db": 16.551950702807893,
+    "full_roi_mae_missing_penalty": 172.87514895627876
+  },
+  {
+    "target": "meadow_DSC_6541",
+    "method": "B4",
+    "coverage": 0.44928038708086787,
+    "common_all_methods_fraction": 0.24974959935897437,
+    "common_mae": 20.768896566971563,
+    "common_psnr_db": 17.330470640115006,
+    "full_roi_mae_missing_penalty": 148.95061328895463
+  },
+  {
+    "target": "meadow_DSC_6541",
+    "method": "B5",
+    "coverage": 0.49296181582840237,
+    "common_all_methods_fraction": 0.24974959935897437,
+    "common_mae": 19.51338094430134,
+    "common_psnr_db": 17.800637070317862,
+    "full_roi_mae_missing_penalty": 137.97344725920448
+  },
+  {
+    "target": "meadow_DSC_6560",
+    "method": "B0",
+    "coverage": 0.36789632642998027,
+    "common_all_methods_fraction": 0.27806028106508873,
+    "common_mae": 16.84863766509652,
+    "common_psnr_db": 18.773079005561822,
+    "full_roi_mae_missing_penalty": 166.94867814143655
+  },
+  {
+    "target": "meadow_DSC_6560",
+    "method": "B1",
+    "coverage": 0.6530833949704142,
+    "common_all_methods_fraction": 0.27806028106508873,
+    "common_mae": 21.97220374988455,
+    "common_psnr_db": 16.465930506157207,
+    "full_roi_mae_missing_penalty": 102.79439667570678
+  },
+  {
+    "target": "meadow_DSC_6560",
+    "method": "B2",
+    "coverage": 0.6359367295364892,
+    "common_all_methods_fraction": 0.27806028106508873,
+    "common_mae": 21.98615036482867,
+    "common_psnr_db": 16.45828966530795,
+    "full_roi_mae_missing_penalty": 106.80140404133793
+  },
+  {
+    "target": "meadow_DSC_6560",
+    "method": "B3",
+    "coverage": 0.48170534393491127,
+    "common_all_methods_fraction": 0.27806028106508873,
+    "common_mae": 21.22274406576152,
+    "common_psnr_db": 16.595920887383507,
+    "full_roi_mae_missing_penalty": 143.55856036324786
+  },
+  {
+    "target": "meadow_DSC_6560",
+    "method": "B4",
+    "coverage": 0.5326599482248521,
+    "common_all_methods_fraction": 0.27806028106508873,
+    "common_mae": 20.759471691142515,
+    "common_psnr_db": 16.70667273137115,
+    "full_roi_mae_missing_penalty": 131.02678131163708
+  },
+  {
+    "target": "meadow_DSC_6560",
+    "method": "B5",
+    "coverage": 0.6229544193786982,
+    "common_all_methods_fraction": 0.27806028106508873,
+    "common_mae": 19.85944860072042,
+    "common_psnr_db": 17.048549191149974,
+    "full_roi_mae_missing_penalty": 109.09868225057528
+  }
+]

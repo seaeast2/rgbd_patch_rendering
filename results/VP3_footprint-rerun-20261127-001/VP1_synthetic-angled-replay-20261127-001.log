@@ -1,0 +1,23 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP1_patches.build_patches", "--manifest", "results/VP0_synthetic-angled-20261127-001/manifest.json", "--intersection", "footprint", "--out", "results/VP1_synthetic-angled-replay-20261127-001"]
+{
+  "points": 38400,
+  "observations": 26,
+  "pieces": 21,
+  "shared_pieces": 5,
+  "parents": 5,
+  "valid_normals": 9,
+  "multi_view_conflicts": null,
+  "matches": {
+    "v1_projected_to_v0": {
+      "overlap_pixels": 16801,
+      "assigned_existing_samples": 16973
+    }
+  },
+  "piece_size_quantiles": [
+    1.0,
+    2.0,
+    2221.0,
+    24199.20000000002,
+    29502.0
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "target_kind": "calibrated RGB",
+  "score_basis": {
+    "psnr_mae": "all-method mask intersection on 8-bit RGB",
+    "full_roi_mae": "full raster, 255 per missing channel"
+  },
+  "reference_manifest_sha256": "202354c14510979047488ca16da0d35bdcffb1fd0cc867ba45b1384e7e851978",
+  "render_manifest_sha256": {
+    "results/VP2_corridor-holdout-replay-20261127-001/manifest.json": "356d90fecd52a9bb8804d6b0e365c3851353fcb807d87a677bbe2cc1a13ed469",
+    "results/VP2_corridor-holdout-controls-replay-20261127-001/manifest.json": "e523d3d02b2ac3a8ade8f4b322618f3451cd252c413485e7e1d93e5b6dda6d7b"
+  },
+  "camera_path_sha256": "2691eed137943af9ae192f7d4c822337db7b83e3630e7cc396e38ebf43cb77b0",
+  "code_sha256": "a1fcf90309912ac7c4c54c7c778341f8bb5e05f5616272dd3b09318cbffb28c1",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "904a80c7bad26e66573adbe6bf7d305add027613"
+  }
+}

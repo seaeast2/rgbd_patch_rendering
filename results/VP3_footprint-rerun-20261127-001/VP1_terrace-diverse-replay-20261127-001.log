@@ -1,0 +1,59 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP1_patches.build_patches", "--manifest", "results/VP0_terrace-diverse-aligned-20261127-001/manifest.json", "--intersection", "footprint", "--grouping-code", "../vggt_omega_adop/experiments/single_view_grouping", "--graph-policy", "../vggt_omega_adop/results/single_view_grouping/sg-comparison-20261126-001", "--out", "results/VP1_terrace-diverse-replay-20261127-001"]
+{
+  "points": 1297920,
+  "observations": 30394,
+  "pieces": 13893,
+  "shared_pieces": 9405,
+  "parents": 305,
+  "valid_normals": 2264,
+  "multi_view_conflicts": null,
+  "matches": {
+    "v1_projected_to_v0": {
+      "overlap_pixels": 94637,
+      "assigned_existing_samples": 127763
+    },
+    "v2_projected_to_v0": {
+      "overlap_pixels": 139390,
+      "assigned_existing_samples": 163666
+    },
+    "v3_projected_to_v0": {
+      "overlap_pixels": 181017,
+      "assigned_existing_samples": 197768
+    },
+    "v4_projected_to_v0": {
+      "overlap_pixels": 51905,
+      "assigned_existing_samples": 188241
+    },
+    "v2_projected_to_v1": {
+      "overlap_pixels": 52207,
+      "assigned_existing_samples": 54055
+    },
+    "v3_projected_to_v1": {
+      "overlap_pixels": 22993,
+      "assigned_existing_samples": 18804
+    },
+    "v4_projected_to_v1": {
+      "overlap_pixels": 5619,
+      "assigned_existing_samples": 5162
+    },
+    "v3_projected_to_v2": {
+      "overlap_pixels": 10164,
+      "assigned_existing_samples": 2000
+    },
+    "v4_projected_to_v2": {
+      "overlap_pixels": 4097,
+      "assigned_existing_samples": 2852
+    },
+    "v4_projected_to_v3": {
+      "overlap_pixels": 3014,
+      "assigned_existing_samples": 1888
+    }
+  },
+  "piece_size_quantiles": [
+    1.0,
+    4.0,
+    53.0,
+    2322.24,
+    57425.0
+  ]
+}

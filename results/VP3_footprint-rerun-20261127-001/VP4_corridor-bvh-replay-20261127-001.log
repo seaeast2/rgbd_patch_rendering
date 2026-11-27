@@ -1,0 +1,64 @@
+["/home/hlee221212/works/gradresearch/rgbd_patch_rendering/../vggt_omega_adop/.venvs/w0-py311/bin/python", "-m", "experiments.VP4_cpp_renderer.benchmark_bvh", "--binary", "/tmp/rgbd-vp4-build/vp4_renderer", "--patches", "results/VP1_corridor-replay-20261127-001", "--path", "results/VP0_corridor-20261127-001/camera_path.json", "--out", "results/VP4_corridor-bvh-replay-20261127-001"]
+60 frames: observations, submission counts, winners, RGB and float depth are identical
+{
+  "linear": {
+    "visibility_ms": [
+      2.65428,
+      2.784857
+    ],
+    "selection_ms": [
+      0.0107525,
+      0.0162955
+    ],
+    "draw_ms": [
+      0.993665,
+      1.244556
+    ],
+    "presentation_ms": [
+      0.0,
+      0.0
+    ],
+    "total_ms": [
+      3.652685,
+      4.008609
+    ],
+    "submitted": [
+      305495.0,
+      308721.0
+    ],
+    "measured_frames": 600,
+    "throughput_fps": 270.9065039572103,
+    "box_tests_mean": 2718.0,
+    "visited_observations_mean": 2718.0
+  },
+  "bvh": {
+    "visibility_ms": [
+      2.6299,
+      2.771051
+    ],
+    "selection_ms": [
+      0.011362500000000001,
+      0.016624949999999996
+    ],
+    "draw_ms": [
+      0.9817065,
+      1.2267834999999998
+    ],
+    "presentation_ms": [
+      0.0,
+      0.0
+    ],
+    "total_ms": [
+      3.622925,
+      3.9880569999999995
+    ],
+    "submitted": [
+      305495.0,
+      308721.0
+    ],
+    "measured_frames": 600,
+    "throughput_fps": 273.15322414018027,
+    "box_tests_mean": 973.7666666666667,
+    "visited_observations_mean": 2717.883333333333
+  }
+}

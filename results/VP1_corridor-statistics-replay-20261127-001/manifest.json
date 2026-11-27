@@ -1,0 +1,13 @@
+{
+  "stage": "VP1",
+  "status": "passed",
+  "unit": "source view and local patch ID",
+  "patch_manifest_sha256": "a84581c90c76dd2110bef585075f60970f913df5aaba87ede00617c343c8f1a8",
+  "statistics_sha256": "85728f5e1e40ac8ba8e29306f480e39f5435add8a93d3444e854a48c64c3cf56",
+  "patch_count": 85,
+  "point_count": 519168,
+  "confidence": "arithmetic mean of valid raw confidence and within-view percentiles",
+  "normals": "normalized mean of valid local normals, oriented toward source camera",
+  "depth": "arithmetic mean along source camera Z, mean position also saved for viewport Z",
+  "code_sha256": "68dca57b8d30e957af65a90a0ccde39bdc9bf225cb334ecc90c4eec25f18b7e9"
+}

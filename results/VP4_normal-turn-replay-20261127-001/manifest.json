@@ -1,0 +1,79 @@
+{
+  "stage": "VP4",
+  "status": "passed",
+  "same_camera_for_normals_on_off": true,
+  "forward_camera_separations": 24.0,
+  "forward_distance_prediction_world_units": 2.108253186128054,
+  "turn_yaw_degrees": 180,
+  "normal_policy": "C++ B4 valid observation normals; dot(normal,camera-center)<0 suppresses observation",
+  "metrics": {
+    "start": {
+      "normals_on": {
+        "coverage": 0.9733881903353058,
+        "selected_observations": 2156,
+        "selected_backface_observations": 0,
+        "winning_backface_pixels": 0,
+        "winning_backface_observations": 0,
+        "winning_pixels_with_unknown_normal": 74217
+      },
+      "normals_off": {
+        "coverage": 0.9735268737672583,
+        "selected_observations": 2159,
+        "selected_backface_observations": 3,
+        "winning_backface_pixels": 55,
+        "winning_backface_observations": 3,
+        "winning_pixels_with_unknown_normal": 74217
+      },
+      "changed_winners": 55,
+      "off_backface_pixels_that_became_empty": 36,
+      "off_backface_pixels_replaced_by_other_observations": 19
+    },
+    "far_forward": {
+      "normals_on": {
+        "coverage": 0.017027243589743588,
+        "selected_observations": 54,
+        "selected_backface_observations": 0,
+        "winning_backface_pixels": 0,
+        "winning_backface_observations": 0,
+        "winning_pixels_with_unknown_normal": 4191
+      },
+      "normals_off": {
+        "coverage": 0.020925788954635108,
+        "selected_observations": 56,
+        "selected_backface_observations": 2,
+        "winning_backface_pixels": 1426,
+        "winning_backface_observations": 2,
+        "winning_pixels_with_unknown_normal": 3779
+      },
+      "changed_winners": 1426,
+      "off_backface_pixels_that_became_empty": 1012,
+      "off_backface_pixels_replaced_by_other_observations": 414
+    },
+    "far_turned_back": {
+      "normals_on": {
+        "coverage": 0.15174278846153846,
+        "selected_observations": 1790,
+        "selected_backface_observations": 0,
+        "winning_backface_pixels": 0,
+        "winning_backface_observations": 0,
+        "winning_pixels_with_unknown_normal": 14776
+      },
+      "normals_off": {
+        "coverage": 0.17214851454635108,
+        "selected_observations": 1834,
+        "selected_backface_observations": 47,
+        "winning_backface_pixels": 9052,
+        "winning_backface_observations": 42,
+        "winning_pixels_with_unknown_normal": 13427
+      },
+      "changed_winners": 9196,
+      "off_backface_pixels_that_became_empty": 5422,
+      "off_backface_pixels_replaced_by_other_observations": 3630
+    }
+  },
+  "base_camera_path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6",
+  "patch_manifest_sha256": "a84581c90c76dd2110bef585075f60970f913df5aaba87ede00617c343c8f1a8",
+  "scene_sha256": "8642d577d7b03b6ee020a9d822664446271ae8deeac7d279de74311fb120ad9b",
+  "renderer_sha256": "ae50c4bcec1d2f5a47af3fff50a54de94b065f35de798ac4c6ce9c18aee38b75",
+  "code_sha256": "575bcf9c80e9bd95c9ca8111a3277ab853a606eefd46e639dff6aa70176dba21"
+}
