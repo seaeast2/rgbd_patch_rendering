@@ -1,0 +1,42 @@
+{
+  "stage": "VP3",
+  "revision": "003",
+  "kind": "thesis editorial revision",
+  "previous_revision": "VP3_thesis-draft-20261127-002",
+  "editable_manuscript": "docs/VP3_thesis-draft-20261127-003/thesis_draft.md",
+  "manuscript_sha256": "df87609ef797b8533d3dc72295ea5ea5277745a4a7f03687fa762862de6e86c0",
+  "outputs_sha256": {
+    "thesis_draft.pdf": "85fb678a24266e180f609d489e47907661741a64877a34a828763b29282a6041",
+    "thesis_draft.docx": "a967d2da589498d6961bce20a5d0abbe90a04a46757420ed5cc1177fec8df29b"
+  },
+  "sources_sha256": {
+    "results/VP3_eth3d-diverse-holdouts-20261127-001/per_target.csv": "ea084decdab005f8eda5b778bdaa1c8cf62bd4351f20e687d29ec51b9d1db5b1",
+    "results/VP3_eth3d-diverse-holdouts-20261127-001/summary.json": "5dc14ed1c80bd6401386dc26c9a22c5303ef0d059795a111662f51e39f103b26",
+    "results/VP3_selection-granularity-20261127-001/summary.json": "141a0b85e140eaf3e3e58038111fa85a4a02be2f43fb04d1fb1d97f09a29e6fa",
+    "results/VP3_office-diverse-eval-20261127-001/gaussian.csv": "d453f2432e777bcd8f46e24402f5a993370228bda79273e52ce372c16b6c8602",
+    "results/VP3_corridor-floor-near-footprint-20261127-001/manifest.json": "f71f6358feef61095e3afa278577b821310249ce8562a417024d979bce75b6e3",
+    "results/VP3_corridor-floor-wide-footprint-20261127-001/manifest.json": "7723e399b9c7a4493f363a1bdb547f1979a3178fd99fe6f3534cbc806b1a97d0",
+    "results/VP4_corridor-overhead-20261127-002/manifest.json": "f4cbce399af303ddbb8ad48e1884808e261393ef00ec1b3da15a63156839298c",
+    "results/VP4_corridor-intersection-speed-20261127-001/summary.json": "6c7014089f989568b3bff6ed835ec06a719ef3283fb60ac003ed5c473db0dc94"
+  },
+  "derived_figures_sha256": {
+    "holdout_effects.png": "b49c6bb9c572823c3b3fff16f69a1430064d89fafddd6ec345c4fff595af0e35",
+    "office_views.png": "75ab294330951a258b0f320142fa3c248ae6495424456204309ebd11d55900b2",
+    "overhead_views.png": "cb6a8c1581c8c99758599eca8c2f8b99e0d35e48c84a5d0d206826bf84da1c72",
+    "selection_example.png": "5f6aff341e79d45c04df7bd28a9fb9a55dc93727c69287a46aa7a6736a0f73e8"
+  },
+  "verification": {
+    "a4_pdf_pages": 38,
+    "figures": 9,
+    "tables": 14,
+    "numbered_equations": 13,
+    "editable_word_equations_including_inline": 47,
+    "real_holdouts": 13,
+    "gaussian_threshold_met": [
+      "office_DSC_0250",
+      "pipes_DSC_0645",
+      "meadow_DSC_6541",
+      "terrace_DSC_0285"
+    ]
+  }
+}
