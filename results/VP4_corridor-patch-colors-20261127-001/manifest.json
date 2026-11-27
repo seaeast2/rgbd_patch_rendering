@@ -1,0 +1,11 @@
+{
+  "stage": "VP4",
+  "status": "passed",
+  "host_x11_framebuffer_exact": true,
+  "matches_b4_piece_buffer_exactly": true,
+  "frame": 0,
+  "visible_pieces": 7110,
+  "observations_sha256": "a47b94fcc1d9dbfdd83ac6a8d2dcc687d2f59558bd5846400961c2df26874657",
+  "reference_sha256": "7e68e6b7dd9ea3dd91f0cc67d4de887024c5954d1cbf705e25f3591d9cf6a08d",
+  "image_sha256": "6facc78f618200cfc61f00b3b35e2f5946a30b5d8bc3bff40cbb5e27219e30b6"
+}

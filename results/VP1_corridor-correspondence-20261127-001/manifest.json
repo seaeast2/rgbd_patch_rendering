@@ -1,0 +1,38 @@
+{
+  "stage": "VP1",
+  "status": "reciprocal_matches_verified",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "vp0_manifest": "results/VP0_corridor-20261127-001/manifest.json",
+  "vp0_manifest_sha256": "0e8c3172a711c0749bcc0dcf73c59403376a6f9f177053b05bdfa2475fa20ca6",
+  "code_sha256": "819130ff64af68dc08416f617ce7a0b3093231bb15712b032a1ad1cad8a307cb",
+  "source_ids": [
+    "delivery_DSC_0701",
+    "delivery_DSC_0702"
+  ],
+  "depth_threshold": 0.05,
+  "forward": {
+    "source_valid_pixels": 259584,
+    "forward_winners": 215870,
+    "lost_forward_visibility": 43714,
+    "lost_reciprocal_visibility": 44559,
+    "failed_depth_agreement": 49,
+    "failed_round_trip": 0,
+    "accepted": 171262
+  },
+  "reverse": {
+    "source_valid_pixels": 259584,
+    "forward_winners": 215731,
+    "lost_forward_visibility": 43853,
+    "lost_reciprocal_visibility": 44420,
+    "failed_depth_agreement": 49,
+    "failed_round_trip": 0,
+    "accepted": 171262
+  },
+  "reciprocal_pair_set_equal": true
+}

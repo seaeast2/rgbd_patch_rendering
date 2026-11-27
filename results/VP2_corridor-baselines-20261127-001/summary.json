@@ -1,0 +1,37 @@
+{
+  "B1": {
+    "frame_count": 60,
+    "submitted_points": 519168,
+    "central_coverage_mean": 0.9931351701183431,
+    "central_coverage_min": 0.9907390285996055,
+    "raster_ms_p50_p95": [
+      66.82064902270213,
+      72.81900049711112
+    ]
+  },
+  "B2_size1": {
+    "frame_count": 60,
+    "submitted_points": 412423,
+    "central_coverage_mean": 0.8748586680997289,
+    "central_coverage_min": 0.8694218441814595,
+    "raster_ms_p50_p95": [
+      63.7177195167169,
+      68.72004349133931
+    ],
+    "voxel_size_world_units": 0.0021989352405845843,
+    "fused_groups": 66802
+  },
+  "B2_size2": {
+    "frame_count": 60,
+    "submitted_points": 261593,
+    "central_coverage_mean": 0.6247029702652449,
+    "central_coverage_min": 0.6210167036489151,
+    "raster_ms_p50_p95": [
+      38.28985200379975,
+      39.16053475404624
+    ],
+    "voxel_size_world_units": 0.004397870481169169,
+    "fused_groups": 88628
+  },
+  "selected_B2": "B2_size1"
+}

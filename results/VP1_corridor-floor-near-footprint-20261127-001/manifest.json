@@ -1,0 +1,61 @@
+{
+  "stage": "VP1",
+  "status": "passed",
+  "schema_version": 2,
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "vp0_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_corridor-floor-near-20261127-001/manifest.json",
+  "vp0_manifest_sha256": "1f7452b84ca200a63b26e90f3827067e7f796645c034e43f72ceedc6754f30a7",
+  "labels": {
+    "summary": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001/summary.json",
+    "summary_sha256": "af2dac0ddb3cbbcab1e65db64aa7ca4dd504534b54323d286aac1e18e5ed7201",
+    "imported_array": "native_full, independent of source projection footprint",
+    "native_label_sources": {
+      "delivery_DSC_0702": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001/delivery_DSC_0699__to__delivery_DSC_0702/pair.npz": "babcb2d409ec6bab25a3db185b73f3c26e70efe8eb13526c0acb0f18c3704c12",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001/delivery_DSC_0701__to__delivery_DSC_0702/pair.npz": "2c0605a6b7766e1d3613e6dc8f792579ba42f9fafa759212f318a6ecc6506967"
+      },
+      "delivery_DSC_0701": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001/delivery_DSC_0699__to__delivery_DSC_0701/pair.npz": "534a551aecec8c5ca8614f9921d127466ea8ed78de3fe0e8d85aae4e5d0b2be6",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001/delivery_DSC_0702__to__delivery_DSC_0701/pair.npz": "8c2bd622e9e3c799132a8aa89ee0905f8d79edf2a771da23e5f8b0f454915c37"
+      }
+    },
+    "graph_parameters": [
+      1.0,
+      1000,
+      1.0
+    ],
+    "graph_sha256": "799e4ea27efe5e6807752a4f136645850e81b6f3a0427e039a092324e9bbd3ed",
+    "config_sha256": "7552ceb953f6c7177a03f198bb97caa3713b56e916c2102f5df2ff8361c67deb"
+  },
+  "anchor_order": [
+    "delivery_DSC_0702",
+    "delivery_DSC_0701"
+  ],
+  "intersection": "footprint",
+  "depth_threshold": 0.05,
+  "coordinate_convention": "world, camera-Z",
+  "relation_candidate_status": {
+    "0": "accepted",
+    "1": "failed_reciprocal_visibility",
+    "2": "failed_depth_agreement",
+    "3": "failed_round_trip"
+  },
+  "code_sha256": {
+    "build_patches.py": "eccdc3fd949f40ff74be64c5b5e014517d0bc4ee60e6a03cd4c690fa1e03a4a2",
+    "correspondence.py": "937033930c5a4875b3fe962056c1be0baa635b90f69dfe9900b345b7dc0e151f",
+    "freeze_manifest.py": "02b91743e49860625f459e8627f4adf94c91e7c7db106fb1089fd81d9d8b2805",
+    "footprint_projection.py": "a0ec44b9190aa064338011c1048334f50bcbd41fcc40da74da72b2244df0420a"
+  },
+  "output_sha256": {
+    "relations.npz": "6dfa38ff4358caa55e537783561df2053475a6bdadbc16f925ffc25f58329ef6",
+    "pieces.npz": "dae224c56084f3eae5ffc7164e78dc6b2d8252a43358ffca71f0123446365ded",
+    "observations.npz": "3b75834c4a91c87877ca11868b91cae6d8aded445a16285c7508eb44c4ba2ac5",
+    "points.npz": "2f31622de365efd9626e8ad8c84af8bdecbbaa695409faeafa1856acb12bf770"
+  }
+}

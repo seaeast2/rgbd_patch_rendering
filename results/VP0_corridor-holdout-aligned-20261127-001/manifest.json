@@ -1,0 +1,474 @@
+{
+  "stage": "VP0",
+  "status": "passed_real_holdout",
+  "scene": "corridor_holdout",
+  "split_sha256": "e33bd947fa2d2135a0d5fce2e8bb89f6e70f5caccef4dc2a9fb9894c7df04bcb",
+  "views": [
+    {
+      "id": "delivery_DSC_0697",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0697.JPG",
+      "rgb_sha256": "5bfa1e7cd00ddab1671c85e53a7f4f4d20b909d5bda76f34d401886addff0263",
+      "original_wh": [
+        6208,
+        4135
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6208,
+        4135
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          340.7883605957031,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          341.43853759765625,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9999999403953552,
+          0.0001751748932292685,
+          0.0002545646275393665,
+          1.9768252968788147e-05
+        ],
+        [
+          -0.00017520622350275517,
+          1.0,
+          0.00012305575364734977,
+          4.6446919441223145e-05
+        ],
+        [
+          -0.0002545430907048285,
+          -0.00012310035526752472,
+          0.9999999403953552,
+          0.00012709945440292358
+        ]
+      ],
+      "center": [
+        -1.97277617132092e-05,
+        -4.643473635483497e-05,
+        -0.0001271101946858363
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_corridor-holdout-inference-20261127-001/cache/delivery_DSC_0697/prediction.npz",
+      "prediction_sha256": "b92b0c5360df44656510b57780b7d60e9d1698964a7fb493760c01531c0ea992",
+      "frame_metadata_sha256": "14b50adfe092ef1fa89140ac8463e3785e6486ae4f5893199b13f078b9882662"
+    },
+    {
+      "id": "delivery_DSC_0698",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0698.JPG",
+      "rgb_sha256": "111badc1820ccbcbd6229d6e5cbc89e2e752e16f9d37fa92a4b2465fb749733a",
+      "original_wh": [
+        6208,
+        4135
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6208,
+        4135
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          340.857421875,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          341.3863525390625,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9836550951004028,
+          0.010642247274518013,
+          -0.17974820733070374,
+          0.10173504799604416
+        ],
+        [
+          -0.010374978184700012,
+          0.9999432563781738,
+          0.002426972147077322,
+          -0.000988425686955452
+        ],
+        [
+          0.1797638237476349,
+          -0.0005224195192568004,
+          0.9837096333503723,
+          0.007454194128513336
+        ]
+      ],
+      "center": [
+        -0.10142244764603095,
+        -9.04257206437273e-05,
+        0.010956328808521387
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_corridor-holdout-inference-20261127-001/cache/delivery_DSC_0698/prediction.npz",
+      "prediction_sha256": "eaf879b91a12209def9da4942a5503600a956a7e1338d7f9e71ab6405fb21d3e",
+      "frame_metadata_sha256": "4d31bfd592d10a83d2f9dac0b04db21a2a9be853e7d4c5e75d3b81e5b310b304"
+    },
+    {
+      "id": "delivery_DSC_0699",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0699.JPG",
+      "rgb_sha256": "9b0bae274c0efe1358533b9abde7fe6f9d6bfb214799f653e289ca5ed6c55a79",
+      "original_wh": [
+        6208,
+        4135
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6208,
+        4135
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          340.2509765625,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          341.1706848144531,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9846614003181458,
+          0.006924960296601057,
+          -0.17433874309062958,
+          0.19835872948169708
+        ],
+        [
+          -0.006599073763936758,
+          0.9999752044677734,
+          0.0024488873314112425,
+          -0.0003274083137512207
+        ],
+        [
+          0.17435137927532196,
+          -0.0012608506949618459,
+          0.9846826791763306,
+          -0.007397593930363655
+        ]
+      ],
+      "center": [
+        -0.19402856422331183,
+        -0.0010555533921053006,
+        0.04186669597577407
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_corridor-holdout-inference-20261127-001/cache/delivery_DSC_0699/prediction.npz",
+      "prediction_sha256": "9e3c5c1c593e88ea4e425cdf013c82eb31b51f78abf6fed8d121a4a1ce48e47d",
+      "frame_metadata_sha256": "13f9c6ffb235b60b692122f27fa23d4e1026b6213be25f0f4a63998080f82cb3"
+    },
+    {
+      "id": "delivery_DSC_0701",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0701.JPG",
+      "rgb_sha256": "c9bf2e69264664b01270eeae47247822802af6b6d3d5eb3a19cf8eed86d9f11a",
+      "original_wh": [
+        6208,
+        4135
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6208,
+        4135
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          340.9563293457031,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          342.3987731933594,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.990185022354126,
+          -0.012677582912147045,
+          0.13918642699718475,
+          0.3604885935783386
+        ],
+        [
+          0.01263814140111208,
+          0.9999194741249084,
+          0.0011672303080558777,
+          0.004897458478808403
+        ],
+        [
+          -0.13919000327587128,
+          0.0006032837554812431,
+          0.9902654886245728,
+          -0.10899661481380463
+        ]
+      ],
+      "center": [
+        -0.37218354003652826,
+        -0.0002611841855863911,
+        0.05775475025163844
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_corridor-holdout-inference-20261127-001/cache/delivery_DSC_0701/prediction.npz",
+      "prediction_sha256": "e19f4066270b6b0654b0df6aa04311cc2c44722905d931f85f60985ecb6d9702",
+      "frame_metadata_sha256": "acbd56838c550bcacf80ebc6a82e0d797ca86dae6275456e9831490113e025b4"
+    },
+    {
+      "id": "delivery_DSC_0702",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0702.JPG",
+      "rgb_sha256": "b971bec10b4637bee4e1bc2cf6fe818e1e1d2d91291204004fa3ff4fa0a910a0",
+      "original_wh": [
+        6208,
+        4135
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6208,
+        4135
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          340.53472900390625,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          341.9559020996094,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9854164719581604,
+          -0.015986669808626175,
+          0.16940727829933167,
+          0.4430866539478302
+        ],
+        [
+          0.015261692926287651,
+          0.9998679757118225,
+          0.005580849014222622,
+          0.006034117192029953
+        ],
+        [
+          -0.16947412490844727,
+          -0.0029140186961740255,
+          0.9855303168296814,
+          -0.1304865926504135
+        ]
+      ],
+      "center": [
+        -0.458831079250397,
+        0.000669919120686726,
+        0.05350271340374503
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_corridor-holdout-inference-20261127-001/cache/delivery_DSC_0702/prediction.npz",
+      "prediction_sha256": "2bcfd4afe4419835d7f7a97448b6bd6dc0d7a01efb2407ed217dd5617f8bc6d5",
+      "frame_metadata_sha256": "354da719bcc92e9fff95c580f3fcead7e1412ac7af0248a692d2b6916c377beb"
+    }
+  ],
+  "inference_sha256": "a6a1e2bb103f1f92d819731aeea668458d44f0dc393c8054d42895f770255187",
+  "joint_input_order": [
+    "delivery_DSC_0697",
+    "delivery_DSC_0698",
+    "delivery_DSC_0699",
+    "delivery_DSC_0701",
+    "delivery_DSC_0702"
+  ],
+  "camera_path_sha256": "2691eed137943af9ae192f7d4c822337db7b83e3630e7cc396e38ebf43cb77b0",
+  "self_projection": {
+    "delivery_DSC_0697": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 1.835308988932492e-05,
+      "max_camera_z_abs_error": 2.8175158917065346e-07,
+      "max_camera_z_rel_error": 3.9284960207784856e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    },
+    "delivery_DSC_0698": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 3.212426498512123e-05,
+      "max_camera_z_abs_error": 4.096421681865081e-07,
+      "max_camera_z_rel_error": 5.3252696511286566e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    },
+    "delivery_DSC_0699": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 2.358039806939411e-05,
+      "max_camera_z_abs_error": 2.2547708233844332e-07,
+      "max_camera_z_rel_error": 3.1004146105614207e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    },
+    "delivery_DSC_0701": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 3.511253098549427e-05,
+      "max_camera_z_abs_error": 2.780670298463406e-07,
+      "max_camera_z_rel_error": 7.96010890017964e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    },
+    "delivery_DSC_0702": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 3.274169609750215e-05,
+      "max_camera_z_abs_error": 1.753766438739035e-07,
+      "max_camera_z_rel_error": 3.518965782191684e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    }
+  },
+  "sim3_predicted_to_colmap": {
+    "rotation": [
+      [
+        -0.2986280186940302,
+        0.05622998125637907,
+        -0.9527116539954705
+      ],
+      [
+        0.954359470623175,
+        0.01299842121512304,
+        -0.29837734813113237
+      ],
+      [
+        -0.004394005317552019,
+        -0.9983332260592258,
+        -0.057545307918611704
+      ]
+    ],
+    "scale": 7.858584563944609,
+    "translation": [
+      -0.5990236181754904,
+      3.3621527353697744,
+      -3.470054748828586
+    ]
+  },
+  "input_only_fit": {
+    "angular_error_deg": [
+      0.10894967362460818,
+      0.030381143808310824,
+      0.0522006484477588,
+      0.06453704758111972,
+      0.07622093035359885
+    ],
+    "max_rotation_error_deg": 0.10894967362460818,
+    "center_error_world": [
+      0.004539350911198406,
+      0.00411886372690032,
+      0.004042761852434026,
+      0.006340599561362402,
+      0.005037055863669266
+    ],
+    "center_rmse_over_span": 0.001346757101878857,
+    "max_center_error_over_span": 0.0017467838992237816,
+    "calibrated_span": 3.6298706234812297
+  },
+  "targets": [
+    {
+      "id": "delivery_DSC_0700",
+      "rgb_sha256": "d04bcc83d003aad6f4d3497a76a6ccbaad30a074fdc2d4b8aa9dd3fb771ddc2c",
+      "raw_colmap_to_output_grid": [
+        [
+          0.10051546391752578,
+          0.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.10060459492140265,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "calibration_track_count": 2618,
+      "calibration_track_p95_px": 0.2739594932779228,
+      "points3D_sha256": "0c6e6679bca94dd96e42296296be35bdee02d520cd3178cd0d322f10da5b4995"
+    }
+  ],
+  "gates": {
+    "max_rotation_error_deg": 8.0,
+    "center_rmse_over_span": 0.12,
+    "max_center_error_over_span": 0.2,
+    "calibration_track_p95_px": 1.0
+  },
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "code_sha256": "3d99df885b6763a9eb35a5793b59a7c791c8c73fc2331537789abf374e4a76a1"
+}

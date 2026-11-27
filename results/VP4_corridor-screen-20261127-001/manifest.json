@@ -1,0 +1,39 @@
+{
+  "stage": "VP4",
+  "status": "passed",
+  "display": ":0",
+  "execution_context": "host outside sandbox, X11 TrueColor window",
+  "timing_scope": "present includes RGB packing, XPutImage and XSync; no monitor refresh cap",
+  "warmup_paths": 1,
+  "cpu_parity_manifest_sha256": "515aa21b26c5a781a9fe2eb178ddcd4da5742b8f1fb8329a013b206fefb5b1e2",
+  "scene_sha256": "cd683c49d67868a43192205d906aed5faedf40df053763b6f02a977f57dd2c5f",
+  "binary_sha256": "60f26461067f2bf9d5bb8610a5a1a89dca05d29bcf62847c7e6090ac75364437",
+  "metrics": {
+    "visibility_ms": [
+      3.116615,
+      3.1582865
+    ],
+    "selection_ms": [
+      0.07132949999999999,
+      0.08044705
+    ],
+    "draw_ms": [
+      1.523255,
+      1.673608
+    ],
+    "presentation_ms": [
+      2.14292,
+      2.6243260000000004
+    ],
+    "total_ms": [
+      6.877560000000001,
+      7.426414
+    ],
+    "submitted": [
+      345848.5,
+      347725.0
+    ],
+    "measured_frames": 300,
+    "throughput_fps": 144.45061403717042
+  }
+}

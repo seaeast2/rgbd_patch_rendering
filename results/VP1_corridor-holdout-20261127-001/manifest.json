@@ -1,0 +1,47 @@
+{
+  "stage": "VP1",
+  "status": "passed",
+  "schema_version": 1,
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "vp0_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_corridor-holdout-aligned-20261127-001/manifest.json",
+  "vp0_manifest_sha256": "202354c14510979047488ca16da0d35bdcffb1fd0cc867ba45b1384e7e851978",
+  "labels": {
+    "policy": "RGB + log depth, frozen target-64 settings",
+    "parameters": [
+      1.0,
+      1000,
+      1.0
+    ],
+    "input_sha256": {
+      "../vggt_omega_adop/results/single_view_grouping/sg-comparison-20261126-001/config.json": "7552ceb953f6c7177a03f198bb97caa3713b56e916c2102f5df2ff8361c67deb",
+      "../vggt_omega_adop/results/single_view_grouping/sg-comparison-20261126-001/graph.so": "799e4ea27efe5e6807752a4f136645850e81b6f3a0427e039a092324e9bbd3ed",
+      "../vggt_omega_adop/experiments/single_view_grouping/grouping.py": "7e7c7ecaf9c6afaeaee821117e19c09e2fb6ce2e6927be9e794760c17eb2ebdb"
+    }
+  },
+  "anchor_order": [
+    "delivery_DSC_0697",
+    "delivery_DSC_0698",
+    "delivery_DSC_0699",
+    "delivery_DSC_0701",
+    "delivery_DSC_0702"
+  ],
+  "depth_threshold": 0.05,
+  "coordinate_convention": "world, camera-Z",
+  "code_sha256": {
+    "build_patches.py": "3ec8dd872cdc33d0084a7c7e2ea77abbe1f4ee52011ae6c84260c73f38bfbe24",
+    "correspondence.py": "819130ff64af68dc08416f617ce7a0b3093231bb15712b032a1ad1cad8a307cb",
+    "freeze_manifest.py": "ead6f6e952dd414eb753dbab6924fc8038830640d0148cbf3ae26ddde1509475"
+  },
+  "output_sha256": {
+    "relations.npz": "0eb922a47803529926f77c225e2ac5d0171836a815d6593ab48f970965da3457",
+    "pieces.npz": "b413dccaae207589f17d93b442345ee17362fbe534498c38c4b7a4a99523a0f2",
+    "observations.npz": "53a33fe704ef401e91f619c542dd2eaf5a3b33346896fc9d14fdd1fa6e53c418",
+    "points.npz": "853ff714004ae5573bbb9cd95798c47b89d57d54bef6d599d4637327163377d4"
+  }
+}

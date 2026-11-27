@@ -1,0 +1,17 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "reference_kind": "passed_synthetic_generation",
+  "metric_scope": "mean over central frames with 0.1 <= path alpha <= 0.9; source-change MAE conditional",
+  "rgb_mae": "8-bit channel average; common mask per backend; full-raster missing pixels penalized 255",
+  "reference_rgb_edge_band": "top 10% GT luminance gradients dilated by 2 pixels; common-valid only",
+  "coverage": "point winner or Gaussian alpha >= 0.5",
+  "camera_path_sha256": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1",
+  "inputs": {
+    "results/VP2_synthetic-aligned-selection-granularity-20261127-001/manifest.json": "d33c2cc3f115e9e8c1bda9d6711c01a4913c748d97cd705976bf238c3d9ea797",
+    "results/VP5_synthetic-aligned-selection-granularity-B3-20261127-001/manifest.json": "6a73311d13e230913ab21ee4fe974aa56d525e910ebdff6199da23ab435df32e",
+    "results/VP5_synthetic-aligned-selection-granularity-B4-20261127-001/manifest.json": "6d8725b78f53b46b91e5a96583e9eb57ff7a46bcea1f443a2ab392a76dfcd67d",
+    "results/VP0_synthetic-aligned-20261127-001/manifest.json": "efd3936de33d0363d26f6779430c09875c24cd4dfc3132d40d3d9d73ac314a06"
+  },
+  "code_sha256": "96b2b4ad707516df7d956942225e76c4d232f3a516bc0bec8a7415e2dff7a696"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "frames_per_case": 60,
+  "equal_partitions": "all point raster buffers equal except B3 fallback metadata; Gaussian raster buffers byte-identical",
+  "bias_pair": "all VP2 selection and raster geometry buffers and all target GT buffers identical byte for byte",
+  "biased_input_pixel_count": 9600,
+  "unbiased_source_inputs": "geometry and RGB identical"
+}

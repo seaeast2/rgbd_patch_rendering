@@ -1,0 +1,45 @@
+{
+  "stage": "VP5",
+  "status": "passed",
+  "method": "B4",
+  "backend": "gsplat rasterization",
+  "variant": "fixed point centers, RGB, opacity and scales",
+  "camera_path_sha256": "2691eed137943af9ae192f7d4c822337db7b83e3630e7cc396e38ebf43cb77b0",
+  "patch_manifest_sha256": "efefeb0e698b48de20b0b7568d08ac6f2612bc0c07cf37030d8272e2987e91ce",
+  "point_render_manifest_sha256": "aae10ada45318b03812212ba26ab409ff53e0dcfdcea54ff73587098b904ff6f",
+  "torch": "2.15.0+cu132",
+  "gsplat": "1.5.3",
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "capability": [
+    12,
+    0
+  ],
+  "cuda_arch_list": "12.0",
+  "environment": {
+    "execution_context": "host GPU outside filesystem sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "execution_context": "host GPU outside filesystem sandbox",
+  "scales_in_input_pixel_widths": [
+    0.8250000000000001,
+    0.8250000000000001,
+    0.18
+  ],
+  "tangent_footprint": "source-pixel",
+  "tangent_scale_multiplier": 1.5,
+  "opacity": 0.9,
+  "eps2d": 0.3,
+  "coverage_alpha_threshold": 0.5,
+  "background": "black",
+  "source_label": "largest composited source contribution",
+  "code_sha256": "b008f13eabcaf76bf1b201e7a36af385a174632fb7707d0291276b773ab0e5d7",
+  "geometry_code_sha256": "4c9a119b44fd398ff7666bc1b3a8d6489386594899911081684113e4a36a15dd",
+  "single_gaussian_witness": "passed",
+  "point_buffer_sha256": {
+    "000.npz": "3c804c0e573d0a9804fadca7986956005a425d07b9119b070dd98525f7e74bbc"
+  }
+}

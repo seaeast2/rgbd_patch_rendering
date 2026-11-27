@@ -1,0 +1,463 @@
+{
+  "stage": "VP0",
+  "status": "split_frozen",
+  "rows": [
+    {
+      "id": "pipes_DSC_0635",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0635.JPG",
+      "rgb_sha256": "d0f5a55f79373850317eab550438058e765a75ba90c2f411c9a20317a7dbb049",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0635.JPG",
+      "image_wh": [
+        6220,
+        4141
+      ],
+      "K_colmap": [
+        [
+          3430.27,
+          0,
+          3119.2
+        ],
+        [
+          0,
+          3429.23,
+          2057.75
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9984989587943982,
+          0.05462354450890793,
+          -0.0040121903974858625,
+          0.291006
+        ],
+        [
+          -0.005424767399157447,
+          0.025736562303868615,
+          -0.999654040785833,
+          0.181953
+        ],
+        [
+          -0.054501387002234745,
+          0.9981752840789349,
+          0.025994250686838305,
+          0.0599135
+        ]
+      ],
+      "center": [
+        -0.2863167664501854,
+        -0.08038279879689833,
+        0.18150021662338958
+      ]
+    },
+    {
+      "id": "pipes_DSC_0636",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0636.JPG",
+      "rgb_sha256": "9ee7dae20e0af9e656b8195aaa366b9d16b7651c2eaf2d99aeba0118a68ad151",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0636.JPG",
+      "image_wh": [
+        6220,
+        4141
+      ],
+      "K_colmap": [
+        [
+          3430.27,
+          0,
+          3119.2
+        ],
+        [
+          0,
+          3429.23,
+          2057.75
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9558633790581701,
+          0.2937981304835348,
+          -0.00280340861762135,
+          -0.456291
+        ],
+        [
+          -0.009533533547372741,
+          0.021477744141432276,
+          -0.9997238709987357,
+          0.187703
+        ],
+        [
+          -0.29365679340617784,
+          0.9556261638480685,
+          0.02333072342269643,
+          0.160552
+        ]
+      ],
+      "center": [
+        0.48508851543622267,
+        -0.023401686110251785,
+        0.18262620532957186
+      ]
+    },
+    {
+      "id": "pipes_DSC_0638",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0638.JPG",
+      "rgb_sha256": "8a5b506a2e0dd4515fb959cbeec601bb7e97efa9685414994169494f4e66dd85",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0638.JPG",
+      "image_wh": [
+        6220,
+        4141
+      ],
+      "K_colmap": [
+        [
+          3430.27,
+          0,
+          3119.2
+        ],
+        [
+          0,
+          3429.23,
+          2057.75
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.8901567839250337,
+          -0.45559208391608946,
+          -0.007533465685571311,
+          -1.14131
+        ],
+        [
+          0.0025596353615930934,
+          0.021532795319246567,
+          -0.9997648658522439,
+          0.188482
+        ],
+        [
+          0.4556471752343654,
+          0.889928194743112,
+          0.020333713438750012,
+          -0.106668
+        ]
+      ],
+      "center": [
+        1.0640653667571558,
+        -0.429103484944776,
+        0.18200861826904782
+      ]
+    },
+    {
+      "id": "pipes_DSC_0642",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0642.JPG",
+      "rgb_sha256": "c093f8318c25f408d951c8ab24b5a026942661ffb48e6fa3de1fee464c59f39a",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0642.JPG",
+      "image_wh": [
+        6220,
+        4141
+      ],
+      "K_colmap": [
+        [
+          3430.27,
+          0,
+          3119.2
+        ],
+        [
+          0,
+          3429.23,
+          2057.75
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.6288383296005586,
+          0.7775097948055719,
+          -0.006393293875340211,
+          -1.07555
+        ],
+        [
+          -0.026391098617372433,
+          0.01312551728073369,
+          -0.9995655209689264,
+          0.210537
+        ],
+        [
+          -0.7770880678140331,
+          0.6287338385815658,
+          0.028773166032646624,
+          0.717459
+        ]
+      ],
+      "center": [
+        1.2394321961772747,
+        0.3823965016765074,
+        0.18292565193199609
+      ]
+    },
+    {
+      "id": "pipes_DSC_0643",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0643.JPG",
+      "rgb_sha256": "09cee9360dcbdcd04729eb3041e9ddabcb3f0390efc85e121aa958634cf507cd",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0643.JPG",
+      "image_wh": [
+        6220,
+        4141
+      ],
+      "K_colmap": [
+        [
+          3430.27,
+          0,
+          3119.2
+        ],
+        [
+          0,
+          3429.23,
+          2057.75
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9063132237844724,
+          -0.4225027968981578,
+          -0.009366269621951667,
+          0.966163
+        ],
+        [
+          0.11338466090076565,
+          0.2644531314962737,
+          -0.9577100082562744,
+          0.278155
+        ],
+        [
+          0.40711209643759716,
+          0.8669232537284075,
+          0.2875827065022095,
+          0.295133
+        ]
+      ],
+      "center": [
+        -1.027337027942047,
+        0.07878994832554276,
+        0.19056602358516112
+      ]
+    },
+    {
+      "id": "pipes_DSC_0634",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0634.JPG",
+      "rgb_sha256": "661b824a1db24687e7ba7aa9efefc12d3efc9d95994bd75473363de7e496dcf7",
+      "role": "holdout",
+      "image_relative": "dslr_images_undistorted/DSC_0634.JPG",
+      "image_wh": [
+        6220,
+        4141
+      ],
+      "K_colmap": [
+        [
+          3430.27,
+          0,
+          3119.2
+        ],
+        [
+          0,
+          3429.23,
+          2057.75
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9874869062271818,
+          -0.15757071013356466,
+          -0.006409472511349629,
+          0.841517
+        ],
+        [
+          -0.0022551459240646443,
+          0.026529506623167498,
+          -0.9996454869578479,
+          0.181774
+        ],
+        [
+          0.15768488940520198,
+          0.987151283535779,
+          0.025842195474335472,
+          0.202188
+        ]
+      ],
+      "center": [
+        -0.8624590843914374,
+        -0.07181408697298478,
+        0.18187825700704432
+      ]
+    },
+    {
+      "id": "pipes_DSC_0644",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0644.JPG",
+      "rgb_sha256": "598d5ec54a3ec21065a2d19d92ea5f20f3abc334f90dfcfac0c98cbc1d9b5f62",
+      "role": "holdout",
+      "image_relative": "dslr_images_undistorted/DSC_0644.JPG",
+      "image_wh": [
+        6220,
+        4141
+      ],
+      "K_colmap": [
+        [
+          3430.27,
+          0,
+          3119.2
+        ],
+        [
+          0,
+          3429.23,
+          2057.75
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9796369676666936,
+          0.20075834420337524,
+          -0.002738396159290099,
+          0.0192445
+        ],
+        [
+          -0.06077243101678781,
+          0.2834958092140179,
+          -0.9570458911600841,
+          0.187231
+        ],
+        [
+          -0.1913586246008156,
+          0.9377239537256201,
+          0.2899235475087801,
+          -0.0333083
+        ]
+      ],
+      "center": [
+        -0.013847971068348834,
+        -0.025708707042092573,
+        0.18889821881016786
+      ]
+    },
+    {
+      "id": "pipes_DSC_0645",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0645.JPG",
+      "rgb_sha256": "36d186000b48caf6bef5bcc98d520ed13e44296e62e7275ae70ba2cfe1654819",
+      "role": "holdout",
+      "image_relative": "dslr_images_undistorted/DSC_0645.JPG",
+      "image_wh": [
+        6220,
+        4141
+      ],
+      "K_colmap": [
+        [
+          3430.27,
+          0,
+          3119.2
+        ],
+        [
+          0,
+          3429.23,
+          2057.75
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9790436786936851,
+          0.2034845604891793,
+          -0.008216377088551927,
+          -0.685431
+        ],
+        [
+          -0.06599878649075147,
+          0.27886098508748597,
+          -0.9580609120394092,
+          0.243451
+        ],
+        [
+          -0.19265937659943766,
+          0.9385257506528855,
+          0.28644681874608696,
+          0.136244
+        ]
+      ],
+      "center": [
+        0.7133830424060651,
+        -0.05628286227182665,
+        0.1885824671594811
+      ]
+    }
+  ],
+  "selection_rule": "calibration tracks only; eight-image clusters ranked by shared track and forward axis; maximize the minimum target track fraction supported by at least two of five sources",
+  "target_tracks_supported_by_at_least_two_inputs": {
+    "DSC_0634.JPG": 597,
+    "DSC_0644.JPG": 530,
+    "DSC_0645.JPG": 436
+  },
+  "target_track_support_fraction": {
+    "DSC_0634.JPG": 0.5952143569292123,
+    "DSC_0644.JPG": 0.5754614549402823,
+    "DSC_0645.JPG": 0.5640362225097024
+  },
+  "calibration_files": {
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/dslr_calibration_undistorted/cameras.txt": "c578c441c9fe0aa0624cca280eaa6881e48d7a8df1a106fe27482da80636aecc",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/dslr_calibration_undistorted/images.txt": "52313d210be6c18191fea051655a41f6b67a365e4ef3d99b8bc8940c63eb1256",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/dslr_calibration_undistorted/points3D.txt": "a6e8675d728a2204a78fb0c8ef73cdb20bd277f7b22001fe7e369b95e361ab92"
+  },
+  "input_frames_sha256": "d7e4bab7d4ee7013fd97a5f6ebe7c7482e021135e1c0fc43182dd631f93161b6",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "code_sha256": "8993385e4c6c0d5dbf025dd49f6dca7ff8176943b637aa6d6a2565a35acc3707"
+}

@@ -1,0 +1,92 @@
+{
+  "stage": "VP4",
+  "status": "passed",
+  "method": "C++ B4, BVH, normals enabled",
+  "elevation_world_units": 0.19128152642866206,
+  "estimated_0702_floor_clearance_world_units": 0.19128152642866206,
+  "fitted_floor_normal": [
+    -0.001861422085212914,
+    -0.9983310051343198,
+    -0.057721220494017955
+  ],
+  "floor_fit_rmse_world_units": 0.0003313853144077144,
+  "floor_roi_polygon": [
+    [
+      95,
+      402
+    ],
+    [
+      596,
+      402
+    ],
+    [
+      580,
+      274
+    ],
+    [
+      495,
+      238
+    ],
+    [
+      356,
+      239
+    ],
+    [
+      236,
+      288
+    ]
+  ],
+  "metrics": [
+    {
+      "frame": 0,
+      "pitch_degrees": null,
+      "coverage": 1.0,
+      "visible_common_pieces": 9093,
+      "visible_pieces_also_seen_from_0702": 9093,
+      "coverage_normals_off": 1.0,
+      "coverage_all_input_samples_before_patch_selection": 1.0
+    },
+    {
+      "frame": 1,
+      "pitch_degrees": 30,
+      "coverage": 0.6527559479783037,
+      "visible_common_pieces": 6054,
+      "visible_pieces_also_seen_from_0702": 5417,
+      "coverage_normals_off": 0.6532991247534516,
+      "coverage_all_input_samples_before_patch_selection": 0.7359390409270217
+    },
+    {
+      "frame": 2,
+      "pitch_degrees": 55,
+      "coverage": 0.3459573779585799,
+      "visible_common_pieces": 3962,
+      "visible_pieces_also_seen_from_0702": 3663,
+      "coverage_normals_off": 0.34596508259368836,
+      "coverage_all_input_samples_before_patch_selection": 0.38929980276134124
+    },
+    {
+      "frame": 3,
+      "pitch_degrees": 80,
+      "coverage": 0.09048323471400395,
+      "visible_common_pieces": 980,
+      "visible_pieces_also_seen_from_0702": 911,
+      "coverage_normals_off": 0.09048323471400395,
+      "coverage_all_input_samples_before_patch_selection": 0.09389638806706115
+    },
+    {
+      "frame": 4,
+      "pitch_degrees": 90,
+      "coverage": 0.0,
+      "visible_common_pieces": 0,
+      "visible_pieces_also_seen_from_0702": 0,
+      "coverage_normals_off": 0.0,
+      "coverage_all_input_samples_before_patch_selection": 0.0
+    }
+  ],
+  "has_ground_truth_for_elevated_views": false,
+  "source_path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6",
+  "camera_path_sha256": "d5e1da10ae3dc98108b0bbd71d95ba8f60b2c30a3edfbc305b240409e6d7679e",
+  "patch_manifest_sha256": "62008ce142267073c5f2ba6e68397f93c98249620911db0cbdbd2d3bba36e067",
+  "renderer_sha256": "4c47c41ecee0a78e951d31466856a60a547a76bd6bb0b28c8bd1f775dbdd47c8",
+  "code_sha256": "11e0ec04c9e9fc2f9b8f789820497b842b4b3a06dd5a4433502f9bb353aae0dd"
+}

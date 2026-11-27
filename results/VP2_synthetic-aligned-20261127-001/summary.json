@@ -1,0 +1,32 @@
+{
+  "B3": {
+    "coverage": 1.0,
+    "submitted_points": 20640.0,
+    "available_observations": 4.0,
+    "frustum_rejected": 0.0,
+    "backface_in_frustum": 0.0,
+    "unselected_pieces": 0.0,
+    "fallback_pieces": 0.5,
+    "fallback_points": 720.0,
+    "collisions": 0.0,
+    "render_ms": 4.249018070064873
+  },
+  "B4": {
+    "coverage": 1.0,
+    "submitted_points": 20640.0,
+    "available_observations": 4.0,
+    "frustum_rejected": 0.0,
+    "backface_in_frustum": 0.0,
+    "unselected_pieces": 0.0,
+    "fallback_pieces": 0.0,
+    "fallback_points": 0.0,
+    "collisions": 0.0,
+    "render_ms": 4.343826753029134
+  },
+  "comparison": {
+    "different_piece_selections": 0.0,
+    "shared_coverage_fraction": 1.0,
+    "changed_winner_on_shared": 0.0
+  },
+  "frame_count": 60
+}

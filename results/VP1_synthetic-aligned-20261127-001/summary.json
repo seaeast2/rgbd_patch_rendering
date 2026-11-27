@@ -1,0 +1,27 @@
+{
+  "points": 38400,
+  "observations": 4,
+  "pieces": 3,
+  "shared_pieces": 1,
+  "parents": 2,
+  "valid_normals": 4,
+  "multi_view_conflicts": 0,
+  "matches": {
+    "v0_v1": {
+      "source_valid_pixels": 19200,
+      "forward_winners": 17760,
+      "lost_forward_visibility": 1440,
+      "lost_reciprocal_visibility": 0,
+      "failed_depth_agreement": 0,
+      "failed_round_trip": 0,
+      "accepted": 17760
+    }
+  },
+  "piece_size_quantiles": [
+    1440.0,
+    1440.0,
+    28704.0,
+    34838.4,
+    35520.0
+  ]
+}

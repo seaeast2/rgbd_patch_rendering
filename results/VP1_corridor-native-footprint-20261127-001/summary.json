@@ -1,0 +1,22 @@
+{
+  "points": 519168,
+  "observations": 2718,
+  "pieces": 2160,
+  "shared_pieces": 558,
+  "parents": 85,
+  "valid_normals": 317,
+  "multi_view_conflicts": null,
+  "matches": {
+    "v1_projected_to_v0": {
+      "overlap_pixels": 210362,
+      "assigned_existing_samples": 212719
+    }
+  },
+  "piece_size_quantiles": [
+    1.0,
+    3.0,
+    70.30000000000041,
+    6278.629999999994,
+    30704.0
+  ]
+}

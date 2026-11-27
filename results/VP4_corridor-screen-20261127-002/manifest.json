@@ -1,0 +1,67 @@
+{
+  "stage": "VP4",
+  "status": "passed",
+  "binary_sha256": "a53d36c1713e79eccdfe2a8e21763364e942d9e6297f1ef90181342f9c2d357e",
+  "execution_context": "host X11 display :0",
+  "timing_scope": "CPU visibility, selection and draw, conversion to XImage, XPutImage and XSync; uncapped throughput",
+  "warmup_paths_per_mode": 1,
+  "scene_sha256": "cd683c49d67868a43192205d906aed5faedf40df053763b6f02a977f57dd2c5f",
+  "metrics": {
+    "normals_on": {
+      "visibility_ms": [
+        2.97123,
+        3.0688785000000003
+      ],
+      "selection_ms": [
+        0.050889500000000004,
+        0.06579360000000001
+      ],
+      "draw_ms": [
+        1.113185,
+        1.3893985
+      ],
+      "presentation_ms": [
+        1.8494700000000002,
+        2.4411615
+      ],
+      "total_ms": [
+        6.0331,
+        6.678
+      ],
+      "submitted": [
+        345848.5,
+        347725.0
+      ],
+      "measured_frames": 300,
+      "throughput_fps": 164.74573686632982
+    },
+    "normals_off": {
+      "visibility_ms": [
+        3.00432,
+        3.0848535
+      ],
+      "selection_ms": [
+        0.053552,
+        0.06485395000000001
+      ],
+      "draw_ms": [
+        1.105925,
+        1.366054
+      ],
+      "presentation_ms": [
+        1.8870149999999999,
+        2.4278125
+      ],
+      "total_ms": [
+        6.076915,
+        6.712059
+      ],
+      "submitted": [
+        345866.0,
+        347906.0
+      ],
+      "measured_frames": 300,
+      "throughput_fps": 163.573814794028
+    }
+  }
+}

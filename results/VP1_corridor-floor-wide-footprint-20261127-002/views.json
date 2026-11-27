@@ -1,0 +1,132 @@
+[
+  {
+    "id": "delivery_DSC_0702",
+    "scene": "delivery_area_corridor",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0702.JPG",
+    "rgb_sha256": "b971bec10b4637bee4e1bc2cf6fe818e1e1d2d91291204004fa3ff4fa0a910a0",
+    "original_wh": [
+      6208,
+      4135
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6208,
+      4135
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        341.5525207519531,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        343.0221252441406,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.9395914077758789,
+        -0.022315319627523422,
+        0.34156981110572815,
+        0.26247933506965637
+      ],
+      [
+        0.02140289545059204,
+        0.9997501969337463,
+        0.006440167315304279,
+        0.0013844389468431473
+      ],
+      [
+        -0.34162822365760803,
+        0.0012594579020515084,
+        0.9398343563079834,
+        -0.05871986225247383
+      ]
+    ],
+    "center": [
+      -0.26671332118694413,
+      0.004547172342471269,
+      -0.03447698897480796
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV0-20261127-001/cache/delivery_DSC_0702/prediction.npz",
+    "prediction_sha256": "83c6b5d98d27ed7b2cebca3bbcaf3faab749274d7d806c34ed816d074537a5da",
+    "frame_metadata_sha256": "354da719bcc92e9fff95c580f3fcead7e1412ac7af0248a692d2b6916c377beb"
+  },
+  {
+    "id": "delivery_DSC_0699",
+    "scene": "delivery_area_corridor",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0699.JPG",
+    "rgb_sha256": "9b0bae274c0efe1358533b9abde7fe6f9d6bfb214799f653e289ca5ed6c55a79",
+    "original_wh": [
+      6208,
+      4135
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      6208,
+      4135
+    ],
+    "grid_hw": [
+      416,
+      624
+    ],
+    "K": [
+      [
+        341.9745178222656,
+        0.0,
+        312.0
+      ],
+      [
+        0.0,
+        342.886962890625,
+        208.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.9999999403953552,
+        0.00018548520165495574,
+        0.0003044390177819878,
+        -3.637745976448059e-06
+      ],
+      [
+        -0.0001855411392170936,
+        0.9999999403953552,
+        0.00018376472871750593,
+        2.3109838366508484e-05
+      ],
+      [
+        -0.0003044049080926925,
+        -0.00018382120470050722,
+        0.9999999403953552,
+        0.0002368185669183731
+      ]
+    ],
+    "center": [
+      3.7141223194565778e-06,
+      -2.3065629966742383e-05,
+      -0.00023682169210425267
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV0-20261127-001/cache/delivery_DSC_0699/prediction.npz",
+    "prediction_sha256": "75154d8571c17c4206008fe0699aae4880d5b2946c8610e671f369555228f135",
+    "frame_metadata_sha256": "13f9c6ffb235b60b692122f27fa23d4e1026b6213be25f0f4a63998080f82cb3"
+  }
+]

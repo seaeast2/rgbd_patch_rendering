@@ -1,0 +1,16 @@
+{
+  "stage": "VP0",
+  "status": "passed",
+  "base_camera_path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6",
+  "camera_path_sha256": "65742eb26635899e36e898cc8620190c99f5f26598a2bd8dc39f49b684c78b23",
+  "saved_camera_sha256": "a9e4dec1243a37a5ad2633f8973a193eea53be48eb85416918889613a3ca6e2f",
+  "profile": "saved_viewer_camera",
+  "code_sha256": "5eaaec32f283a23d9da41f6144f81841a3dff8e3155d66a3851df1255b077653",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  }
+}

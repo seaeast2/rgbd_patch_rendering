@@ -1,0 +1,10 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "case": "disocclusion",
+  "grouping": "same screen pixel and GT surface; at least two source cameras",
+  "reference_sha256": "092926ea15a3efff94733dc21962aee8e24d807ee25fc5e1bad8942784c64896",
+  "patch_manifest_sha256": "40565a94657effea7caabd8e48d27b20c36f5e1d138654b90add42abd71c9bdb",
+  "render_manifest_sha256": "e10d2c198239676e20ac63c0b008770c6f944f9206a3b3713e9c98fa6a596ac4",
+  "code_sha256": "302fb5f38dde3a37847613660ef8438924596637e06f5171e69ac6c51c1c1cdb"
+}

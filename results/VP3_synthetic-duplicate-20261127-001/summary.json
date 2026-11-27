@@ -1,0 +1,35 @@
+{
+  "B3": {
+    "coverage": 1.0,
+    "roi_mae": 0.7297113715277778,
+    "common_mae": 0.7297113715277778,
+    "common_mse": 14.956699942129632,
+    "surface_boundary_f1": 1.0,
+    "unmatched_boundary_surface_pixel_incidences": 0.0,
+    "wrong_surface_fraction_roi": 0.0017361111111111112,
+    "missing_supported_pixels": 0.0,
+    "unsupported_pixels": 33.333333333333336,
+    "common_psnr_db": 36.38244579840957,
+    "common_psnr_is_infinite": false
+  },
+  "B4": {
+    "coverage": 1.0,
+    "roi_mae": 0.7297113715277778,
+    "common_mae": 0.7297113715277778,
+    "common_mse": 14.956699942129632,
+    "surface_boundary_f1": 1.0,
+    "unmatched_boundary_surface_pixel_incidences": 0.0,
+    "wrong_surface_fraction_roi": 0.0017361111111111112,
+    "missing_supported_pixels": 0.0,
+    "unsupported_pixels": 33.333333333333336,
+    "common_psnr_db": 36.38244579840957,
+    "common_psnr_is_infinite": false
+  },
+  "B4_vs_B3": {
+    "boundary_f1_delta": 0.0,
+    "relative_roi_mae_gain": 0.0,
+    "coverage_delta": 0.0,
+    "practical_threshold_met": false,
+    "frames_with_selection_change": 0
+  }
+}

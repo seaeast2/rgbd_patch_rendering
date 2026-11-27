@@ -1,0 +1,4 @@
+repeat,frame,visibility_ms,selection_ms,draw_ms,presentation_ms,total_ms,submitted,box_tests,visited_observations
+0,0,3.10598,0.072372,1.59018,0,4.76853,345866,1649,12933
+0,1,0.235851,0.00222,0.35961,0,0.597681,15887,339,199
+0,2,2.75334,0.055914,1.44423,0,4.25349,303021,1311,10898

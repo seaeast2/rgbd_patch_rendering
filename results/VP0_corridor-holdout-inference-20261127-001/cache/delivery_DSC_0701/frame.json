@@ -1,0 +1,20 @@
+{
+  "id": "delivery_DSC_0701",
+  "scene": "delivery_area_corridor",
+  "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0701.JPG",
+  "rgb_sha256": "c9bf2e69264664b01270eeae47247822802af6b6d3d5eb3a19cf8eed86d9f11a",
+  "original_wh": [
+    6208,
+    4135
+  ],
+  "crop_xyxy": [
+    0,
+    0,
+    6208,
+    4135
+  ],
+  "grid_hw": [
+    416,
+    624
+  ]
+}

@@ -1,0 +1,1 @@
+{"gpu": "NVIDIA GeForce RTX 5060", "capability": [12, 0], "torch": "2.15.0+cu132", "torch_cuda": "13.2", "gsplat": "1.5.3"}

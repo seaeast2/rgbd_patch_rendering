@@ -1,0 +1,463 @@
+{
+  "stage": "VP0",
+  "status": "split_frozen",
+  "rows": [
+    {
+      "id": "meadow_DSC_6536",
+      "scene": "meadow",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6536.JPG",
+      "rgb_sha256": "067a6982f98c76f921e8254c35146777a01a2943b2468c94887d51bd33fbc4a0",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_6536.JPG",
+      "image_wh": [
+        6201,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3406.79,
+          0,
+          3117.79
+        ],
+        [
+          0,
+          3404.57,
+          2065.86
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.6349532781239541,
+          0.769564749960931,
+          -0.06785595196601396,
+          5.45056
+        ],
+        [
+          -0.0949628142114981,
+          -0.009420031455193434,
+          -0.9954362495531369,
+          4.3556
+        ],
+        [
+          -0.766691853691349,
+          0.6384993019768718,
+          0.06709875452175207,
+          9.43169
+        ]
+      ],
+      "center": [
+        4.183968983510461,
+        -10.175656436003054,
+        4.072720414066256
+      ]
+    },
+    {
+      "id": "meadow_DSC_6538",
+      "scene": "meadow",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6538.JPG",
+      "rgb_sha256": "ae744eb800306129f9ea7ae400c57cf33c555d7919dfe7d35792ca4a2e05e2d6",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_6538.JPG",
+      "image_wh": [
+        6201,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3406.79,
+          0,
+          3117.79
+        ],
+        [
+          0,
+          3404.57,
+          2065.86
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.08415547159686548,
+          0.9964447925672497,
+          0.003953728103889886,
+          5.22915
+        ],
+        [
+          -0.11546568098358767,
+          0.013692659402358698,
+          -0.9932170898617718,
+          4.72015
+        ],
+        [
+          -0.989740134133857,
+          0.08312813268744418,
+          0.11620748874574793,
+          6.09654
+        ]
+      ],
+      "center": [
+        6.138944067146356,
+        -5.781984679385388,
+        3.958995405958585
+      ]
+    },
+    {
+      "id": "meadow_DSC_6539",
+      "scene": "meadow",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6539.JPG",
+      "rgb_sha256": "9c162664283b6c6d1c415806234b114d337cda178e6c19854189273daa72675a",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_6539.JPG",
+      "image_wh": [
+        6201,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3406.79,
+          0,
+          3117.79
+        ],
+        [
+          0,
+          3404.57,
+          2065.86
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.0717668828231667,
+          0.9974209708507731,
+          -0.0009599150727422345,
+          13.3254
+        ],
+        [
+          -0.009117677749484132,
+          -0.0016183951137409003,
+          -0.999957123455657,
+          4.32075
+        ],
+        [
+          -0.9973797584081512,
+          -0.07175505351093281,
+          0.009210310165284369,
+          -0.407393
+        ]
+      ],
+      "center": [
+        0.5893920945907372,
+        -13.313273230802174,
+        4.337108209370515
+      ]
+    },
+    {
+      "id": "meadow_DSC_6540",
+      "scene": "meadow",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6540.JPG",
+      "rgb_sha256": "ac50be617855e9ca5f5bb059a80f2690bfbe53593d974c3d008a5e5ed6f7b4aa",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_6540.JPG",
+      "image_wh": [
+        6201,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3406.79,
+          0,
+          3117.79
+        ],
+        [
+          0,
+          3404.57,
+          2065.86
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.3928311346664697,
+          0.9194316004759929,
+          -0.018144742566603478,
+          7.51303
+        ],
+        [
+          0.019852407480898338,
+          -0.011247573911262632,
+          -0.9997396531089098,
+          3.6828
+        ],
+        [
+          -0.9193963136503575,
+          -0.393089079124904,
+          -0.013834533561657592,
+          -5.21274
+        ]
+      ],
+      "center": [
+        -1.91433428660519,
+        -8.915365798441304,
+        3.746047363236467
+      ]
+    },
+    {
+      "id": "meadow_DSC_6547",
+      "scene": "meadow",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6547.JPG",
+      "rgb_sha256": "c87c177a0fa585a86df8dea2798d164b6880c5840c5ef4f34aab36d2caff8c7a",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_6547.JPG",
+      "image_wh": [
+        6201,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3406.79,
+          0,
+          3117.79
+        ],
+        [
+          0,
+          3404.57,
+          2065.86
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.05652473822262688,
+          0.9977376257803496,
+          0.03639483577452568,
+          0.866488
+        ],
+        [
+          -0.03628611930165632,
+          0.03437605109504835,
+          -0.9987500211049495,
+          4.05956
+        ],
+        [
+          -0.9977415855395073,
+          -0.05777471084567909,
+          0.03426092923154184,
+          9.8144
+        ]
+      ],
+      "center": [
+        9.988518702964218,
+        -0.43705519974674534,
+        3.6866994833661675
+      ]
+    },
+    {
+      "id": "meadow_DSC_6537",
+      "scene": "meadow",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6537.JPG",
+      "rgb_sha256": "6b4417e9a08542076be88cf568efb4f0c43d577e32e886d17cf107423e220132",
+      "role": "holdout",
+      "image_relative": "dslr_images_undistorted/DSC_6537.JPG",
+      "image_wh": [
+        6201,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3406.79,
+          0,
+          3117.79
+        ],
+        [
+          0,
+          3404.57,
+          2065.86
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.33147301281626185,
+          0.9432834908130847,
+          0.018490476845962833,
+          5.71674
+        ],
+        [
+          -0.13992357913974662,
+          0.06853248040343973,
+          -0.987787776362147,
+          5.25481
+        ],
+        [
+          -0.933031100111477,
+          0.3248377365535491,
+          0.15470426993310077,
+          7.05757
+        ]
+      ],
+      "center": [
+        5.425259092825852,
+        -8.045196690987824,
+        3.99309562214943
+      ]
+    },
+    {
+      "id": "meadow_DSC_6541",
+      "scene": "meadow",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6541.JPG",
+      "rgb_sha256": "d4af69bbcc4eac9cfa0103fbe179900904f7b61bd6710b4eecf97587244579a3",
+      "role": "holdout",
+      "image_relative": "dslr_images_undistorted/DSC_6541.JPG",
+      "image_wh": [
+        6201,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3406.79,
+          0,
+          3117.79
+        ],
+        [
+          0,
+          3404.57,
+          2065.86
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.5516120719419184,
+          0.8338626965013429,
+          0.019928007212296983,
+          1.97982
+        ],
+        [
+          -0.05695862143099145,
+          -0.013821597990454376,
+          -0.9982808617186204,
+          3.06136
+        ],
+        [
+          -0.8321537343139338,
+          -0.5517988463312512,
+          0.05511982996050854,
+          -8.70282
+        ]
+      ],
+      "center": [
+        -5.97562070448596,
+        -6.410791192391771,
+        3.4963411901687786
+      ]
+    },
+    {
+      "id": "meadow_DSC_6560",
+      "scene": "meadow",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6560.JPG",
+      "rgb_sha256": "5f202702e95c9879925287d44b65b416f5b0ecd3ec51588a36923a8fc805fa94",
+      "role": "holdout",
+      "image_relative": "dslr_images_undistorted/DSC_6560.JPG",
+      "image_wh": [
+        6201,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3406.79,
+          0,
+          3117.79
+        ],
+        [
+          0,
+          3404.57,
+          2065.86
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.2273720929908592,
+          0.9637366380344061,
+          -0.13969117308940987,
+          12.8545
+        ],
+        [
+          -0.010820085152521863,
+          -0.14593975229726625,
+          -0.9892343071571589,
+          2.14211
+        ],
+        [
+          -0.9737478406067186,
+          -0.22341280448880274,
+          0.04361033941853443,
+          -4.96778
+        ]
+      ],
+      "center": [
+        -1.8914326656521765,
+        -13.185599272703161,
+        4.131355458138848
+      ]
+    }
+  ],
+  "selection_rule": "calibration tracks only; eight-image clusters ranked by shared track and forward axis; maximize the minimum target track fraction supported by at least two of five sources",
+  "target_tracks_supported_by_at_least_two_inputs": {
+    "DSC_6537.JPG": 428,
+    "DSC_6541.JPG": 147,
+    "DSC_6560.JPG": 167
+  },
+  "target_track_support_fraction": {
+    "DSC_6537.JPG": 0.5459183673469388,
+    "DSC_6541.JPG": 0.5787401574803149,
+    "DSC_6560.JPG": 0.5493421052631579
+  },
+  "calibration_files": {
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/dslr_calibration_undistorted/cameras.txt": "47a0e243dc460e2e994ba313d7cce480066e9d7fe868e1431c7d64ac09fd4a25",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/dslr_calibration_undistorted/images.txt": "250520e9a40f6de208af1be11f8911b81e5a81232eabe68629eed42bac0f697d",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/dslr_calibration_undistorted/points3D.txt": "feadcdbec1f66cb2a6c45d3390d133d1ac3967084e683148b3e2cdd26ac34af1"
+  },
+  "input_frames_sha256": "79dc6019a5f3b7699da4276b5da7cf9c7cf79cd714154ea4be0956017da57ecb",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "code_sha256": "8993385e4c6c0d5dbf025dd49f6dca7ff8176943b637aa6d6a2565a35acc3707"
+}

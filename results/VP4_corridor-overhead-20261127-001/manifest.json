@@ -1,0 +1,1 @@
+{"stage":"VP4","status":"failed_evaluation_assertion","description":"The render finished. The original verifier incorrectly required a nonempty render at all elevated angles; the 90-degree image was empty.","retry":"VP4_corridor-overhead-20261127-002"}

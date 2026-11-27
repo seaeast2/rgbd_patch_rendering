@@ -1,0 +1,36 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "inputs": {
+    "results/VP0_corridor-holdout-aligned-20261127-001/VP0_gt/000.png": "d04bcc83d003aad6f4d3497a76a6ccbaad30a074fdc2d4b8aa9dd3fb771ddc2c",
+    "results/VP2_corridor-B5-20261127-001/VP2_B5/metrics.csv": "458f4e6d8d4359429bf435f2178acbfa095e7ff00d901c125f617e316fa13d52",
+    "results/VP2_corridor-angle-20261127-001/B4_metrics.csv": "7212cad001aff77441588578e009110dc229a08145f0174fedb57889a6e4ef45",
+    "results/VP2_corridor-b0-20261127-001/metrics.csv": "396dff9b4a8a5b32e94f69e6e2d30a63e96a23883b51625e01ee350d167777e4",
+    "results/VP2_corridor-baselines-20261127-001/VP2_B1/metrics.csv": "e44d2d19fbad737ab6c9b7014b4dc74323d08724d64b9756dfa9285949f4458a",
+    "results/VP2_corridor-baselines-20261127-001/VP2_B2_size1/metrics.csv": "1f5bfbd5f6cb7d1361adf350ef7ff0836e1af30e4ae48b8bec176b3d117f4972",
+    "results/VP2_corridor-distance-20261127-001/B3_metrics.csv": "6c2759597ff8ff1651f8672f2705a6140cf435b287f3ad555595bfac2139d0d5",
+    "results/VP2_corridor-distance-20261127-001/B4_metrics.csv": "27c109d5e293031f652ed3f8338443a542401e704875e5b5d91e8698791ac3ba",
+    "results/VP2_corridor-holdout-B3B4-20261127-001/VP2_B3/VP2_rgb/000.png": "1a4f0a3e95af9a59c33a620abb02dd8a5a9670de8cd289149057e6dd6faeb3f0",
+    "results/VP2_corridor-holdout-B3B4-20261127-001/VP2_B4/VP2_rgb/000.png": "cd915b8cf83e042f297338740c0f8e5e4bee54d185ce740d714b5f73c3a5aff6",
+    "results/VP2_corridor-hysteresis-20261127-001/B4_metrics.csv": "1dcdadf75a6a05046fe5274e748cfb93950c85f492f53358ac1522671390935a",
+    "results/VP2_corridor-hysteresis-reverse-20261127-001/B4_metrics.csv": "2906acdfa6592cc36a40768d91a7dfe737ad2bc841df5b1a84f35c84a1b5627e",
+    "results/VP3_synthetic-duplicate-neg10-20261127-001/frames.csv": "fc5f0e6e41f12595bc2c5eba2e94f0fdd6b9cc717a3f0d02bd51b2710cf54d22",
+    "results/VP5_corridor-holdout-fixed-20261127-001/VP5_rgb/000.png": "f0b0ebd5261180033b6b0ebdd87dd87501ae5f0dc2e9770c5d5960219ddf8023",
+    "results/VP5_corridor-holdout-optimized-20261127-001/VP5_rgb/000.png": "d06962171acc0bf74300619af72d8db764a30abf7b72eba78cd59f1524a68830"
+  },
+  "holdout_crop_xyxy": [
+    325,
+    105,
+    609,
+    336
+  ],
+  "holdout_crop_role": "qualitative; selected for figures after evaluation",
+  "code_sha256": "c2787d324ec91277f7e17ae4b0fe9fc88508bb9eff7afaa5c21e26a965d2ab40",
+  "output_sha256": {
+    "holdout_0700_failure_crop.png": "6c2d0f7fc0397e01b29f6c68e8b089b1a196603932c73066eb4c7695ff219821",
+    "patch_method.pdf": "e9c1e5d5da879c2d9d942883839bbaf0bb8387c33a6304af2989b8f38d7f5174",
+    "patch_method.png": "60ba9d4845f5e1a4a7ec188f77f3879946db02a77901ce18224b6aafceeaf41b",
+    "path_metrics.pdf": "105edace5478ae712d410a24098a87cc96a69c4c52893ebc3659c7ce06a40265",
+    "path_metrics.png": "868edf988fd24823ff1be3670e0140c560b1094963c35952037df1ba065c282b"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "stage": "VP1",
+  "status": "passed",
+  "schema_version": 1,
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "vp0_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_office-20261127-001/manifest.json",
+  "vp0_manifest_sha256": "20b93ec0f27367b499e4d3483d398e6906f8df4034bf7c6eb4681bbd8177f9bf",
+  "labels": {
+    "summary": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-office-SG-MV1-20261127-002/summary.json",
+    "summary_sha256": "4596e570f83571ecdcf0ff36a6c0a50ff04d48bbbc09ba00f2fc7e5c9ab27863",
+    "imported_array": "native_full, independent of source projection footprint",
+    "native_label_sources": {
+      "office_DSC_0219": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-office-SG-MV1-20261127-002/office_DSC_0220__to__office_DSC_0219/pair.npz": "a3364e8cf9d030d150b00ce71e621880e35e35758d145648be55ee0242268e90",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-office-SG-MV1-20261127-002/office_DSC_0230__to__office_DSC_0219/pair.npz": "75a4aa4271f1498224e86479c5d2851f8946e689d734a7c3a9d47056a452e1dd"
+      },
+      "office_DSC_0220": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-office-SG-MV1-20261127-002/office_DSC_0219__to__office_DSC_0220/pair.npz": "fa353bfcf11a11e54955fe3f03a417af615a56d37a890d6c2ebc4076ec10388e",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-office-SG-MV1-20261127-002/office_DSC_0230__to__office_DSC_0220/pair.npz": "20ed8cc365b9d935c3d256547077f73edefb670ec2b941d392f59a1ff8336646"
+      },
+      "office_DSC_0230": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-office-SG-MV1-20261127-002/office_DSC_0219__to__office_DSC_0230/pair.npz": "08789e7a4de5552a6b5977bdaeaf83429ee1f2506831730c0b67a49fb37a7325",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-office-SG-MV1-20261127-002/office_DSC_0220__to__office_DSC_0230/pair.npz": "a0c228f67613f68c414fca6dcd77581d3701ae7c8deadc133f1cd1166a332e0a"
+      }
+    },
+    "graph_parameters": [
+      1.0,
+      1000,
+      1.0
+    ],
+    "graph_sha256": "799e4ea27efe5e6807752a4f136645850e81b6f3a0427e039a092324e9bbd3ed",
+    "config_sha256": "7552ceb953f6c7177a03f198bb97caa3713b56e916c2102f5df2ff8361c67deb"
+  },
+  "anchor_order": [
+    "office_DSC_0219",
+    "office_DSC_0220",
+    "office_DSC_0230"
+  ],
+  "depth_threshold": 0.05,
+  "coordinate_convention": "world, camera-Z",
+  "code_sha256": {
+    "build_patches.py": "db6395f958a1afb53ce31b1f09e4d2fdd6dfe94fe81368591d86fc8e74ce1c2f",
+    "correspondence.py": "819130ff64af68dc08416f617ce7a0b3093231bb15712b032a1ad1cad8a307cb",
+    "freeze_manifest.py": "ead6f6e952dd414eb753dbab6924fc8038830640d0148cbf3ae26ddde1509475"
+  },
+  "output_sha256": {
+    "relations.npz": "68a662b0d871e0126f8393836cfcb72bdad094ad10143faf367577a68ac6031b",
+    "pieces.npz": "4549c561e1d7f13a41ac5e864d7264fdb862eae66b78be3ed64e43508d2101a2",
+    "observations.npz": "268688538ec3b6ca540c6a9e945437df69f6681c6e2e0ba2e19dd4210d7fe53f",
+    "points.npz": "3a887f554ae816bfcf6bae56fb10fd72e671fb42c06fa6c30e35d20bbf046bc2"
+  }
+}

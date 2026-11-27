@@ -1,0 +1,24 @@
+{
+  "stage": "VP0",
+  "status": "passed",
+  "base_camera_path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6",
+  "camera_path_sha256": "0a4efa7013921be93fcdbdaac5f01d2e7fb61176f6938ef6f42e4ad76fded3f7",
+  "code_sha256": "20cfb74f8daa3875f4b5fe175feb36502cbf0db2c2b6ee1b806ecb6317e355a2",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "profile": "forward",
+  "start_frame_index": 30,
+  "travel_prediction_world_units": 0.5270632965320134,
+  "forward_baselines": 6.0,
+  "world_forward": [
+    -0.32709564105654604,
+    0.002717566426329786,
+    0.9449873313619213
+  ],
+  "intended_scope": "forward view coverage demonstration"
+}

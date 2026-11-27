@@ -1,0 +1,58 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "frames": [
+    {
+      "timestamp_ms": 0,
+      "nearest_video_frame": 0,
+      "coverage": 0.9793554302268245,
+      "visible_patch_count": 8808
+    },
+    {
+      "timestamp_ms": 500,
+      "nearest_video_frame": 7,
+      "coverage": 0.82300141765286,
+      "visible_patch_count": 8340
+    },
+    {
+      "timestamp_ms": 1000,
+      "nearest_video_frame": 15,
+      "coverage": 0.6779077292899408,
+      "visible_patch_count": 6669
+    },
+    {
+      "timestamp_ms": 1500,
+      "nearest_video_frame": 22,
+      "coverage": 0.5603812253451677,
+      "visible_patch_count": 5231
+    },
+    {
+      "timestamp_ms": 2000,
+      "nearest_video_frame": 30,
+      "coverage": 0.47214003944773175,
+      "visible_patch_count": 4309
+    },
+    {
+      "timestamp_ms": 2500,
+      "nearest_video_frame": 37,
+      "coverage": 0.406041974852071,
+      "visible_patch_count": 3606
+    },
+    {
+      "timestamp_ms": 3000,
+      "nearest_video_frame": 45,
+      "coverage": 0.35454034146942803,
+      "visible_patch_count": 3047
+    },
+    {
+      "timestamp_ms": 3500,
+      "nearest_video_frame": 52,
+      "coverage": 0.31342455621301774,
+      "visible_patch_count": 2617
+    }
+  ],
+  "camera_path_sha256": "94f1ef0eb737ccf9715d0cb095541602a7be1066870bee70f3a72f9f14a4aaf4",
+  "point_render_manifest_sha256": "06ae2376d17d92e53be24db1d14a40fab25cbbd5d0bfa513735fd59564577e67",
+  "observations_sha256": "a47b94fcc1d9dbfdd83ac6a8d2dcc687d2f59558bd5846400961c2df26874657",
+  "comparison_sha256": "947114b459e1bd9d5d0daf505020085ad4406f0589df91bae857ccc95a1cfe0b"
+}

@@ -1,0 +1,45 @@
+{
+  "points": 778752,
+  "observations": 95949,
+  "pieces": 59902,
+  "shared_pieces": 30307,
+  "parents": 124,
+  "valid_normals": 1244,
+  "multi_view_conflicts": 14558,
+  "matches": {
+    "v0_v1": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 123693,
+      "lost_forward_visibility": 135891,
+      "lost_reciprocal_visibility": 45801,
+      "failed_depth_agreement": 4,
+      "failed_round_trip": 0,
+      "accepted": 77888
+    },
+    "v0_v2": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 123575,
+      "lost_forward_visibility": 136009,
+      "lost_reciprocal_visibility": 36343,
+      "failed_depth_agreement": 0,
+      "failed_round_trip": 0,
+      "accepted": 87232
+    },
+    "v1_v2": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 119668,
+      "lost_forward_visibility": 139916,
+      "lost_reciprocal_visibility": 26073,
+      "failed_depth_agreement": 55,
+      "failed_round_trip": 0,
+      "accepted": 93540
+    }
+  },
+  "piece_size_quantiles": [
+    1.0,
+    2.0,
+    13.0,
+    76.0,
+    61272.0
+  ]
+}

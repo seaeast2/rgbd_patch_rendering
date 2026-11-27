@@ -1,0 +1,350 @@
+{
+  "stage": "VP0",
+  "status": "split_frozen",
+  "rows": [
+    {
+      "id": "delivery_DSC_0697",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0697.JPG",
+      "rgb_sha256": "5bfa1e7cd00ddab1671c85e53a7f4f4d20b909d5bda76f34d401886addff0263",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0697.JPG",
+      "image_wh": [
+        6208,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3408.59,
+          0,
+          3117.24
+        ],
+        [
+          0,
+          3408.87,
+          2064.07
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.30064570564601806,
+          0.9537261591765358,
+          -0.004309637917616127,
+          -3.40586
+        ],
+        [
+          0.05624449587072461,
+          0.013218917510168154,
+          -0.9983295131889609,
+          -3.47577
+        ],
+        [
+          -0.9520760034581568,
+          -0.3003858743720025,
+          -0.05761605780432777,
+          0.240839
+        ]
+      ],
+      "center": [
+        -0.5991672190220996,
+        3.366548327005192,
+        -3.47076560170935
+      ]
+    },
+    {
+      "id": "delivery_DSC_0698",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0698.JPG",
+      "rgb_sha256": "111badc1820ccbcbd6229d6e5cbc89e2e752e16f9d37fa92a4b2465fb749733a",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0698.JPG",
+      "image_wh": [
+        6208,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3408.59,
+          0,
+          3117.24
+        ],
+        [
+          0,
+          3408.87,
+          2064.07
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.1221261038571371,
+          0.9925055171845524,
+          -0.004244186011385986,
+          -2.62345
+        ],
+        [
+          0.056653038920321586,
+          0.0027017088015721114,
+          -0.998390271362178,
+          -3.44767
+        ],
+        [
+          -0.9908963860756419,
+          -0.12216996000562075,
+          -0.0565584028633829,
+          -0.324275
+        ]
+      ],
+      "center": [
+        -0.4463936700642599,
+        2.573486535660907,
+        -3.471595072747334
+      ]
+    },
+    {
+      "id": "delivery_DSC_0699",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0699.JPG",
+      "rgb_sha256": "9b0bae274c0efe1358533b9abde7fe6f9d6bfb214799f653e289ca5ed6c55a79",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0699.JPG",
+      "image_wh": [
+        6208,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3408.59,
+          0,
+          3117.24
+        ],
+        [
+          0,
+          3408.87,
+          2064.07
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.12736242355705857,
+          0.991855640371036,
+          -0.0010962343884819425,
+          -1.85214
+        ],
+        [
+          0.0549807843272031,
+          0.005956440573214067,
+          -0.9984696460936925,
+          -3.45386
+        ],
+        [
+          -0.9903312205623117,
+          -0.12722778580113647,
+          -0.055291627754137984,
+          -0.414161
+        ]
+      ],
+      "center": [
+        -0.4561536760499243,
+        1.804935430599827,
+        -3.4735043872597253
+      ]
+    },
+    {
+      "id": "delivery_DSC_0701",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0701.JPG",
+      "rgb_sha256": "c9bf2e69264664b01270eeae47247822802af6b6d3d5eb3a19cf8eed86d9f11a",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0701.JPG",
+      "image_wh": [
+        6208,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3408.59,
+          0,
+          3117.24
+        ],
+        [
+          0,
+          3408.87,
+          2064.07
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.4283085851287119,
+          0.9036325328344001,
+          -3.883719923514217e-05,
+          -0.456606
+        ],
+        [
+          0.052168486026125505,
+          0.024684190932732525,
+          -0.998333180748661,
+          -3.47693
+        ],
+        [
+          -0.9021253820676942,
+          -0.4275966982113911,
+          -0.05771359205536941,
+          -0.153211
+        ]
+      ],
+      "center": [
+        -0.15239762761443756,
+        0.4329167225374644,
+        -3.479994676591031
+      ]
+    },
+    {
+      "id": "delivery_DSC_0702",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0702.JPG",
+      "rgb_sha256": "b971bec10b4637bee4e1bc2cf6fe818e1e1d2d91291204004fa3ff4fa0a910a0",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0702.JPG",
+      "image_wh": [
+        6208,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3408.59,
+          0,
+          3117.24
+        ],
+        [
+          0,
+          3408.87,
+          2064.07
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.45557881337031625,
+          0.890194708054389,
+          0.001151763888905033,
+          0.21628
+        ],
+        [
+          0.04670863744323067,
+          0.025196292634069084,
+          -0.9985907319946923,
+          -3.47705
+        ],
+        [
+          -0.888969205313824,
+          -0.4548829834028303,
+          -0.05305867897195546,
+          -0.209431
+        ]
+      ],
+      "center": [
+        0.07476314393963776,
+        -0.2001891402517515,
+        -3.483511140371813
+      ]
+    },
+    {
+      "id": "delivery_DSC_0700",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0700.JPG",
+      "rgb_sha256": "9ab400ebc1f1889bfe96c295d12ab7390f84d2d25f0058dca7463b67e507ce75",
+      "role": "holdout",
+      "image_relative": "dslr_images_undistorted/DSC_0700.JPG",
+      "image_wh": [
+        6208,
+        4135
+      ],
+      "K_colmap": [
+        [
+          3408.59,
+          0,
+          3117.24
+        ],
+        [
+          0,
+          3408.87,
+          2064.07
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.2086702782297937,
+          0.9779823174448559,
+          -0.002702174807416413,
+          -1.25482
+        ],
+        [
+          0.04988195162851089,
+          0.007883735464641828,
+          -0.9987240047264583,
+          -3.45933
+        ],
+        [
+          -0.9767131133988278,
+          -0.20853880569407918,
+          -0.050428767925220136,
+          -0.339002
+        ]
+      ],
+      "center": [
+        -0.4203932056696826,
+        1.183769141973149,
+        -3.4754021074464068
+      ]
+    }
+  ],
+  "test_bracketing_inputs": [
+    "DSC_0699.JPG",
+    "DSC_0701.JPG"
+  ],
+  "test_baseline_projection_fraction": 0.43708248864131877,
+  "test_perpendicular_distance_world": 0.09936031664032258,
+  "selection_rule": "same corridor direction, intermediate calibrated center, five overlapping input candidates",
+  "calibration_files": {
+    "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/dslr_calibration_undistorted/cameras.txt": "2119d96da9bf30228138d5e86c174e0b87e446e2de7aef7409115a769b8e6a83",
+    "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/dslr_calibration_undistorted/images.txt": "55e67f9b4ef5092bb1c38cf5b500e39370d56d828fdc71ace91710acb427844c"
+  },
+  "input_frames_sha256": "17cdd10ec503ab5cc61a60928064ec0e63a887b8a4e163fd74297d62050b1a68",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "code_sha256": "6c0b23344a93810dea1454c36a31e80c6624cb30acf22a180c070cfe8f585ec7"
+}

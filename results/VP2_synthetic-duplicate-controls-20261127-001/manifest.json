@@ -1,0 +1,31 @@
+{
+  "stage": "VP2",
+  "status": "passed",
+  "methods": [
+    "B0",
+    "B1",
+    "B2",
+    "B5"
+  ],
+  "camera_path_sha256": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1",
+  "vp0_manifest_sha256": "afadd2ddf2af251ab932e267d07cc0a9174afbf8a67c7492ffd1d88d9ff68eeb",
+  "frozen_voxel_sha256": "afce039d30269f67b0d258564b255c10f484bab9d15ed6014593a29c7ff78e29",
+  "voxel_factor": 1,
+  "voxel_size_world_units": 0.03333333333333333,
+  "B5_depth_ratio": 1.05,
+  "B5_color_rule": "inverse camera distance if depths agree, otherwise nearest z",
+  "B5_depth_rule": "nearest z, contributor identities stored",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "code_sha256": {
+    "render_controls.py": "fc715ea7da4372e616f0d32cbef8585488fd4a272fb551820a5f9985e03808d1",
+    "freeze_manifest.py": "cc3b140be6345674c8513f8e24beeea51a1514ea1b0cb5758cb03ae52996f696",
+    "render_baselines.py": "4578c132ccd9e8c0dce9ce551feca7fbf2522bd98cd6e047ff9542bfa2f37294",
+    "voxel.py": "45a574a7ec8480ce395d092927609e3be16099d82ed19beeb1b697c0cc00337c"
+  }
+}

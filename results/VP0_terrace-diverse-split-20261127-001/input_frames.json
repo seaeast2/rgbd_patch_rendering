@@ -1,0 +1,27 @@
+[
+  {
+    "id": "terrace_DSC_0259",
+    "scene": "terrace",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0259.JPG"
+  },
+  {
+    "id": "terrace_DSC_0276",
+    "scene": "terrace",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0276.JPG"
+  },
+  {
+    "id": "terrace_DSC_0278",
+    "scene": "terrace",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0278.JPG"
+  },
+  {
+    "id": "terrace_DSC_0279",
+    "scene": "terrace",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0279.JPG"
+  },
+  {
+    "id": "terrace_DSC_0284",
+    "scene": "terrace",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0284.JPG"
+  }
+]

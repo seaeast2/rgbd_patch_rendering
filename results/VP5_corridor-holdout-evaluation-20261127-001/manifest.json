@@ -1,0 +1,14 @@
+{
+  "stage": "VP5",
+  "status": "passed",
+  "reference_sha256": "202354c14510979047488ca16da0d35bdcffb1fd0cc867ba45b1384e7e851978",
+  "camera_path_sha256": "2691eed137943af9ae192f7d4c822337db7b83e3630e7cc396e38ebf43cb77b0",
+  "render_sha256": {
+    "results/VP2_corridor-holdout-B3B4-20261127-001/manifest.json": "d8bd604594cc6d5e5c34728128d02b9924fd5e736dc6627354fc4b980b0efa47",
+    "results/VP5_corridor-holdout-fixed-20261127-001/manifest.json": "87d230d43740b56d40b0af180d4a8169411b71f9ac7313f4e5d75402a41bc8b0",
+    "results/VP5_corridor-holdout-optimized-20261127-001/manifest.json": "52d80ec6dc8d3847c44cf33082b9357d1a05a945960920b9f2d38fee7e8fe8c0"
+  },
+  "selection_arrays_exact": 2,
+  "coverage": "nearest-pixel validity for point, alpha >= 0.5 for 3DGS",
+  "code_sha256": "c62dbe51a9409b60016157c9fe5b3769b6bb08f96093ba2083fb14a753593aa4"
+}

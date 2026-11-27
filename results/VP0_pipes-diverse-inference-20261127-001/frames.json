@@ -1,0 +1,27 @@
+[
+  {
+    "id": "pipes_DSC_0635",
+    "scene": "pipes",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0635.JPG"
+  },
+  {
+    "id": "pipes_DSC_0636",
+    "scene": "pipes",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0636.JPG"
+  },
+  {
+    "id": "pipes_DSC_0638",
+    "scene": "pipes",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0638.JPG"
+  },
+  {
+    "id": "pipes_DSC_0642",
+    "scene": "pipes",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0642.JPG"
+  },
+  {
+    "id": "pipes_DSC_0643",
+    "scene": "pipes",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0643.JPG"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "stage": "VP2",
+  "status": "passed",
+  "methods": [
+    "B3",
+    "B4"
+  ],
+  "camera_path_sha256": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1",
+  "patch_manifest_sha256": "906835a949646052192ae50ea8a4afd7081e08b48cee8bfd0be3bc7965a7b6e8",
+  "patch_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP1_synthetic-duplicate-pos10-20261127-001/manifest.json",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "normal_checks": true,
+  "rank": "distance, frame, local patch",
+  "depth_tie": "source frame, source pixel",
+  "footprint": "nearest",
+  "code_sha256": {
+    "render_patches.py": "27d9c836b598486909ff49367d26772a746d735ff6f364d3c47f30b58cba93ba",
+    "freeze_manifest.py": "ead6f6e952dd414eb753dbab6924fc8038830640d0148cbf3ae26ddde1509475"
+  }
+}

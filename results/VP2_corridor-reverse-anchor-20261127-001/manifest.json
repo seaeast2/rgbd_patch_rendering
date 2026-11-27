@@ -1,0 +1,35 @@
+{
+  "stage": "VP2",
+  "status": "passed",
+  "methods": [
+    "B3",
+    "B4"
+  ],
+  "camera_path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6",
+  "patch_manifest_sha256": "f2928fcae1da96c5385134e2d95e74ef2390adf13421ef63d12f461802b7d247",
+  "alternate_path_manifest_sha256": null,
+  "patch_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP1_corridor-reverse-anchor-20261127-001/manifest.json",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "normal_checks": true,
+  "rank": "B3 distance; B4 configurable; ties by frame/local patch",
+  "B4_score": "distance",
+  "B4_hysteresis": 0.0,
+  "B4_combined_weights": [
+    1.0,
+    1.0
+  ],
+  "baseline_world_units": 0.08784388275533557,
+  "reverse": false,
+  "depth_tie": "source frame, source pixel",
+  "footprint": "nearest",
+  "code_sha256": {
+    "render_patches.py": "af77159e1b92da749c30fd9f159ca189b0bd786392b3ea73e60f346877257c98",
+    "freeze_manifest.py": "f30d077e6a76a85246b176550f42d29363d982c6f15958a64f3c6491d1eb0704"
+  }
+}

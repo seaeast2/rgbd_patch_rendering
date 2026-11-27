@@ -1,0 +1,20 @@
+{
+  "stage": "VP2",
+  "status": "passed",
+  "method": "B4 patch priority exploratory",
+  "camera_path_sha256": "6bd2a8f5c24c672b5ba9efa1cf5c6d82e38ecf3d86495e74fbd237dd6c957321",
+  "patch_manifest_sha256": "62008ce142267073c5f2ba6e68397f93c98249620911db0cbdbd2d3bba36e067",
+  "patch_statistics_sha256": "428ca092605d52be85cb8f34db77acd7ca2b4ce4c3d776b35cda5623c5a0551c",
+  "baseline_manifest_sha256": "0d0ffc4e37742938b2ea0f56d06bf68ae5ce31d232d1f03dd67c3730ee0db7e6",
+  "mean_depth_band_relative_threshold": 0.03,
+  "patch_score": "normalized camera distance + (1 - mean within-image confidence percentile) + .25 * mean normal angle cost",
+  "overlap": "one fixed priority per original patch; pixels outside overlap are preserved",
+  "code_sha256": "4f870201ed2d356463b4ca01b9c30e0aedb9b014f80050882f7e62bd573cb6ba",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  }
+}

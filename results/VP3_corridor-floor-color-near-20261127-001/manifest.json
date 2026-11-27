@@ -1,0 +1,126 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "anchor": "delivery_DSC_0702",
+  "other": "delivery_DSC_0701",
+  "comparison": {
+    "rgbd": {
+      "native": {
+        "pieces": 12,
+        "pixels": 61224,
+        "median_piece_pixels": 3752.0,
+        "pieces_under_25": 0,
+        "pixels_in_pieces_under_25": 0.0,
+        "largest_piece_fraction": 0.17625441003528028
+      },
+      "pieces": {
+        "pieces": 2047,
+        "pixels": 61224,
+        "median_piece_pixels": 5.0,
+        "pieces_under_25": 1830,
+        "pixels_in_pieces_under_25": 0.15934927479419836,
+        "largest_piece_fraction": 0.04236900561871162
+      },
+      "shared": {
+        "pieces": 417,
+        "pixels": 45569,
+        "median_piece_pixels": 6.0,
+        "pieces_under_25": 299,
+        "pixels_in_pieces_under_25": 0.03350962276986548,
+        "largest_piece_fraction": 0.05692466369681143
+      },
+      "single": {
+        "pieces": 1630,
+        "pixels": 15655,
+        "median_piece_pixels": 4.0,
+        "pieces_under_25": 1531,
+        "pixels_in_pieces_under_25": 0.5256467582242095,
+        "largest_piece_fraction": 0.023570744171191312
+      },
+      "internal_floor_edges": {
+        "edges": 34490,
+        "support_only": 29890,
+        "anchor_only": 1652,
+        "other_only": 1729,
+        "multiple_causes": 1219
+      },
+      "correspondence": {
+        "source_valid_pixels": 259584,
+        "forward_winners": 215731,
+        "lost_forward_visibility": 43853,
+        "lost_reciprocal_visibility": 44420,
+        "failed_depth_agreement": 49,
+        "failed_round_trip": 0,
+        "accepted": 171262
+      }
+    },
+    "depth_only": {
+      "native": {
+        "pieces": 37,
+        "pixels": 61224,
+        "median_piece_pixels": 1452.0,
+        "pieces_under_25": 0,
+        "pixels_in_pieces_under_25": 0.0,
+        "largest_piece_fraction": 0.11306023781523586
+      },
+      "pieces": {
+        "pieces": 2416,
+        "pixels": 61224,
+        "median_piece_pixels": 7.0,
+        "pieces_under_25": 1906,
+        "pixels_in_pieces_under_25": 0.21280870246961975,
+        "largest_piece_fraction": 0.010486083888671109
+      },
+      "shared": {
+        "pieces": 724,
+        "pixels": 45569,
+        "median_piece_pixels": 23.0,
+        "pieces_under_25": 371,
+        "pixels_in_pieces_under_25": 0.0840044767275999,
+        "largest_piece_fraction": 0.014088525093813777
+      },
+      "single": {
+        "pieces": 1692,
+        "pixels": 15655,
+        "median_piece_pixels": 5.0,
+        "pieces_under_25": 1535,
+        "pixels_in_pieces_under_25": 0.5877355477483233,
+        "largest_piece_fraction": 0.011114659853082083
+      },
+      "internal_floor_edges": {
+        "edges": 45027,
+        "support_only": 24589,
+        "anchor_only": 5864,
+        "other_only": 6179,
+        "multiple_causes": 8395
+      },
+      "correspondence": {
+        "source_valid_pixels": 259584,
+        "forward_winners": 215731,
+        "lost_forward_visibility": 43853,
+        "lost_reciprocal_visibility": 44420,
+        "failed_depth_agreement": 49,
+        "failed_round_trip": 0,
+        "accepted": 171262
+      }
+    }
+  },
+  "matched_floor_pixels": 45569,
+  "floor_roi_pixels": 61224,
+  "same_pixel_correspondences": true,
+  "luma_median_shift_8bit": -2.4934000000000083,
+  "luma_median_centered_abs_p50_p90_p95_8bit": [
+    4.566800000000001,
+    27.80739999999998,
+    35.42920000000001
+  ],
+  "luma_diagnostic": "Paired projected RGB; subtract one median brightness shift. Cannot isolate reflection from exposure or misalignment.",
+  "provenance": {
+    "results/VP0_corridor-floor-near-20261127-001/manifest.json": "1f7452b84ca200a63b26e90f3827067e7f796645c034e43f72ceedc6754f30a7",
+    "../vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV1-20261127-001/summary.json": "af2dac0ddb3cbbcab1e65db64aa7ca4dd504534b54323d286aac1e18e5ed7201",
+    "../vggt_omega_adop/results/single_view_grouping/sg-comparison-20261126-001/graph.so": "799e4ea27efe5e6807752a4f136645850e81b6f3a0427e039a092324e9bbd3ed",
+    "../vggt_omega_adop/results/single_view_grouping/sg-comparison-20261126-001/config.json": "7552ceb953f6c7177a03f198bb97caa3713b56e916c2102f5df2ff8361c67deb",
+    "../vggt_omega_adop/experiments/single_view_grouping/grouping.py": "7e7c7ecaf9c6afaeaee821117e19c09e2fb6ce2e6927be9e794760c17eb2ebdb",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/experiments/VP3_evaluation/floor_color_ablation.py": "1017ad9bdfa5b910b3e8274c5684018b6db7a6cbbb6d73cfc7a1605574d63df5"
+  }
+}

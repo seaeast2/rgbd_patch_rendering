@@ -1,0 +1,13 @@
+{
+  "train_seconds": 1.8688035850063898,
+  "first_training_epoch_mean_mae": 0.04126952067017555,
+  "last_training_epoch_mean_mae": 0.01193202268332243,
+  "holdout_outputs": [
+    {
+      "frame": 0,
+      "coverage": 0.9972340359960552,
+      "submitted_count": 609256
+    }
+  ],
+  "peak_cuda_allocated_bytes": 663840768
+}

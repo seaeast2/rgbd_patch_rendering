@@ -1,0 +1,34 @@
+{
+  "stage": "VP1",
+  "status": "passed",
+  "schema_version": 1,
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "vp0_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_synthetic-duplicate-neg10-20261127-001/manifest.json",
+  "vp0_manifest_sha256": "5a77af0c2d98692998a93af80b2ec1cbf3ed8bd61112d8b76df2dcadde084852",
+  "labels": {
+    "policy": "controlled synthetic labels"
+  },
+  "anchor_order": [
+    "synthetic_0",
+    "synthetic_1"
+  ],
+  "depth_threshold": 0.05,
+  "coordinate_convention": "world, camera-Z",
+  "code_sha256": {
+    "build_patches.py": "db6395f958a1afb53ce31b1f09e4d2fdd6dfe94fe81368591d86fc8e74ce1c2f",
+    "correspondence.py": "819130ff64af68dc08416f617ce7a0b3093231bb15712b032a1ad1cad8a307cb",
+    "freeze_manifest.py": "ead6f6e952dd414eb753dbab6924fc8038830640d0148cbf3ae26ddde1509475"
+  },
+  "output_sha256": {
+    "relations.npz": "5bc58971329d01a03c63a5909b4e3fc99dab65a08aab04d5311f72937298ea28",
+    "pieces.npz": "83ad6f50e1ab4ebc2525fcd42f2c73d028fd1efa913080e4a75a8f909105121c",
+    "observations.npz": "7efa1df8fbbb4a7856f77e64a8646191ad63cec0722650f6df481c47beb918f6",
+    "points.npz": "a77f401a85093c0b2ea0751463ce6502031c167f7675a66cd29cfe33bff04dd7"
+  }
+}

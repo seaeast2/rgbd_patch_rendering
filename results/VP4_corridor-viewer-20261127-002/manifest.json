@@ -1,0 +1,21 @@
+{
+  "stage": "VP4",
+  "status": "passed",
+  "binary_sha256": "a53d36c1713e79eccdfe2a8e21763364e942d9e6297f1ef90181342f9c2d357e",
+  "execution_context": "host X11 display :0",
+  "framebuffer_readback_exact": true,
+  "tested": [
+    "frame navigation",
+    "position and rotation",
+    "B0/B4 switch",
+    "RGB/depth/source/coverage/boundary layers",
+    "save camera",
+    "path playback"
+  ],
+  "saved_camera_sha256": "a9e4dec1243a37a5ad2633f8973a193eea53be48eb85416918889613a3ca6e2f",
+  "offline_camera_replay": [
+    "results/VP0_corridor-saved-viewer-20261127-001",
+    "results/VP2_corridor-saved-viewer-B3B4-20261127-001",
+    "results/VP2_corridor-saved-viewer-B0-20261127-001"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "anchor": "delivery_DSC_0702",
+  "floor_roi_polygon": [
+    [
+      95,
+      402
+    ],
+    [
+      596,
+      402
+    ],
+    [
+      580,
+      274
+    ],
+    [
+      495,
+      238
+    ],
+    [
+      356,
+      239
+    ],
+    [
+      236,
+      288
+    ]
+  ],
+  "floor_roi_pixels": 61224,
+  "small_threshold_pixels": 25,
+  "source_native": {
+    "pieces": 12,
+    "pixels": 61224,
+    "median_piece_pixels": 3752.0,
+    "pieces_under_25": 0,
+    "pixels_in_pieces_under_25": 0.0,
+    "largest_piece_fraction": 0.17625441003528028
+  },
+  "near": {
+    "other_frame": "delivery_DSC_0701",
+    "center_distance_calibration_units": 0.6726346817914177,
+    "view_axis_angle_deg": 1.7560647894255375,
+    "all": {
+      "pieces": 2047,
+      "pixels": 61224,
+      "median_piece_pixels": 5.0,
+      "pieces_under_25": 1830,
+      "pixels_in_pieces_under_25": 0.15934927479419836,
+      "largest_piece_fraction": 0.04236900561871162
+    },
+    "shared_fraction": 0.7442996210636352,
+    "shared": {
+      "pieces": 417,
+      "pixels": 45569,
+      "median_piece_pixels": 6.0,
+      "pieces_under_25": 299,
+      "pixels_in_pieces_under_25": 0.03350962276986548,
+      "largest_piece_fraction": 0.05692466369681143
+    },
+    "single": {
+      "pieces": 1630,
+      "pixels": 15655,
+      "median_piece_pixels": 4.0,
+      "pieces_under_25": 1531,
+      "pixels_in_pieces_under_25": 0.5256467582242095,
+      "largest_piece_fraction": 0.023570744171191312
+    }
+  },
+  "wide": {
+    "other_frame": "delivery_DSC_0699",
+    "center_distance_calibration_units": 2.074246212359662,
+    "view_axis_angle_deg": 19.749084650968918,
+    "all": {
+      "pieces": 2668,
+      "pixels": 61224,
+      "median_piece_pixels": 3.0,
+      "pieces_under_25": 2408,
+      "pixels_in_pieces_under_25": 0.18033777603554163,
+      "largest_piece_fraction": 0.15503724029792237
+    },
+    "shared_fraction": 0.29980073173918725,
+    "shared": {
+      "pieces": 1602,
+      "pixels": 18355,
+      "median_piece_pixels": 3.0,
+      "pieces_under_25": 1448,
+      "pixels_in_pieces_under_25": 0.37875238354671753,
+      "largest_piece_fraction": 0.09054753473168074
+    },
+    "single": {
+      "pieces": 1066,
+      "pixels": 42869,
+      "median_piece_pixels": 2.0,
+      "pieces_under_25": 960,
+      "pixels_in_pieces_under_25": 0.09538361053441881,
+      "largest_piece_fraction": 0.22141874081504118
+    }
+  },
+  "provenance": {
+    "results/VP1_corridor-floor-near-20261127-001/manifest.json": "65e7a5bbbcc74670e7311561fc6c7e059a2f1da0a0c69a01a197c8fcce81f3dc",
+    "results/VP1_corridor-floor-wide-20261127-001/manifest.json": "b82d0e1431d8dd6f2d517dab1cee2ed28397fc9851699716a7060bf4071833f0",
+    "../vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV0-20261127-001/cache/delivery_DSC_0702/prediction.npz": "83c6b5d98d27ed7b2cebca3bbcaf3faab749274d7d806c34ed816d074537a5da",
+    "../vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/dslr_calibration_undistorted/cameras.txt": "2119d96da9bf30228138d5e86c174e0b87e446e2de7aef7409115a769b8e6a83",
+    "../vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/dslr_calibration_undistorted/images.txt": "55e67f9b4ef5092bb1c38cf5b500e39370d56d828fdc71ace91710acb427844c",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/experiments/VP3_evaluation/floor_fragmentation.py": "562da09f111a298277fa6d07932bbff6f5ffd158035b14fc1ea3f9de53f7668c"
+  }
+}

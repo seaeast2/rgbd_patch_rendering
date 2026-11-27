@@ -1,0 +1,42 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "source_ids": [
+    "delivery_DSC_0702",
+    "delivery_DSC_0699"
+  ],
+  "roi_pixels": 61224,
+  "native": {
+    "pieces": 12,
+    "pixels": 61224,
+    "median_piece_pixels": 3752.0,
+    "pieces_under_25": 0,
+    "pixels_in_pieces_under_25": 0.0,
+    "largest_piece_fraction": 0.17625441003528028
+  },
+  "point": {
+    "pieces": 2668,
+    "pixels": 61224,
+    "median_piece_pixels": 3.0,
+    "pieces_under_25": 2408,
+    "pixels_in_pieces_under_25": 0.18033777603554163,
+    "largest_piece_fraction": 0.15503724029792237
+  },
+  "footprint": {
+    "pieces": 450,
+    "pixels": 61224,
+    "median_piece_pixels": 4.0,
+    "pieces_under_25": 387,
+    "pixels_in_pieces_under_25": 0.031229583169998694,
+    "largest_piece_fraction": 0.1490591924735398
+  },
+  "point_shared_piece_fraction": 0.29980073173918725,
+  "footprint_shared_piece_fraction": 0.5812099830131975,
+  "projected_native_support_fraction": 0.5812263164771985,
+  "provenance": {
+    "results/VP1_corridor-floor-wide-20261127-001/manifest.json": "b82d0e1431d8dd6f2d517dab1cee2ed28397fc9851699716a7060bf4071833f0",
+    "results/VP1_corridor-floor-wide-footprint-20261127-002/manifest.json": "54326c2eb4802bc5038a955f9b4e5ba91c638ba3790607d6e8ce29ce80008f15",
+    "results/VP1_corridor-floor-wide-footprint-20261127-002/relations.npz": "09f839569f5a36b4b060eaa282732ca79e94d080ff81f2915e104b28bd9a65d4",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/experiments/VP3_evaluation/floor_footprint_compare.py": "4d03e7288573736a093affe5c8d13ce051d035f3228c0aa9068b14fb30fe26b3"
+  }
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "delivery_DSC_0697",
+    "scene": "delivery_area_corridor",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0697.JPG"
+  },
+  {
+    "id": "delivery_DSC_0698",
+    "scene": "delivery_area_corridor",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0698.JPG"
+  },
+  {
+    "id": "delivery_DSC_0699",
+    "scene": "delivery_area_corridor",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0699.JPG"
+  },
+  {
+    "id": "delivery_DSC_0701",
+    "scene": "delivery_area_corridor",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0701.JPG"
+  },
+  {
+    "id": "delivery_DSC_0702",
+    "scene": "delivery_area_corridor",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0702.JPG"
+  }
+]

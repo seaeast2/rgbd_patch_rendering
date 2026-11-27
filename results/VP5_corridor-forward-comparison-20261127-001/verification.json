@@ -1,0 +1,26 @@
+{
+  "identical_1px_and_gaussian_observation_selection": 60,
+  "gaussian_valid_alpha_minimum": 0.5,
+  "point_valid": "one or more rasterized point hits",
+  "reference_rgb_at_forward_views": null,
+  "samples": [
+    {
+      "frame": 0,
+      "point_1px": 0.9793554302268245,
+      "point_2x2": 0.9996725530078896,
+      "fixed_3dgs": 0.9997341900887574
+    },
+    {
+      "frame": 30,
+      "point_1px": 0.47021388067061143,
+      "point_2x2": 0.8807977379191322,
+      "fixed_3dgs": 0.9788238104043393
+    },
+    {
+      "frame": 59,
+      "point_1px": 0.2798670179980276,
+      "point_2x2": 0.62634445882643,
+      "fixed_3dgs": 0.8467933308678501
+    }
+  ]
+}

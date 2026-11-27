@@ -1,0 +1,4 @@
+frame,alpha,coverage,submitted_points,available_observations,frustum_rejected,backface_in_frustum,unselected_pieces,fallback_pieces,fallback_points,continuous_pieces,source_switch_pieces,collisions,render_ms
+0,0.5,0.6040703587278107,353017,23013,1351,59,840,0,0,0,0,72820,147.66408503055573
+1,0.5,0.8897967517258383,429945,23468,890,77,700,0,0,10048,5466,61029,155.7181120151654
+2,0.5,0.6597440520216963,326168,14512,9758,44,4664,0,0,6415,2282,37660,110.31830101273954

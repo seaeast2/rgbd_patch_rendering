@@ -1,0 +1,22 @@
+{
+  "B0": {
+    "coverage": 0.9627083333333334,
+    "collided_pixels": 296.0,
+    "mixed_pixels": 0.0
+  },
+  "B1": {
+    "coverage": 1.0,
+    "collided_pixels": 16845.666666666668,
+    "mixed_pixels": 0.0
+  },
+  "B2": {
+    "coverage": 1.0,
+    "collided_pixels": 1587.9375,
+    "mixed_pixels": 0.0
+  },
+  "B5": {
+    "coverage": 1.0,
+    "collided_pixels": 16845.666666666668,
+    "mixed_pixels": 16845.666666666668
+  }
+}

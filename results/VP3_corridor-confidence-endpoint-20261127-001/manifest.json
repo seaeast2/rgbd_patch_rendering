@@ -1,0 +1,53 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "purpose": "exploratory score diagnostic; no ground-truth depth comparison",
+  "target_pose": "delivery_DSC_0702",
+  "competing_pixels": 30022,
+  "depth_near_ties_percent": {
+    "1": 20780,
+    "3": 27066,
+    "5": 28567,
+    "10": 29519
+  },
+  "confidence_comparison": {
+    "raw": {
+      "pixel": {
+        "0701_higher": 15508,
+        "0702_higher": 14514,
+        "tied": 0,
+        "0701_median": 29.827479362487793,
+        "0702_median": 28.948280334472656
+      },
+      "observation_median": {
+        "0701_higher": 14838,
+        "0702_higher": 15184,
+        "tied": 0,
+        "0701_median": 29.950058937072754,
+        "0702_median": 28.386167526245117
+      }
+    },
+    "within_image_percentile": {
+      "pixel": {
+        "0701_higher": 11227,
+        "0702_higher": 18795,
+        "tied": 0,
+        "0701_median": 0.5905622072238659,
+        "0702_median": 0.5804498736439843
+      },
+      "observation_median": {
+        "0701_higher": 11058,
+        "0702_higher": 18964,
+        "tied": 0,
+        "0701_median": 0.5926771295611439,
+        "0702_median": 0.5696017474112426
+      }
+    }
+  },
+  "source_sha256": {
+    "results/VP0_corridor-20261127-001/manifest.json": "0e8c3172a711c0749bcc0dcf73c59403376a6f9f177053b05bdfa2475fa20ca6",
+    "results/VP1_corridor-20261127-003/points.npz": "13ef37ec6c261be8f93fa74fa43eae43fb77895672370c86a3303f6d7d76519d",
+    "results/VP1_corridor-20261127-003/observations.npz": "a47b94fcc1d9dbfdd83ac6a8d2dcc687d2f59558bd5846400961c2df26874657",
+    "results/VP2_corridor-actual-endpoints-halfsec-20261127-001/VP2_B4/VP2_buffers/007.npz": "db8d4c6430fc31ec5cfc7a30b31afdc10fd6d9d3f6b17f27fa83c63fc8bd9cc4"
+  }
+}

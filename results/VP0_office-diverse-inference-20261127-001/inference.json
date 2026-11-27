@@ -1,0 +1,19 @@
+{
+  "host": "hlee221212-MS-7E40",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "capability": [
+    12,
+    0
+  ],
+  "torch": "2.15.0+cu132",
+  "one_image_per_forward": false,
+  "checkpoint_sha256": "c02da418b18bb01d0392598d3f6147366bcde1bb70fd08a5e3bf7925b0667934",
+  "execution_context": "host GPU outside filesystem sandbox",
+  "inference_code_sha256": "6169c491164c4075f0fa0da99fd05e53ef29f100a7c62890100196a5ff7ac9dd",
+  "model_commit": "48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+  "workspace_commit": "c8ba93fe82a7ab66f143f9db5134537eb292d5e5",
+  "resolution": 512,
+  "preprocess": "balanced/bicubic",
+  "seed": 0,
+  "autocast": "torch.bfloat16"
+}

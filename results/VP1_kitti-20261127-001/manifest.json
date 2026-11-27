@@ -1,0 +1,58 @@
+{
+  "stage": "VP1",
+  "status": "passed",
+  "schema_version": 1,
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "vp0_manifest": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_kitti-20261127-001/manifest.json",
+  "vp0_manifest_sha256": "fa6f20b6e898885353fa25c087e77d110b5707dba8e71de0cd24485ad504ee6c",
+  "labels": {
+    "summary": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/summary.json",
+    "summary_sha256": "27cf31bbf5a2e271386f25a91d3f6776cc6964f5eae389ef5ed201b3a8ed0dbf",
+    "imported_array": "native_full, independent of source projection footprint",
+    "native_label_sources": {
+      "kitti_drive0005_0000000030": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000040__to__kitti_drive0005_0000000030/pair.npz": "7cacc9b3f9ffde71822d3e7524a258bc32fb3522c93df15d8bb9718cf83a3521",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000050__to__kitti_drive0005_0000000030/pair.npz": "1523d0b84c1213892297dcc87296ab9460e9df8d5d0424f2eef22c717a92453c"
+      },
+      "kitti_drive0005_0000000040": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000030__to__kitti_drive0005_0000000040/pair.npz": "94b5c93b7dc70dfc0149d2ca2c17b46197a091a525e1fb47d446f049d61a2100",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000050__to__kitti_drive0005_0000000040/pair.npz": "db06fc54f73379f8632d9fdaa1be7c7360a3e4c3b2a99b8fbe34a3c55612380c"
+      },
+      "kitti_drive0005_0000000050": {
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000030__to__kitti_drive0005_0000000050/pair.npz": "a628333b39b164ea5fef331f2e473af7ee45765b1c6e7ab8fd5cfe0353f29196",
+        "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV1-20261127-002/kitti_drive0005_0000000040__to__kitti_drive0005_0000000050/pair.npz": "01e96192a11b1ef376e0531e7a5c8445c0df49a35124330264016bd446241c1c"
+      }
+    },
+    "graph_parameters": [
+      1.0,
+      1000,
+      1.0
+    ],
+    "graph_sha256": "799e4ea27efe5e6807752a4f136645850e81b6f3a0427e039a092324e9bbd3ed",
+    "config_sha256": "7552ceb953f6c7177a03f198bb97caa3713b56e916c2102f5df2ff8361c67deb"
+  },
+  "anchor_order": [
+    "kitti_drive0005_0000000030",
+    "kitti_drive0005_0000000040",
+    "kitti_drive0005_0000000050"
+  ],
+  "depth_threshold": 0.05,
+  "coordinate_convention": "world, camera-Z",
+  "code_sha256": {
+    "build_patches.py": "db6395f958a1afb53ce31b1f09e4d2fdd6dfe94fe81368591d86fc8e74ce1c2f",
+    "correspondence.py": "819130ff64af68dc08416f617ce7a0b3093231bb15712b032a1ad1cad8a307cb",
+    "freeze_manifest.py": "ead6f6e952dd414eb753dbab6924fc8038830640d0148cbf3ae26ddde1509475"
+  },
+  "output_sha256": {
+    "relations.npz": "b8dfc3d779357505801a958a04d7ee0f87e3bdb2ae4aaa1a64b7690e6e54094c",
+    "pieces.npz": "ec070283542a08f3f836e0da0195087c1d1330a833f8e3ae88a0257f67ee2649",
+    "observations.npz": "95aa9fc04a20af39532f53b9f905a32f2c42915a64cbef6a0d8efed531b33587",
+    "points.npz": "596e323377fe93f762ffa3e6d42c8a038c2c5cd7dab9d302d36cc676005c2c17"
+  }
+}

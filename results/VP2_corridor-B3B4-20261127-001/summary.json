@@ -1,0 +1,32 @@
+{
+  "B3": {
+    "coverage": 0.9785278240055885,
+    "submitted_points": 346306.8333333333,
+    "available_observations": 12928.604166666666,
+    "frustum_rejected": 0.020833333333333332,
+    "backface_in_frustum": 3.5208333333333335,
+    "unselected_pieces": 3.3958333333333335,
+    "fallback_pieces": 3103.0,
+    "fallback_points": 122121.0,
+    "collisions": 58472.145833333336,
+    "render_ms": 82.25023299019085
+  },
+  "B4": {
+    "coverage": 0.9855310162927351,
+    "submitted_points": 346341.8333333333,
+    "available_observations": 12928.604166666666,
+    "frustum_rejected": 0.020833333333333332,
+    "backface_in_frustum": 3.5208333333333335,
+    "unselected_pieces": 2.3958333333333335,
+    "fallback_pieces": 0.0,
+    "fallback_points": 0.0,
+    "collisions": 56593.25,
+    "render_ms": 82.08440651045142
+  },
+  "comparison": {
+    "different_piece_selections": 646.5,
+    "shared_coverage_fraction": 0.9753894693047336,
+    "changed_winner_on_shared": 75042.95833333333
+  },
+  "frame_count": 60
+}

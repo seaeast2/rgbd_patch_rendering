@@ -1,0 +1,8 @@
+{
+  "stage": "VP4",
+  "status": "failed",
+  "mode": "view_check",
+  "execution_context": "host X11 display :0",
+  "error": "X_GetImage returned BadMatch on initial readback before window mapping was confirmed",
+  "retry": "VP4_corridor-viewer-20261127-002"
+}

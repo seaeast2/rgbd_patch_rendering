@@ -1,0 +1,18 @@
+{
+  "stage": "VP0",
+  "status": "passed",
+  "base_camera_path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6",
+  "camera_path_sha256": "d3722f824523a5b002bf4bd91a87b6b22d01a3beb6a2a73f9462d6719bb27c02",
+  "code_sha256": "c17c8265c8458144c23e5dbf42454d47868d90282f64431033752eb85868f00c",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "profile": "side_step",
+  "max_offset_relative_to_baseline": 0.25,
+  "max_yaw_degrees": 12.0,
+  "intended_scope": "stress only, separate from fixed-path quality results"
+}

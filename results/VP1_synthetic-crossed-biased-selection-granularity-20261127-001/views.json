@@ -1,0 +1,104 @@
+[
+  {
+    "id": "synthetic_0",
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_synthetic-crossed-biased-selection-granularity-20261127-001/input_00.npz",
+    "prediction_sha256": "8fcd8eeded0d6459c14c2276cfe63d944f395bcda3dbdbe9c8b526adddc8f156",
+    "grid_hw": [
+      120,
+      160
+    ],
+    "K": [
+      [
+        120.0,
+        0.0,
+        79.5
+      ],
+      [
+        0.0,
+        120.0,
+        59.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.2
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "center": [
+      -0.2,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "synthetic_1",
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_synthetic-crossed-biased-selection-granularity-20261127-001/input_01.npz",
+    "prediction_sha256": "5390f771c49131cd838f61e502a6b447a1359cd0a82faf0ef28fd222328e744a",
+    "grid_hw": [
+      120,
+      160
+    ],
+    "K": [
+      [
+        120.0,
+        0.0,
+        79.5
+      ],
+      [
+        0.0,
+        120.0,
+        59.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -0.2
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "center": [
+      0.2,
+      0,
+      0
+    ]
+  }
+]

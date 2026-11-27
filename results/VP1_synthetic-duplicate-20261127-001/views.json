@@ -1,0 +1,104 @@
+[
+  {
+    "id": "synthetic_0",
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_synthetic-duplicate-20261127-001/input_00.npz",
+    "prediction_sha256": "db9d4a04ece8a16e265714a0fcbfa6f807336278a90cf76e18abdf876711e0e7",
+    "grid_hw": [
+      120,
+      160
+    ],
+    "K": [
+      [
+        120.0,
+        0.0,
+        79.5
+      ],
+      [
+        0.0,
+        120.0,
+        59.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.2
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "center": [
+      -0.2,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "synthetic_1",
+    "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_synthetic-duplicate-20261127-001/input_01.npz",
+    "prediction_sha256": "ad1ebb43c046ecbe81d91d4a28164015e8a6763c7a360ececebcd313cbd81bf6",
+    "grid_hw": [
+      120,
+      160
+    ],
+    "K": [
+      [
+        120.0,
+        0.0,
+        79.5
+      ],
+      [
+        0.0,
+        120.0,
+        59.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -0.2
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "center": [
+      0.2,
+      0,
+      0
+    ]
+  }
+]

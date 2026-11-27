@@ -1,0 +1,522 @@
+{
+  "stage": "VP0",
+  "status": "passed_real_holdout",
+  "scene": "pipes_holdout",
+  "split_sha256": "abb1c8e7466e9a67b7956583192d227d89c18138012a65181137ac8a889e8214",
+  "views": [
+    {
+      "id": "pipes_DSC_0635",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0635.JPG",
+      "rgb_sha256": "d0f5a55f79373850317eab550438058e765a75ba90c2f411c9a20317a7dbb049",
+      "original_wh": [
+        6220,
+        4141
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6220,
+        4141
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          339.544189453125,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          339.84619140625,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9999999403953552,
+          0.00024115986889228225,
+          0.0001282782177440822,
+          3.7474557757377625e-05
+        ],
+        [
+          -0.00024117724387906492,
+          0.9999999403953552,
+          0.00013536898768506944,
+          7.736310362815857e-05
+        ],
+        [
+          -0.00012824556324630976,
+          -0.00013539992505684495,
+          1.0,
+          0.0001514740288257599
+        ]
+      ],
+      "center": [
+        -3.7436471431465004e-05,
+        -7.735162680424276e-05,
+        -0.00015148930856026207
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_pipes-diverse-inference-20261127-001/cache/pipes_DSC_0635/prediction.npz",
+      "prediction_sha256": "9ffa14c940e36a9fc8f29bbae38ae22fee3b3986086bf1947024031ccaf6879d",
+      "frame_metadata_sha256": "71dc949ef76eaf8877744b5b4d56e65ebf018a98d0213a1dcaa9f8a54530593c"
+    },
+    {
+      "id": "pipes_DSC_0636",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0636.JPG",
+      "rgb_sha256": "9ee7dae20e0af9e656b8195aaa366b9d16b7651c2eaf2d99aeba0118a68ad151",
+      "original_wh": [
+        6220,
+        4141
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6220,
+        4141
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          341.9231872558594,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          341.8529357910156,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.970901608467102,
+          0.004651261027902365,
+          0.23943351209163666,
+          -0.29628920555114746
+        ],
+        [
+          -0.004062974825501442,
+          0.9999873638153076,
+          -0.002950519323348999,
+          0.002050386741757393
+        ],
+        [
+          -0.23944421112537384,
+          0.001891851774416864,
+          0.9709082841873169,
+          0.06982071697711945
+        ]
+      ],
+      "center": [
+        0.30439416340755754,
+        -0.0008043328452278491,
+        0.0031581022646706702
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_pipes-diverse-inference-20261127-001/cache/pipes_DSC_0636/prediction.npz",
+      "prediction_sha256": "723febda163eb4cae3e3ceb15e7da08219732872c1789e644de8e4ace53e1746",
+      "frame_metadata_sha256": "f59d9a5660c9a88318ac901231eba20d301e44cb7efe7e4c1e4093799e745ba3"
+    },
+    {
+      "id": "pipes_DSC_0638",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0638.JPG",
+      "rgb_sha256": "8a5b506a2e0dd4515fb959cbeec601bb7e97efa9685414994169494f4e66dd85",
+      "original_wh": [
+        6220,
+        4141
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6220,
+        4141
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          340.0535583496094,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          339.093994140625,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.8626500964164734,
+          -0.009459528140723705,
+          -0.5057126879692078,
+          -0.5377979874610901
+        ],
+        [
+          0.008097795769572258,
+          0.9999552369117737,
+          -0.0048911995254457,
+          0.002736074849963188
+        ],
+        [
+          0.5057362914085388,
+          0.0001242358557647094,
+          0.8626881241798401,
+          -0.13109049201011658
+        ]
+      ],
+      "center": [
+        0.5302065488286665,
+        -0.007806981431758548,
+        -0.15886767248535066
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_pipes-diverse-inference-20261127-001/cache/pipes_DSC_0638/prediction.npz",
+      "prediction_sha256": "39df6937687c5e0891f4a009faa7460cf96db655b4d3a2729176d019b44d4592",
+      "frame_metadata_sha256": "8642f95b2e45ad047914c2f2d1d2a5283ffabeaaefca037d4b3dac66b6673d3d"
+    },
+    {
+      "id": "pipes_DSC_0642",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0642.JPG",
+      "rgb_sha256": "c093f8318c25f408d951c8ab24b5a026942661ffb48e6fa3de1fee464c59f39a",
+      "original_wh": [
+        6220,
+        4141
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6220,
+        4141
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          343.96331787109375,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          343.5224609375,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.6704325675964355,
+          0.020071912556886673,
+          0.7416989207267761,
+          -0.5157971382141113
+        ],
+        [
+          -0.019407697021961212,
+          0.9997664093971252,
+          -0.009512851014733315,
+          0.010877134278416634
+        ],
+        [
+          -0.7417165637016296,
+          -0.00801694206893444,
+          0.6706655025482178,
+          0.3582678735256195
+        ]
+      ],
+      "center": [
+        0.6117515158944354,
+        0.002350654360478266,
+        0.14239174984028302
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_pipes-diverse-inference-20261127-001/cache/pipes_DSC_0642/prediction.npz",
+      "prediction_sha256": "9b0a3054aa1cb0a575dc867a456fab6a7ef4b949375ee21b074277a9096313bf",
+      "frame_metadata_sha256": "2f638851d6a71217d7ac50d94468bc240f8e7f8f3745ea4886d538e363667363"
+    },
+    {
+      "id": "pipes_DSC_0643",
+      "scene": "pipes",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0643.JPG",
+      "rgb_sha256": "09cee9360dcbdcd04729eb3041e9ddabcb3f0390efc85e121aa958634cf507cd",
+      "original_wh": [
+        6220,
+        4141
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6220,
+        4141
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          340.35211181640625,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          340.7000427246094,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.8829159140586853,
+          -0.005794394761323929,
+          -0.46949535608291626,
+          0.2862706482410431
+        ],
+        [
+          0.13113091886043549,
+          0.9631794095039368,
+          0.23471274971961975,
+          0.0203921590000391
+        ],
+        [
+          0.4508482813835144,
+          -0.26879701018333435,
+          0.8511662483215332,
+          0.05904107168316841
+        ]
+      ],
+      "center": [
+        -0.28204551930653354,
+        -0.0021124789732237526,
+        0.07936267273895176
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_pipes-diverse-inference-20261127-001/cache/pipes_DSC_0643/prediction.npz",
+      "prediction_sha256": "88b5605dd2219a53fa081e3565097bbcc0a185d40480ba2466e22a082b87c675",
+      "frame_metadata_sha256": "f2e8721e17e993628f709973cd0482b86970ce0ef6f2e856a2ea2d8c280c3841"
+    }
+  ],
+  "inference_sha256": "a6a1e2bb103f1f92d819731aeea668458d44f0dc393c8054d42895f770255187",
+  "joint_input_order": [
+    "pipes_DSC_0635",
+    "pipes_DSC_0636",
+    "pipes_DSC_0638",
+    "pipes_DSC_0642",
+    "pipes_DSC_0643"
+  ],
+  "camera_path_sha256": "6fbec1f632cb8c4418e22e9eee1086b2a2df31e20e6a1e9a6208662a13a937a9",
+  "self_projection": {
+    "pipes_DSC_0635": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 2.9551282706929063e-05,
+      "max_camera_z_abs_error": 3.5396769959561425e-08,
+      "max_camera_z_rel_error": 3.478295919749947e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    },
+    "pipes_DSC_0636": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 2.1428312939121714e-05,
+      "max_camera_z_abs_error": 1.4803731351875626e-08,
+      "max_camera_z_rel_error": 1.9299749583566284e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    },
+    "pipes_DSC_0638": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 2.064015926103387e-05,
+      "max_camera_z_abs_error": 7.481139285836491e-08,
+      "max_camera_z_rel_error": 6.113458921520355e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    },
+    "pipes_DSC_0642": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 1.5894777867128932e-05,
+      "max_camera_z_abs_error": 1.8954769576140507e-07,
+      "max_camera_z_rel_error": 6.19228890849691e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    },
+    "pipes_DSC_0643": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 1.917666892723805e-05,
+      "max_camera_z_abs_error": 4.3179435693652124e-08,
+      "max_camera_z_rel_error": 8.125133055491747e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    }
+  },
+  "sim3_predicted_to_colmap": {
+    "rotation": [
+      [
+        0.9984734902087704,
+        -0.005925452887224632,
+        -0.05491428191644317
+      ],
+      [
+        0.05504512777070044,
+        0.024808881720836562,
+        0.9981756124532745
+      ],
+      [
+        -0.004552280639918756,
+        -0.9996746512720244,
+        0.025097178031256828
+      ]
+    ],
+    "scale": 2.549231327233238,
+    "translation": [
+      -0.29588640759423346,
+      -0.08044230649849946,
+      0.1814773682293005
+    ]
+  },
+  "input_only_fit": {
+    "angular_error_deg": [
+      0.07013487793506391,
+      0.07712552139242035,
+      0.14175136013996853,
+      0.11478633475019433,
+      0.1530274949990077
+    ],
+    "max_rotation_error_deg": 0.1530274949990077,
+    "center_error_world": [
+      0.009654699834549772,
+      0.009482870479911339,
+      0.02208712176893102,
+      0.01560900371132333,
+      0.006057525890986208
+    ],
+    "center_rmse_over_span": 0.006031233817781933,
+    "max_center_error_over_span": 0.009657582668737548,
+    "calibrated_span": 2.28702383676497
+  },
+  "targets": [
+    {
+      "id": "pipes_DSC_0634",
+      "rgb_sha256": "0f9b8c49c87ac43faec3b6062d288a43aabe83825f4a64056980bd1a5210a6f4",
+      "raw_colmap_to_output_grid": [
+        [
+          0.10032154340836012,
+          0.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.10045882637044193,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "calibration_track_count": 1004,
+      "calibration_track_p95_px": 0.24164148799687613,
+      "points3D_sha256": "a6e8675d728a2204a78fb0c8ef73cdb20bd277f7b22001fe7e369b95e361ab92"
+    },
+    {
+      "id": "pipes_DSC_0644",
+      "rgb_sha256": "e3abe8258d4775f50bdbc6d7109825710b53a96e0abd84e66bdeb7f8d2763d1c",
+      "raw_colmap_to_output_grid": [
+        [
+          0.10032154340836012,
+          0.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.10045882637044193,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "calibration_track_count": 923,
+      "calibration_track_p95_px": 0.2437821395680429,
+      "points3D_sha256": "a6e8675d728a2204a78fb0c8ef73cdb20bd277f7b22001fe7e369b95e361ab92"
+    },
+    {
+      "id": "pipes_DSC_0645",
+      "rgb_sha256": "7c9378d5b2c6bfa6225a527019070e03e061a2f1c5bc53b707a3038183c2f96e",
+      "raw_colmap_to_output_grid": [
+        [
+          0.10032154340836012,
+          0.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.10045882637044193,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "calibration_track_count": 776,
+      "calibration_track_p95_px": 0.2638989482185433,
+      "points3D_sha256": "a6e8675d728a2204a78fb0c8ef73cdb20bd277f7b22001fe7e369b95e361ab92"
+    }
+  ],
+  "gates": {
+    "max_rotation_error_deg": 8.0,
+    "center_rmse_over_span": 0.12,
+    "max_center_error_over_span": 0.2,
+    "calibration_track_p95_px": 1.0
+  },
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "code_sha256": "ad9078e4a49e0a0171b124afa751af27855f5492b3075549adb2754d72ef2e79"
+}

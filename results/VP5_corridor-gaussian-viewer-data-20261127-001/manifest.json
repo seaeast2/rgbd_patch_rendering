@@ -1,0 +1,11 @@
+{
+  "stage": "VP5",
+  "status": "prepared",
+  "camera_path_sha256": "0a4efa7013921be93fcdbdaac5f01d2e7fb61176f6938ef6f42e4ad76fded3f7",
+  "patch_manifest_sha256": "89a7f57ffdc03d7fece117fc13f18c87faa9888dd9353d7c71c23ec8622715cc",
+  "scene_sha256": "ef42d2457afeed331b72141ef18b6fd1345773cf963f69bde09456163f1daaaf",
+  "bundle_sha256": "1f053988a2c75a465ae89d49fd13e91d3241a8e4c5d7f4d6559eab87345d2cf4",
+  "tangent_scale_multiplier": 1.25,
+  "geometry_code_sha256": "0ac1c6ab9b282907545ed221b1130519fe08bf473e6e82467c4fa2b5f91bb02e",
+  "code_sha256": "e7c3e4b6bd246f914025c1b48a7f819aee36b46b7522af7587d91e47ec79b0c7"
+}

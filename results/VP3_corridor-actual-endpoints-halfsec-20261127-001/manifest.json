@@ -1,0 +1,21 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "camera_path_sha256": "6bd2a8f5c24c672b5ba9efa1cf5c6d82e38ecf3d86495e74fbd237dd6c957321",
+  "render_manifest_sha256": "0d0ffc4e37742938b2ea0f56d06bf68ae5ce31d232d1f03dd67c3730ee0db7e6",
+  "first_and_last_camera_poses_exact": true,
+  "coverage": [
+    1.0,
+    0.9924340483234714,
+    0.9849721092209073,
+    0.9787043885601578,
+    0.9815705128205128,
+    0.9865168885601578,
+    0.9919717702169625,
+    1.0
+  ],
+  "last_frame_source_fraction": {
+    "delivery_DSC_0701": 0.11565427761341222,
+    "delivery_DSC_0702": 0.8843457223865878
+  }
+}

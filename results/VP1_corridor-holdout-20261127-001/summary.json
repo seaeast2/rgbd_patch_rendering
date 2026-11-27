@@ -1,0 +1,108 @@
+{
+  "points": 1297920,
+  "observations": 195334,
+  "pieces": 106162,
+  "shared_pieces": 67381,
+  "parents": 272,
+  "valid_normals": 3313,
+  "multi_view_conflicts": 81200,
+  "matches": {
+    "v0_v1": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 196551,
+      "lost_forward_visibility": 63033,
+      "lost_reciprocal_visibility": 62989,
+      "failed_depth_agreement": 50,
+      "failed_round_trip": 0,
+      "accepted": 133512
+    },
+    "v0_v2": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 165468,
+      "lost_forward_visibility": 94116,
+      "lost_reciprocal_visibility": 97164,
+      "failed_depth_agreement": 6,
+      "failed_round_trip": 0,
+      "accepted": 68298
+    },
+    "v0_v3": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 112567,
+      "lost_forward_visibility": 147017,
+      "lost_reciprocal_visibility": 64798,
+      "failed_depth_agreement": 0,
+      "failed_round_trip": 0,
+      "accepted": 47769
+    },
+    "v0_v4": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 96000,
+      "lost_forward_visibility": 163584,
+      "lost_reciprocal_visibility": 63427,
+      "failed_depth_agreement": 0,
+      "failed_round_trip": 0,
+      "accepted": 32573
+    },
+    "v1_v2": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 196705,
+      "lost_forward_visibility": 62879,
+      "lost_reciprocal_visibility": 45865,
+      "failed_depth_agreement": 147,
+      "failed_round_trip": 0,
+      "accepted": 150693
+    },
+    "v1_v3": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 111059,
+      "lost_forward_visibility": 148525,
+      "lost_reciprocal_visibility": 63982,
+      "failed_depth_agreement": 3,
+      "failed_round_trip": 0,
+      "accepted": 47074
+    },
+    "v1_v4": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 93505,
+      "lost_forward_visibility": 166079,
+      "lost_reciprocal_visibility": 58235,
+      "failed_depth_agreement": 0,
+      "failed_round_trip": 0,
+      "accepted": 35270
+    },
+    "v2_v3": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 128711,
+      "lost_forward_visibility": 130873,
+      "lost_reciprocal_visibility": 75798,
+      "failed_depth_agreement": 25,
+      "failed_round_trip": 0,
+      "accepted": 52888
+    },
+    "v2_v4": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 109046,
+      "lost_forward_visibility": 150538,
+      "lost_reciprocal_visibility": 70936,
+      "failed_depth_agreement": 8,
+      "failed_round_trip": 0,
+      "accepted": 38102
+    },
+    "v3_v4": {
+      "source_valid_pixels": 259584,
+      "forward_winners": 215781,
+      "lost_forward_visibility": 43803,
+      "lost_reciprocal_visibility": 43295,
+      "failed_depth_agreement": 39,
+      "failed_round_trip": 0,
+      "accepted": 172447
+    }
+  },
+  "piece_size_quantiles": [
+    1.0,
+    3.0,
+    14.0,
+    107.38999999999942,
+    18660.0
+  ]
+}

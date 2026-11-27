@@ -1,0 +1,198 @@
+{
+  "stage": "VP0",
+  "scene": "corridor",
+  "status": "passed_corridor_pilot",
+  "joint_cache": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV0-20261127-001",
+  "joint_input_order": [
+    "delivery_DSC_0699",
+    "delivery_DSC_0701",
+    "delivery_DSC_0702"
+  ],
+  "joint_inference": {
+    "host": "hlee221212-MS-7E40",
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "capability": [
+      12,
+      0
+    ],
+    "torch": "2.15.0+cu132",
+    "one_image_per_forward": false,
+    "checkpoint_sha256": "c02da418b18bb01d0392598d3f6147366bcde1bb70fd08a5e3bf7925b0667934",
+    "execution_context": "host GPU outside filesystem sandbox",
+    "inference_code_sha256": "6169c491164c4075f0fa0da99fd05e53ef29f100a7c62890100196a5ff7ac9dd",
+    "model_commit": "48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+    "workspace_commit": "63138514e2847f5a7e5a86567caa91cfcdbf1eb4",
+    "resolution": 512,
+    "preprocess": "balanced/bicubic",
+    "seed": 0,
+    "autocast": "torch.bfloat16"
+  },
+  "inference_sha256": "1069a3d41b6aaacfddfef615720503aad9d95cdbb82d22f80a915d9e370315da",
+  "frames_sha256": "c8f863fa18f634bccb203af060379e57265fce1214abe448945471a6fc4c33ad",
+  "code_sha256": "cc3b140be6345674c8513f8e24beeea51a1514ea1b0cb5758cb03ae52996f696",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "coordinate_convention": "world-to-camera, positive camera-Z",
+  "thresholds": {
+    "max_pixel_l2_error": 0.001,
+    "max_camera_z_rel_error": 1e-05
+  },
+  "views": [
+    {
+      "id": "delivery_DSC_0701",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0701.JPG",
+      "rgb_sha256": "c9bf2e69264664b01270eeae47247822802af6b6d3d5eb3a19cf8eed86d9f11a",
+      "original_wh": [
+        6208,
+        4135
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6208,
+        4135
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          341.8955383300781,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          343.453369140625,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.94989013671875,
+          -0.019015852361917496,
+          0.31200507283210754,
+          0.17678390443325043
+        ],
+        [
+          0.019393282011151314,
+          0.9998101592063904,
+          0.0018934124382212758,
+          0.0007079150527715683
+        ],
+        [
+          -0.31198182702064514,
+          0.0042522684670984745,
+          0.950078547000885,
+          -0.04173215851187706
+        ]
+      ],
+      "center": [
+        -0.18095869100608358,
+        0.00283137230675389,
+        -0.01550998683123199
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV0-20261127-001/cache/delivery_DSC_0701/prediction.npz",
+      "prediction_sha256": "b48b82bab884164cedb40f436ea59809b003a7da466e8fe4072db018a13855f0",
+      "frame_metadata_sha256": "acbd56838c550bcacf80ebc6a82e0d797ca86dae6275456e9831490113e025b4"
+    },
+    {
+      "id": "delivery_DSC_0702",
+      "scene": "delivery_area_corridor",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/single_view_grouping/eth3d-delivery-area-MV-001/extracted/delivery_area/images/dslr_images_undistorted/DSC_0702.JPG",
+      "rgb_sha256": "b971bec10b4637bee4e1bc2cf6fe818e1e1d2d91291204004fa3ff4fa0a910a0",
+      "original_wh": [
+        6208,
+        4135
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        6208,
+        4135
+      ],
+      "grid_hw": [
+        416,
+        624
+      ],
+      "K": [
+        [
+          341.5525207519531,
+          0.0,
+          312.0
+        ],
+        [
+          0.0,
+          343.0221252441406,
+          208.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9395914077758789,
+          -0.022315319627523422,
+          0.34156981110572815,
+          0.26247933506965637
+        ],
+        [
+          0.02140289545059204,
+          0.9997501969337463,
+          0.006440167315304279,
+          0.0013844389468431473
+        ],
+        [
+          -0.34162822365760803,
+          0.0012594579020515084,
+          0.9398343563079834,
+          -0.05871986225247383
+        ]
+      ],
+      "center": [
+        -0.26671332118694413,
+        0.004547172342471269,
+        -0.03447698897480796
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/eth3d-delivery-corridor-SG-MV0-20261127-001/cache/delivery_DSC_0702/prediction.npz",
+      "prediction_sha256": "83c6b5d98d27ed7b2cebca3bbcaf3faab749274d7d806c34ed816d074537a5da",
+      "frame_metadata_sha256": "354da719bcc92e9fff95c580f3fcead7e1412ac7af0248a692d2b6916c377beb"
+    }
+  ],
+  "self_projection": {
+    "delivery_DSC_0701": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 2.88899694802553e-05,
+      "max_camera_z_abs_error": 7.614812425060791e-08,
+      "max_camera_z_rel_error": 2.2244999540572855e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    },
+    "delivery_DSC_0702": {
+      "valid_pixels": 259584,
+      "total_pixels": 259584,
+      "max_pixel_l2_error": 6.644796821097592e-05,
+      "max_camera_z_abs_error": 3.203517371375142e-07,
+      "max_camera_z_rel_error": 6.604745846294166e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    }
+  },
+  "camera_path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6"
+}

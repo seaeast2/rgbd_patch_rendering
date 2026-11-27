@@ -1,0 +1,58 @@
+{
+  "points": 1297920,
+  "observations": 16089,
+  "pieces": 8750,
+  "shared_pieces": 5411,
+  "parents": 304,
+  "valid_normals": 1946,
+  "multi_view_conflicts": null,
+  "matches": {
+    "v1_projected_to_v0": {
+      "overlap_pixels": 147587,
+      "assigned_existing_samples": 165811
+    },
+    "v2_projected_to_v0": {
+      "overlap_pixels": 20788,
+      "assigned_existing_samples": 26646
+    },
+    "v3_projected_to_v0": {
+      "overlap_pixels": 20266,
+      "assigned_existing_samples": 75433
+    },
+    "v4_projected_to_v0": {
+      "overlap_pixels": 121621,
+      "assigned_existing_samples": 44140
+    },
+    "v2_projected_to_v1": {
+      "overlap_pixels": 19141,
+      "assigned_existing_samples": 43384
+    },
+    "v3_projected_to_v1": {
+      "overlap_pixels": 22999,
+      "assigned_existing_samples": 70036
+    },
+    "v4_projected_to_v1": {
+      "overlap_pixels": 35555,
+      "assigned_existing_samples": 10802
+    },
+    "v3_projected_to_v2": {
+      "overlap_pixels": 23062,
+      "assigned_existing_samples": 11024
+    },
+    "v4_projected_to_v2": {
+      "overlap_pixels": 9674,
+      "assigned_existing_samples": 1464
+    },
+    "v4_projected_to_v3": {
+      "overlap_pixels": 5042,
+      "assigned_existing_samples": 759
+    }
+  },
+  "piece_size_quantiles": [
+    1.0,
+    6.0,
+    114.10000000000036,
+    3648.100000000002,
+    18521.0
+  ]
+}

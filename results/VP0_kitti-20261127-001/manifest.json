@@ -1,0 +1,286 @@
+{
+  "stage": "VP0",
+  "scene": "kitti",
+  "status": "passed",
+  "joint_cache": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV0-20261127-001",
+  "joint_input_order": [
+    "kitti_drive0005_0000000030",
+    "kitti_drive0005_0000000040",
+    "kitti_drive0005_0000000050"
+  ],
+  "observation_selection": {
+    "policy": "first cached frame at least 1 s from previous selection",
+    "timestamp_file": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/outdoor_lidar_samples/kitti_city/2011_09_26/2011_09_26_drive_0005_sync/image_02/timestamps.txt",
+    "timestamp_file_sha256": "8eaabc126357728a515716198399297454a77cca2f038cd2b20b1b05b85da8cf",
+    "timestamps": {
+      "kitti_drive0005_0000000030": "2011-09-26T13:04:35.444510208",
+      "kitti_drive0005_0000000040": "2011-09-26T13:04:36.476937216",
+      "kitti_drive0005_0000000050": "2011-09-26T13:04:37.509019136"
+    },
+    "selected_intervals_s": [
+      1.032427008,
+      1.03208192
+    ]
+  },
+  "joint_inference": {
+    "host": "hlee221212-MS-7E40",
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "capability": [
+      12,
+      0
+    ],
+    "torch": "2.15.0+cu132",
+    "one_image_per_forward": false,
+    "checkpoint_sha256": "c02da418b18bb01d0392598d3f6147366bcde1bb70fd08a5e3bf7925b0667934",
+    "execution_context": "host GPU outside filesystem sandbox",
+    "inference_code_sha256": "6169c491164c4075f0fa0da99fd05e53ef29f100a7c62890100196a5ff7ac9dd",
+    "model_commit": "48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+    "workspace_commit": "63138514e2847f5a7e5a86567caa91cfcdbf1eb4",
+    "resolution": 512,
+    "preprocess": "balanced/bicubic",
+    "seed": 0,
+    "autocast": "torch.bfloat16"
+  },
+  "inference_sha256": "1069a3d41b6aaacfddfef615720503aad9d95cdbb82d22f80a915d9e370315da",
+  "frames_sha256": "0edb3a55de31b3c8df342da43d59d01ae3f5697fdfa786749c92633f83ef0819",
+  "code_sha256": "ead6f6e952dd414eb753dbab6924fc8038830640d0148cbf3ae26ddde1509475",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "coordinate_convention": "world-to-camera, positive camera-Z",
+  "thresholds": {
+    "max_pixel_l2_error": 0.001,
+    "max_camera_z_rel_error": 1e-05
+  },
+  "views": [
+    {
+      "id": "kitti_drive0005_0000000030",
+      "scene": "2011_09_26_drive_0005_sync",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/outdoor_lidar_samples/kitti_city/2011_09_26/2011_09_26_drive_0005_sync/image_02/data/0000000030.png",
+      "rgb_sha256": "98e02d6516291247fb493b504df2cbb2151844fad95993372b275fa20ac957fc",
+      "original_wh": [
+        1242,
+        375
+      ],
+      "crop_xyxy": [
+        246,
+        0,
+        996,
+        375
+      ],
+      "grid_hw": [
+        368,
+        720
+      ],
+      "K": [
+        [
+          646.78076171875,
+          0.0,
+          360.0
+        ],
+        [
+          0.0,
+          652.6029052734375,
+          184.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9999999403953552,
+          -0.0002151141088688746,
+          0.0003098223533015698,
+          4.520639777183533e-06
+        ],
+        [
+          0.00021513948740903288,
+          1.0,
+          -8.186337799998e-05,
+          7.791072130203247e-05
+        ],
+        [
+          -0.00030980471638031304,
+          8.193003304768354e-05,
+          0.9999999403953552,
+          3.1981617212295532e-06
+        ]
+      ],
+      "center": [
+        -4.536410374792008e-06,
+        -7.79100108741308e-05,
+        -3.193184091030256e-06
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV0-20261127-001/cache/kitti_drive0005_0000000030/prediction.npz",
+      "prediction_sha256": "55b2b84657683c922150af50c07afc6b559cda67bb5a9e9f66a59d5954711574",
+      "frame_metadata_sha256": "b6d6acc1dd2ce66cc3eaddb978aa2fd258eb19ac1d1ee4638fd8cfb952d9bea5"
+    },
+    {
+      "id": "kitti_drive0005_0000000040",
+      "scene": "2011_09_26_drive_0005_sync",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/outdoor_lidar_samples/kitti_city/2011_09_26/2011_09_26_drive_0005_sync/image_02/data/0000000040.png",
+      "rgb_sha256": "5a1a4a9c790d57046f314ff8612c930245b439b269bae41c9b2e5f6718a711cb",
+      "original_wh": [
+        1242,
+        375
+      ],
+      "crop_xyxy": [
+        246,
+        0,
+        996,
+        375
+      ],
+      "grid_hw": [
+        368,
+        720
+      ],
+      "K": [
+        [
+          654.5947265625,
+          0.0,
+          360.0
+        ],
+        [
+          0.0,
+          660.0470581054688,
+          184.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9893017411231995,
+          -0.005816447548568249,
+          0.14576783776283264,
+          -0.002483740448951721
+        ],
+        [
+          0.005991573445498943,
+          0.9999817609786987,
+          -0.0007623980054631829,
+          0.0022334475070238113
+        ],
+        [
+          -0.14576074481010437,
+          0.0016276203095912933,
+          0.9893185496330261,
+          -0.17914579808712006
+        ]
+      ],
+      "center": [
+        -0.023668638072908137,
+        -0.001956271977828203,
+        0.177596013387133
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV0-20261127-001/cache/kitti_drive0005_0000000040/prediction.npz",
+      "prediction_sha256": "39065ac89ffdc3a7c77e1ab694a012c54e396e389c6fd3ae051cdb89ef371fb5",
+      "frame_metadata_sha256": "3e0e618813108ad40d4e52e5b03285d06595425ede881d2e6865bb7a2ed5f8b1"
+    },
+    {
+      "id": "kitti_drive0005_0000000050",
+      "scene": "2011_09_26_drive_0005_sync",
+      "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/outdoor_lidar_samples/kitti_city/2011_09_26/2011_09_26_drive_0005_sync/image_02/data/0000000050.png",
+      "rgb_sha256": "4ccca5f0306a49484f75f40ca42395f66154fdb759467744909ccb7af4ae7e8b",
+      "original_wh": [
+        1242,
+        375
+      ],
+      "crop_xyxy": [
+        246,
+        0,
+        996,
+        375
+      ],
+      "grid_hw": [
+        368,
+        720
+      ],
+      "K": [
+        [
+          664.6863403320312,
+          0.0,
+          360.0
+        ],
+        [
+          0.0,
+          669.34375,
+          184.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          0.9439898133277893,
+          -0.00959487073123455,
+          0.3298351466655731,
+          -0.04220493882894516
+        ],
+        [
+          0.010124106891453266,
+          0.9999487400054932,
+          0.00011316387099213898,
+          0.005498168990015984
+        ],
+        [
+          -0.32981932163238525,
+          0.003232460469007492,
+          0.9440385699272156,
+          -0.39780205488204956
+        ]
+      ],
+      "center": [
+        -0.09141743560908197,
+        -0.004616958669290974,
+        0.3894605329995282
+      ],
+      "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV0-20261127-001/cache/kitti_drive0005_0000000050/prediction.npz",
+      "prediction_sha256": "92a95bf0680f3ade3cec48d9171b428c37056727d6003bcf365a264aa0e3ea85",
+      "frame_metadata_sha256": "8d80c6b649af55ffc0c9695c1d59e595a140960d211071deec2b6e33017f707c"
+    }
+  ],
+  "self_projection": {
+    "kitti_drive0005_0000000030": {
+      "valid_pixels": 264960,
+      "total_pixels": 264960,
+      "max_pixel_l2_error": 1.914130796757013e-05,
+      "max_camera_z_abs_error": 6.938293140024143e-08,
+      "max_camera_z_rel_error": 1.6527205583135338e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    },
+    "kitti_drive0005_0000000040": {
+      "valid_pixels": 264960,
+      "total_pixels": 264960,
+      "max_pixel_l2_error": 1.6153556175500826e-05,
+      "max_camera_z_abs_error": 1.5953682908076416e-07,
+      "max_camera_z_rel_error": 6.412570368329283e-08,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    },
+    "kitti_drive0005_0000000050": {
+      "valid_pixels": 264960,
+      "total_pixels": 264960,
+      "max_pixel_l2_error": 4.541363547290848e-05,
+      "max_camera_z_abs_error": 2.4582320623522946e-07,
+      "max_camera_z_rel_error": 1.5721364283062472e-07,
+      "nearest_pixel_mismatches": 0,
+      "passed": true
+    }
+  },
+  "camera_path_sha256": "4611363e8ef95d507b92534042ed7da8cea521396777c400a8b37040303aa402"
+}

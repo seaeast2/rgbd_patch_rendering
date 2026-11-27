@@ -1,0 +1,68 @@
+{
+  "point": {
+    "points": 519168,
+    "pieces": 11311,
+    "observations": 12933,
+    "bvh_scene_sha256": "cd683c49d67868a43192205d906aed5faedf40df053763b6f02a977f57dd2c5f",
+    "visibility_ms": [
+      2.710435,
+      2.8112545
+    ],
+    "selection_ms": [
+      0.055557499999999996,
+      0.06406469999999999
+    ],
+    "draw_ms": [
+      1.09177,
+      1.314916
+    ],
+    "presentation_ms": [
+      1.896105,
+      2.339897
+    ],
+    "total_ms": [
+      5.80002,
+      6.277839
+    ],
+    "submitted": [
+      345848.5,
+      347725.0
+    ],
+    "measured_frames": 600,
+    "throughput_fps": 172.61581859014194,
+    "submitted_mean": 346215.6666666667
+  },
+  "footprint": {
+    "points": 519168,
+    "pieces": 2160,
+    "observations": 2718,
+    "bvh_scene_sha256": "caf1cd67bd9e76034ddb0e2614adac6b11395da52256e0c282b756427734ae92",
+    "visibility_ms": [
+      2.613385,
+      2.7118559999999996
+    ],
+    "selection_ms": [
+      0.013585,
+      0.01543235
+    ],
+    "draw_ms": [
+      0.8710089999999999,
+      1.0649754999999999
+    ],
+    "presentation_ms": [
+      1.90148,
+      2.4638095
+    ],
+    "total_ms": [
+      5.455835,
+      6.041766
+    ],
+    "submitted": [
+      305495.0,
+      308721.0
+    ],
+    "measured_frames": 600,
+    "throughput_fps": 182.7841857157516,
+    "submitted_mean": 305996.0333333333
+  }
+}

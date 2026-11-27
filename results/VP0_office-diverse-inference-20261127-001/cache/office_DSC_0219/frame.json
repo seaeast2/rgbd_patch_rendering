@@ -1,0 +1,20 @@
+{
+  "id": "office_DSC_0219",
+  "scene": "office",
+  "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/office/images/dslr_images_undistorted/DSC_0219.JPG",
+  "rgb_sha256": "7a409e5321a9c2ab2ba68be759871069d5aaf213d4b5c8769096036953ec5978",
+  "original_wh": [
+    6221,
+    4146
+  ],
+  "crop_xyxy": [
+    0,
+    0,
+    6221,
+    4146
+  ],
+  "grid_hw": [
+    416,
+    624
+  ]
+}

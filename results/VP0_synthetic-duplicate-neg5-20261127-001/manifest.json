@@ -1,0 +1,121 @@
+{
+  "stage": "VP0",
+  "status": "passed_synthetic_generation",
+  "case": "duplicate",
+  "relative_perturbation": -0.05,
+  "views": [
+    {
+      "id": "synthetic_0",
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_synthetic-duplicate-neg5-20261127-001/input_00.npz",
+      "prediction_sha256": "db9d4a04ece8a16e265714a0fcbfa6f807336278a90cf76e18abdf876711e0e7",
+      "grid_hw": [
+        120,
+        160
+      ],
+      "K": [
+        [
+          120.0,
+          0.0,
+          79.5
+        ],
+        [
+          0.0,
+          120.0,
+          59.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.2
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "center": [
+        -0.2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "synthetic_1",
+      "prediction": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/results/VP0_synthetic-duplicate-neg5-20261127-001/input_01.npz",
+      "prediction_sha256": "f95a3b35f52e559fdf62ea413323943695e7ebed6e7966753a24cb79511e8220",
+      "grid_hw": [
+        120,
+        160
+      ],
+      "K": [
+        [
+          120.0,
+          0.0,
+          79.5
+        ],
+        [
+          0.0,
+          120.0,
+          59.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.2
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "center": [
+        0.2,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera_path_sha256": "7698afb5bc299eb93dfad10b47968f6778064c0ab0983ce8de9baa1377d700c1",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "code_sha256": "13e56dbbed13fdfbd135fa755c01283c2a64f9a4c4deca376c233d9261ef3f95",
+  "gt_role": "eval only except controlled input geometry",
+  "near": 1e-09
+}

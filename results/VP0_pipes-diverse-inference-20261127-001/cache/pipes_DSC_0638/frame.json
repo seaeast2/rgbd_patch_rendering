@@ -1,0 +1,20 @@
+{
+  "id": "pipes_DSC_0638",
+  "scene": "pipes",
+  "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/pipes/images/dslr_images_undistorted/DSC_0638.JPG",
+  "rgb_sha256": "8a5b506a2e0dd4515fb959cbeec601bb7e97efa9685414994169494f4e66dd85",
+  "original_wh": [
+    6220,
+    4141
+  ],
+  "crop_xyxy": [
+    0,
+    0,
+    6220,
+    4141
+  ],
+  "grid_hw": [
+    416,
+    624
+  ]
+}

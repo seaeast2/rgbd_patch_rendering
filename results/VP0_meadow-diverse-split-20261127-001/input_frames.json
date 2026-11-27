@@ -1,0 +1,27 @@
+[
+  {
+    "id": "meadow_DSC_6536",
+    "scene": "meadow",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6536.JPG"
+  },
+  {
+    "id": "meadow_DSC_6538",
+    "scene": "meadow",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6538.JPG"
+  },
+  {
+    "id": "meadow_DSC_6539",
+    "scene": "meadow",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6539.JPG"
+  },
+  {
+    "id": "meadow_DSC_6540",
+    "scene": "meadow",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6540.JPG"
+  },
+  {
+    "id": "meadow_DSC_6547",
+    "scene": "meadow",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6547.JPG"
+  }
+]

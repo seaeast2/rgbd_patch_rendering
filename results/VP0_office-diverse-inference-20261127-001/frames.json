@@ -1,0 +1,27 @@
+[
+  {
+    "id": "office_DSC_0219",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/office/images/dslr_images_undistorted/DSC_0219.JPG"
+  },
+  {
+    "id": "office_DSC_0229",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/office/images/dslr_images_undistorted/DSC_0229.JPG"
+  },
+  {
+    "id": "office_DSC_0242",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/office/images/dslr_images_undistorted/DSC_0242.JPG"
+  },
+  {
+    "id": "office_DSC_0251",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/office/images/dslr_images_undistorted/DSC_0251.JPG"
+  },
+  {
+    "id": "office_DSC_0252",
+    "scene": "office",
+    "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/office/images/dslr_images_undistorted/DSC_0252.JPG"
+  }
+]

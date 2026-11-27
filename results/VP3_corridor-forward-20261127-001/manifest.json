@@ -1,0 +1,15 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "frames": 60,
+  "coverage_at_sample_frames": {
+    "0": 0.9793554302268245,
+    "30": 0.47021388067061143,
+    "59": 0.2798670179980276
+  },
+  "palette": "C++ B4 common piece colors",
+  "render_manifest_sha256": "bbb843dddd14b76716f44f1a447b5ec79d5071a90cd61a39f2d038d0e70360ca",
+  "path_sha256": "0a4efa7013921be93fcdbdaac5f01d2e7fb61176f6938ef6f42e4ad76fded3f7",
+  "observations_sha256": "a47b94fcc1d9dbfdd83ac6a8d2dcc687d2f59558bd5846400961c2df26874657",
+  "replay_sha256": "583e9c1a4de5bf9555e3b96edba7fe86be57c30286cd6c87e658f58895a17b9c"
+}

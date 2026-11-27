@@ -1,0 +1,53 @@
+{
+  "stage": "VP5",
+  "status": "passed",
+  "topology": "unchanged; bounded centers and scales, optimized RGB/opacity",
+  "optimizer": "Adam; fixed schedule, no holdout feedback",
+  "epochs": 20,
+  "rates": {
+    "position": 0.025,
+    "scale": 0.02,
+    "opacity": 0.03,
+    "color": 0.02
+  },
+  "train_ids": [
+    "delivery_DSC_0697",
+    "delivery_DSC_0698",
+    "delivery_DSC_0699",
+    "delivery_DSC_0701",
+    "delivery_DSC_0702"
+  ],
+  "evaluation_ids": [
+    "delivery_DSC_0700"
+  ],
+  "train_input_sha256": {
+    "delivery_DSC_0697": "b92b0c5360df44656510b57780b7d60e9d1698964a7fb493760c01531c0ea992",
+    "delivery_DSC_0698": "eaf879b91a12209def9da4942a5503600a956a7e1338d7f9e71ab6405fb21d3e",
+    "delivery_DSC_0699": "9e3c5c1c593e88ea4e425cdf013c82eb31b51f78abf6fed8d121a4a1ce48e47d",
+    "delivery_DSC_0701": "e19f4066270b6b0654b0df6aa04311cc2c44722905d931f85f60985ecb6d9702",
+    "delivery_DSC_0702": "2bcfd4afe4419835d7f7a97448b6bd6dc0d7a01efb2407ed217dd5617f8bc6d5"
+  },
+  "camera_path_sha256": "2691eed137943af9ae192f7d4c822337db7b83e3630e7cc396e38ebf43cb77b0",
+  "patch_manifest_sha256": "ad18487b9337116145be88caad25b31bcdd6273f7914ebb949f669f2ab640dfb",
+  "reference_manifest_sha256": "202354c14510979047488ca16da0d35bdcffb1fd0cc867ba45b1384e7e851978",
+  "point_render_manifest_sha256": "d8bd604594cc6d5e5c34728128d02b9924fd5e736dc6627354fc4b980b0efa47",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "cuda": "13.2",
+  "torch": "2.15.0+cu132",
+  "gsplat": "1.5.3",
+  "code_sha256": {
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/experiments/VP5_gaussian_render/optimize.py": "9054b0ac03f9e566866e42118958ac317fed67fd010a56367bac6571f84f16f3",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/experiments/VP5_gaussian_render/render_gaussians.py": "5c50b36ce222f19efda43ac0381d8709755f22eac5c181d77d12162680fd8032"
+  },
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "execution_context": "host GPU outside filesystem sandbox",
+  "seed": 0,
+  "loss": "full-raster 8-bit RGB scaled to [0,1] L1 plus 0.001 mean squared positional offset in parameter space",
+  "checkpoint_sha256": "c841b9b472af0eed14ac2ab49a58401b96995ddbd2809a2e50f0ac1debc77eb9"
+}

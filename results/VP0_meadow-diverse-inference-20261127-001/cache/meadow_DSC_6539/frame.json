@@ -1,0 +1,20 @@
+{
+  "id": "meadow_DSC_6539",
+  "scene": "meadow",
+  "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/meadow/images/dslr_images_undistorted/DSC_6539.JPG",
+  "rgb_sha256": "9c162664283b6c6d1c415806234b114d337cda178e6c19854189273daa72675a",
+  "original_wh": [
+    6201,
+    4135
+  ],
+  "crop_xyxy": [
+    0,
+    0,
+    6201,
+    4135
+  ],
+  "grid_hw": [
+    416,
+    624
+  ]
+}

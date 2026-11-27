@@ -1,0 +1,62 @@
+{
+  "linear": {
+    "visibility_ms": [
+      2.381165,
+      2.6782955
+    ],
+    "selection_ms": [
+      0.036707500000000004,
+      0.05036774999999999
+    ],
+    "draw_ms": [
+      1.0713650000000001,
+      1.2654689999999997
+    ],
+    "presentation_ms": [
+      0.0,
+      0.0
+    ],
+    "total_ms": [
+      3.53059,
+      3.863534499999999
+    ],
+    "submitted": [
+      295974.5,
+      345718.65
+    ],
+    "measured_frames": 600,
+    "throughput_fps": 288.1571295469592,
+    "box_tests_mean": 12933.0,
+    "visited_observations_mean": 12933.0
+  },
+  "bvh": {
+    "visibility_ms": [
+      2.37947,
+      2.6843125
+    ],
+    "selection_ms": [
+      0.0373975,
+      0.05330015
+    ],
+    "draw_ms": [
+      1.099155,
+      1.3238655
+    ],
+    "presentation_ms": [
+      0.0,
+      0.0
+    ],
+    "total_ms": [
+      3.5653449999999998,
+      3.963268
+    ],
+    "submitted": [
+      295974.5,
+      345718.65
+    ],
+    "measured_frames": 600,
+    "throughput_fps": 284.68992662131376,
+    "box_tests_mean": 2198.366666666667,
+    "visited_observations_mean": 9856.266666666666
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "stage": "VP3",
+  "status": "passed",
+  "reference_kind": "passed_real_holdout",
+  "metric_scope": "mean over central frames with 0.1 <= path alpha <= 0.9; source-change MAE conditional",
+  "rgb_mae": "8-bit channel average; common mask per backend; full-raster missing pixels penalized 255",
+  "reference_rgb_edge_band": "top 10% GT luminance gradients dilated by 2 pixels; common-valid only",
+  "coverage": "point winner or Gaussian alpha >= 0.5",
+  "camera_path_sha256": "2691eed137943af9ae192f7d4c822337db7b83e3630e7cc396e38ebf43cb77b0",
+  "inputs": {
+    "results/VP2_corridor-holdout-selection-granularity-20261127-001/manifest.json": "aae10ada45318b03812212ba26ab409ff53e0dcfdcea54ff73587098b904ff6f",
+    "results/VP5_corridor-holdout-selection-granularity-B3-20261127-001/manifest.json": "dbc3288627ad2bdf29fa3d8d1a2554937b36868ed938ccfe57848bdfe4139710",
+    "results/VP5_corridor-holdout-selection-granularity-B4-20261127-001/manifest.json": "0e04c48eb3829d3c394e13433d9e8e50f30f9f8380c2be8b0e35480be71d8db2",
+    "results/VP0_corridor-holdout-aligned-20261127-001/manifest.json": "202354c14510979047488ca16da0d35bdcffb1fd0cc867ba45b1384e7e851978"
+  },
+  "code_sha256": "96b2b4ad707516df7d956942225e76c4d232f3a516bc0bec8a7415e2dff7a696"
+}

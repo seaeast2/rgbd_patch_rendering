@@ -1,0 +1,28 @@
+{
+  "point": {
+    "median_coverage_percent": 43.888105584319526,
+    "minimum_coverage_percent": 25.785872781065088,
+    "median_render_and_x11_ms": 4.782945,
+    "p95_render_and_x11_ms": 5.8856795
+  },
+  "gaussian": {
+    "median_coverage_percent": 99.2141272189349,
+    "minimum_coverage_percent": 90.99289632642999,
+    "median_render_and_x11_ms": 6.3078,
+    "p95_render_and_x11_ms": 7.7361214999999985
+  },
+  "samples": {
+    "0": {
+      "point": 97.33881903353057,
+      "gaussian": 99.97534516765286
+    },
+    "30": {
+      "point": 43.402520956607496,
+      "gaussian": 98.88282790927022
+    },
+    "59": {
+      "point": 25.785872781065088,
+      "gaussian": 90.99289632642999
+    }
+  }
+}

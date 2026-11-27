@@ -1,0 +1,6 @@
+{
+  "patch_store_arrays_byte_identical": true,
+  "repeated_patch_store": "results/VP1_corridor-20261127-002",
+  "patch_samples_exactly_once": 519168,
+  "render_buffer_checks": "120 frames across B3/B4; every selected observation eligible and every winner provenance exact"
+}

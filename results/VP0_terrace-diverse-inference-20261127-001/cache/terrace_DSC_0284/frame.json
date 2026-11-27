@@ -1,0 +1,20 @@
+{
+  "id": "terrace_DSC_0284",
+  "scene": "terrace",
+  "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0284.JPG",
+  "rgb_sha256": "c40c6d20a9867085a8889258f0f5b8f66c7104c44e4d21f2ad8e31e89c0901e2",
+  "original_wh": [
+    6206,
+    4133
+  ],
+  "crop_xyxy": [
+    0,
+    0,
+    6206,
+    4133
+  ],
+  "grid_hw": [
+    416,
+    624
+  ]
+}

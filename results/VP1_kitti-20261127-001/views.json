@@ -1,0 +1,197 @@
+[
+  {
+    "id": "kitti_drive0005_0000000030",
+    "scene": "2011_09_26_drive_0005_sync",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/outdoor_lidar_samples/kitti_city/2011_09_26/2011_09_26_drive_0005_sync/image_02/data/0000000030.png",
+    "rgb_sha256": "98e02d6516291247fb493b504df2cbb2151844fad95993372b275fa20ac957fc",
+    "original_wh": [
+      1242,
+      375
+    ],
+    "crop_xyxy": [
+      246,
+      0,
+      996,
+      375
+    ],
+    "grid_hw": [
+      368,
+      720
+    ],
+    "K": [
+      [
+        646.78076171875,
+        0.0,
+        360.0
+      ],
+      [
+        0.0,
+        652.6029052734375,
+        184.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.9999999403953552,
+        -0.0002151141088688746,
+        0.0003098223533015698,
+        4.520639777183533e-06
+      ],
+      [
+        0.00021513948740903288,
+        1.0,
+        -8.186337799998e-05,
+        7.791072130203247e-05
+      ],
+      [
+        -0.00030980471638031304,
+        8.193003304768354e-05,
+        0.9999999403953552,
+        3.1981617212295532e-06
+      ]
+    ],
+    "center": [
+      -4.536410374792008e-06,
+      -7.79100108741308e-05,
+      -3.193184091030256e-06
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV0-20261127-001/cache/kitti_drive0005_0000000030/prediction.npz",
+    "prediction_sha256": "55b2b84657683c922150af50c07afc6b559cda67bb5a9e9f66a59d5954711574",
+    "frame_metadata_sha256": "b6d6acc1dd2ce66cc3eaddb978aa2fd258eb19ac1d1ee4638fd8cfb952d9bea5"
+  },
+  {
+    "id": "kitti_drive0005_0000000040",
+    "scene": "2011_09_26_drive_0005_sync",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/outdoor_lidar_samples/kitti_city/2011_09_26/2011_09_26_drive_0005_sync/image_02/data/0000000040.png",
+    "rgb_sha256": "5a1a4a9c790d57046f314ff8612c930245b439b269bae41c9b2e5f6718a711cb",
+    "original_wh": [
+      1242,
+      375
+    ],
+    "crop_xyxy": [
+      246,
+      0,
+      996,
+      375
+    ],
+    "grid_hw": [
+      368,
+      720
+    ],
+    "K": [
+      [
+        654.5947265625,
+        0.0,
+        360.0
+      ],
+      [
+        0.0,
+        660.0470581054688,
+        184.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.9893017411231995,
+        -0.005816447548568249,
+        0.14576783776283264,
+        -0.002483740448951721
+      ],
+      [
+        0.005991573445498943,
+        0.9999817609786987,
+        -0.0007623980054631829,
+        0.0022334475070238113
+      ],
+      [
+        -0.14576074481010437,
+        0.0016276203095912933,
+        0.9893185496330261,
+        -0.17914579808712006
+      ]
+    ],
+    "center": [
+      -0.023668638072908137,
+      -0.001956271977828203,
+      0.177596013387133
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV0-20261127-001/cache/kitti_drive0005_0000000040/prediction.npz",
+    "prediction_sha256": "39065ac89ffdc3a7c77e1ab694a012c54e396e389c6fd3ae051cdb89ef371fb5",
+    "frame_metadata_sha256": "3e0e618813108ad40d4e52e5b03285d06595425ede881d2e6865bb7a2ed5f8b1"
+  },
+  {
+    "id": "kitti_drive0005_0000000050",
+    "scene": "2011_09_26_drive_0005_sync",
+    "rgb": "/home/hlee221212/works/gradresearch/vggt_omega_adop/data/outdoor_lidar_samples/kitti_city/2011_09_26/2011_09_26_drive_0005_sync/image_02/data/0000000050.png",
+    "rgb_sha256": "4ccca5f0306a49484f75f40ca42395f66154fdb759467744909ccb7af4ae7e8b",
+    "original_wh": [
+      1242,
+      375
+    ],
+    "crop_xyxy": [
+      246,
+      0,
+      996,
+      375
+    ],
+    "grid_hw": [
+      368,
+      720
+    ],
+    "K": [
+      [
+        664.6863403320312,
+        0.0,
+        360.0
+      ],
+      [
+        0.0,
+        669.34375,
+        184.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_to_camera": [
+      [
+        0.9439898133277893,
+        -0.00959487073123455,
+        0.3298351466655731,
+        -0.04220493882894516
+      ],
+      [
+        0.010124106891453266,
+        0.9999487400054932,
+        0.00011316387099213898,
+        0.005498168990015984
+      ],
+      [
+        -0.32981932163238525,
+        0.003232460469007492,
+        0.9440385699272156,
+        -0.39780205488204956
+      ]
+    ],
+    "center": [
+      -0.09141743560908197,
+      -0.004616958669290974,
+      0.3894605329995282
+    ],
+    "prediction": "/home/hlee221212/works/gradresearch/vggt_omega_adop/results/single_view_grouping/kitti-drive0005-SG-MV0-20261127-001/cache/kitti_drive0005_0000000050/prediction.npz",
+    "prediction_sha256": "92a95bf0680f3ade3cec48d9171b428c37056727d6003bcf365a264aa0e3ea85",
+    "frame_metadata_sha256": "8d80c6b649af55ffc0c9695c1d59e595a140960d211071deec2b6e33017f707c"
+  }
+]

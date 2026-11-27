@@ -1,0 +1,463 @@
+{
+  "stage": "VP0",
+  "status": "split_frozen",
+  "rows": [
+    {
+      "id": "terrace_DSC_0259",
+      "scene": "terrace",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0259.JPG",
+      "rgb_sha256": "97df3b4b40cb5c083cf19b078a60fea6230935c3906642fc99d9969b83b5e111",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0259.JPG",
+      "image_wh": [
+        6206,
+        4133
+      ],
+      "K_colmap": [
+        [
+          3410.68,
+          0,
+          3115.69
+        ],
+        [
+          0,
+          3409.64,
+          2063.73
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.11080410051550621,
+          0.9937428828003195,
+          0.0140546857901509,
+          1.25173
+        ],
+        [
+          -0.07816607039958334,
+          0.0053840465526658055,
+          -0.9969258134289662,
+          -3.4914
+        ],
+        [
+          -0.9907636028575317,
+          -0.11156206759660292,
+          0.07708040170065295,
+          0.881917
+        ]
+      ],
+      "center": [
+        0.7395590628864751,
+        -1.1267114345850733,
+        -3.5662379734766336
+      ]
+    },
+    {
+      "id": "terrace_DSC_0276",
+      "scene": "terrace",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0276.JPG",
+      "rgb_sha256": "6ce79592ef20755beee61a40df2117398fe85ae2ea25df59f4e4044166e8ed76",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0276.JPG",
+      "image_wh": [
+        6206,
+        4133
+      ],
+      "K_colmap": [
+        [
+          3410.68,
+          0,
+          3115.69
+        ],
+        [
+          0,
+          3409.64,
+          2063.73
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.8445445247037359,
+          0.5354550049834523,
+          0.005699423752621502,
+          -1.09194
+        ],
+        [
+          -0.05107129525893633,
+          -0.06994794068565607,
+          -0.9962424445858602,
+          -3.65311
+        ],
+        [
+          -0.5330443401758578,
+          -0.841662178805729,
+          0.08642053097775765,
+          -0.511127
+        ]
+      ],
+      "center": [
+        -1.381214362189436,
+        -0.10103904792298196,
+        -3.588987941231546
+      ]
+    },
+    {
+      "id": "terrace_DSC_0278",
+      "scene": "terrace",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0278.JPG",
+      "rgb_sha256": "ec5aff472583a0281c289c6f3d955e979a511d899d84956bc0618b0ae13d80d6",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0278.JPG",
+      "image_wh": [
+        6206,
+        4133
+      ],
+      "K_colmap": [
+        [
+          3410.68,
+          0,
+          3115.69
+        ],
+        [
+          0,
+          3409.64,
+          2063.73
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.4754321705550396,
+          0.8794270669807009,
+          0.023922480286238,
+          0.578597
+        ],
+        [
+          -0.08026720911636698,
+          -0.01628276425985803,
+          -0.9966403798405556,
+          -3.57995
+        ],
+        [
+          -0.8760830019706998,
+          -0.47575508977811215,
+          0.07833050624263355,
+          -0.0780246
+        ]
+      ],
+      "center": [
+        -0.08062499348506676,
+        -0.6042459451638127,
+        -3.5756524967189947
+      ]
+    },
+    {
+      "id": "terrace_DSC_0279",
+      "scene": "terrace",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0279.JPG",
+      "rgb_sha256": "54aa471783044ff9f60750a61c06354d29f611335fad38d60df987a2cbda2957",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0279.JPG",
+      "image_wh": [
+        6206,
+        4133
+      ],
+      "K_colmap": [
+        [
+          3410.68,
+          0,
+          3115.69
+        ],
+        [
+          0,
+          3409.64,
+          2063.73
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.2094491723063688,
+          0.9777623411633207,
+          0.010575841479477877,
+          1.25675
+        ],
+        [
+          -0.08187344308307093,
+          -0.006758525460465292,
+          -0.9966198180105207,
+          -3.52559
+        ],
+        [
+          -0.9743858494138246,
+          -0.20960707654185307,
+          0.08146833695171132,
+          0.520989
+        ]
+      ],
+      "center": [
+        0.48221736439704405,
+        -1.1434276308347016,
+        -3.5694081603591803
+      ]
+    },
+    {
+      "id": "terrace_DSC_0284",
+      "scene": "terrace",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0284.JPG",
+      "rgb_sha256": "c40c6d20a9867085a8889258f0f5b8f66c7104c44e4d21f2ad8e31e89c0901e2",
+      "role": "input",
+      "image_relative": "dslr_images_undistorted/DSC_0284.JPG",
+      "image_wh": [
+        6206,
+        4133
+      ],
+      "K_colmap": [
+        [
+          3410.68,
+          0,
+          3115.69
+        ],
+        [
+          0,
+          3409.64,
+          2063.73
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.3532990173801076,
+          0.9353126513802783,
+          -0.01923664436029149,
+          0.233535
+        ],
+        [
+          -0.09724320155951127,
+          -0.05716782792302913,
+          -0.9936174310070347,
+          -4.24697
+        ],
+        [
+          -0.9304426710274559,
+          -0.34917342914167576,
+          0.11115013411029459,
+          -5.12344
+        ]
+      ],
+      "center": [
+        -5.097548472152243,
+        -2.2501874039959877,
+        -3.6458999481172185
+      ]
+    },
+    {
+      "id": "terrace_DSC_0277",
+      "scene": "terrace",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0277.JPG",
+      "rgb_sha256": "9704584c0ad7d619b33f6fc15fd95382f78a01556ac05a902915990498b724eb",
+      "role": "holdout",
+      "image_relative": "dslr_images_undistorted/DSC_0277.JPG",
+      "image_wh": [
+        6206,
+        4133
+      ],
+      "K_colmap": [
+        [
+          3410.68,
+          0,
+          3115.69
+        ],
+        [
+          0,
+          3409.64,
+          2063.73
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.7794116347693305,
+          0.6264875755829733,
+          0.005551686803839884,
+          -0.286121
+        ],
+        [
+          -0.04852662704275318,
+          -0.05153247694156586,
+          -0.9974916392071266,
+          -3.62456
+        ],
+        [
+          -0.624630026538953,
+          -0.7777259938181539,
+          0.07056634102397226,
+          -0.45198
+        ]
+      ],
+      "center": [
+        -0.681213987060993,
+        -0.3590478976958752,
+        -3.581985266808566
+      ]
+    },
+    {
+      "id": "terrace_DSC_0283",
+      "scene": "terrace",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0283.JPG",
+      "rgb_sha256": "3123337d85456915b00f05a880800e063a58b1b85ade834f1f8e88a3dceefc0d",
+      "role": "holdout",
+      "image_relative": "dslr_images_undistorted/DSC_0283.JPG",
+      "image_wh": [
+        6206,
+        4133
+      ],
+      "K_colmap": [
+        [
+          3410.68,
+          0,
+          3115.69
+        ],
+        [
+          0,
+          3409.64,
+          2063.73
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.5819956085652486,
+          0.8126066446587938,
+          -0.03084724731872235,
+          0.676595
+        ],
+        [
+          -0.066692027140761,
+          -0.08550240135806439,
+          -0.9941033713240592,
+          -4.29814
+        ],
+        [
+          -0.8104525187366757,
+          -0.5765065311151132,
+          0.10395640651252383,
+          -5.63001
+        ]
+      ],
+      "center": [
+        -4.4557321357702575,
+        -4.1630444193594665,
+        -3.6666487628936064
+      ]
+    },
+    {
+      "id": "terrace_DSC_0285",
+      "scene": "terrace",
+      "rgb": "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/images/dslr_images_undistorted/DSC_0285.JPG",
+      "rgb_sha256": "5a8c40a96bc54eb1e6fa45b5bb7f1fee4b2111ce9a1dd3d8b462cb8f509cf796",
+      "role": "holdout",
+      "image_relative": "dslr_images_undistorted/DSC_0285.JPG",
+      "image_wh": [
+        6206,
+        4133
+      ],
+      "K_colmap": [
+        [
+          3410.68,
+          0,
+          3115.69
+        ],
+        [
+          0,
+          3409.64,
+          2063.73
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "world_to_camera": [
+        [
+          -0.34127171468695255,
+          0.9398610406840473,
+          -0.013958544298282305,
+          -1.81829
+        ],
+        [
+          -0.10906113138090806,
+          -0.05434208876031954,
+          -0.9925485413878165,
+          -4.21654
+        ],
+        [
+          -0.9336162414914084,
+          -0.33720640799585266,
+          0.1210477262487446,
+          -4.94117
+        ]
+      ],
+      "center": [
+        -5.693548132981096,
+        -0.18638984627290878,
+        -3.6123839147069976
+      ]
+    }
+  ],
+  "selection_rule": "calibration tracks only; eight-image clusters ranked by shared track and forward axis; maximize the minimum target track fraction supported by at least two of five sources",
+  "target_tracks_supported_by_at_least_two_inputs": {
+    "DSC_0277.JPG": 1434,
+    "DSC_0283.JPG": 694,
+    "DSC_0285.JPG": 743
+  },
+  "target_track_support_fraction": {
+    "DSC_0277.JPG": 0.6251089799476897,
+    "DSC_0283.JPG": 0.6168888888888889,
+    "DSC_0285.JPG": 0.6312659303313509
+  },
+  "calibration_files": {
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/dslr_calibration_undistorted/cameras.txt": "20b377825dac44a3fc4cdcb46715b6bb8be71eff7d76bac900e94c2b8423cbfd",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/dslr_calibration_undistorted/images.txt": "48ed5ec4af850b8b857d0dbb0a38957495716a9d0ae8e2d54e9be5835b773636",
+    "/home/hlee221212/works/gradresearch/rgbd_patch_rendering/data/VP0_eth3d-diversity-20261127-001/terrace/dslr_calibration_undistorted/points3D.txt": "dfd29f4bf2f7d1966e6b77a8c213a36585ac406a6219c00c85c245bbc610e9f4"
+  },
+  "input_frames_sha256": "0a0eff25667cae5c93ebf28132c0490c98062b44e15025c0729f2a770e307f39",
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  },
+  "code_sha256": "8993385e4c6c0d5dbf025dd49f6dca7ff8176943b637aa6d6a2565a35acc3707"
+}

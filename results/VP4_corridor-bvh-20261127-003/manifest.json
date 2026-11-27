@@ -1,0 +1,36 @@
+{
+  "stage": "VP4",
+  "status": "passed",
+  "verified_frames": 60,
+  "pieces": 11311,
+  "observations": 12933,
+  "points": 519168,
+  "grid_hw": [
+    416,
+    624
+  ],
+  "scene_sha256": "cd683c49d67868a43192205d906aed5faedf40df053763b6f02a977f57dd2c5f",
+  "path_sha256": "3de78f45238c0e80d390519a9616351afc596617b3242bbc77704eadf2777ce6",
+  "patch_manifest_sha256": "62008ce142267073c5f2ba6e68397f93c98249620911db0cbdbd2d3bba36e067",
+  "binary_sha256": "4c47c41ecee0a78e951d31466856a60a547a76bd6bb0b28c8bd1f775dbdd47c8",
+  "code_sha256": {
+    "benchmark_bvh.py": "bcae132a066bca3d7db177090679b0fb317132f204e9359916c741e577c2b38a",
+    "main.cpp": "a68d430248bf897d387b7b3c3a9386d765e670932a7e241bf53a26469a97456a"
+  },
+  "timing_scope": "CPU per frame; no I/O, BVH build or screen presentation",
+  "order": [
+    "linear",
+    "bvh",
+    "bvh",
+    "linear"
+  ],
+  "warmup_laps_per_run": 1,
+  "timed_laps_per_run": 5,
+  "environment": {
+    "execution_context": "CPU in workspace sandbox",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "git_head": "6bfd303e125ff707931ceff99b0b24c51b8acb65"
+  }
+}

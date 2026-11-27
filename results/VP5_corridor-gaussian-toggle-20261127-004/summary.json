@@ -1,0 +1,123 @@
+{
+  "stage": "VP5",
+  "status": "passed",
+  "default": "source_pixel_1.5",
+  "native_scene_data": "results/VP5_corridor-gaussian-viewer-data-20261127-004",
+  "scope": "corridor forward path, 60 poses, 624x416",
+  "execution": "host CUDA and X11; warmed worker; scene loading and worker startup excluded from timings",
+  "coverage": {
+    "points": "valid z-buffer winner",
+    "3dgs": "composited alpha >= 0.5"
+  },
+  "gpu": {
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "capability": [
+      12,
+      0
+    ],
+    "torch": "2.15.0+cu132",
+    "torch_cuda": "13.2",
+    "gsplat": "1.5.3"
+  },
+  "verified": [
+    "same chosen observation IDs per pose",
+    "exact point RGB restored when disabled",
+    "X11 framebuffer matches submitted RGB at frames 0, 30 and 59",
+    "free-camera translation, navigation and camera save",
+    "normal view command started directly in 3DGS and handled X11 G key events",
+    "default exporter reproduced scene and Gaussian buffers byte for byte"
+  ],
+  "inputs_and_outputs": {
+    "native_binary": {
+      "path": "/tmp/rgbd-vp4-build/vp4_renderer",
+      "sha256": "ae50c4bcec1d2f5a47af3fff50a54de94b065f35de798ac4c6ce9c18aee38b75"
+    },
+    "native_cpp": {
+      "path": "experiments/VP4_cpp_renderer/main.cpp",
+      "sha256": "73876609f01105015b5c889a24dcd05be4f880eae559722b5f2ddf0724dc640d"
+    },
+    "worker_transport": {
+      "path": "experiments/VP4_cpp_renderer/gaussian_worker.hpp",
+      "sha256": "e434166c181b7e8a345b4aa926fcd10326f05d1ec1a47c4cdccaec1c11a97b92"
+    },
+    "cuda_worker": {
+      "path": "experiments/VP5_gaussian_render/viewer_worker.py",
+      "sha256": "26f7162736d22450c162f1d9202edcbeaa69c44ef24edb9c6a316ccded12925c"
+    },
+    "gsplat_wrapper": {
+      "path": "experiments/VP5_gaussian_render/render_gaussians.py",
+      "sha256": "a16a8e0cce050fecffd10fe2cc69d28977d2d6a6443cfcba889bd07b598bcedf"
+    },
+    "bundle_manifest": {
+      "path": "results/VP5_corridor-gaussian-viewer-data-20261127-004/manifest.json",
+      "sha256": "16185cdbfa1c39f4825630070ae839f40aa158a7d86d61f495388568324bf2e9"
+    },
+    "coverage_csv": {
+      "path": "results/VP5_corridor-gaussian-toggle-20261127-004/coverage.csv",
+      "sha256": "673aa86b110b0243adc335ba366ea4e7ad89d618262281abf080ca593c485cf8"
+    }
+  },
+  "metrics": {
+    "uniform_1.25": {
+      "median_coverage_pct": 99.21412721893492,
+      "minimum_coverage_pct": 90.99289632642999,
+      "coverage_pct_at_frames": {
+        "0": 99.97534516765286,
+        "30": 98.88282790927022,
+        "59": 90.99289632642999
+      },
+      "median_render_and_x11_ms": 6.3078,
+      "p95_render_and_x11_ms": 7.7361214999999985
+    },
+    "uniform_1.75": {
+      "median_coverage_pct": 99.6958595290927,
+      "minimum_coverage_pct": 98.20173816568047,
+      "coverage_pct_at_frames": {
+        "0": 99.98112364398422,
+        "30": 99.51614891518737,
+        "59": 98.20173816568047
+      },
+      "median_render_and_x11_ms": 6.20277,
+      "p95_render_and_x11_ms": 7.718921999999999
+    },
+    "source_pixel_1.25": {
+      "median_coverage_pct": 99.6078340729783,
+      "minimum_coverage_pct": 98.37740384615384,
+      "coverage_pct_at_frames": {
+        "0": 99.97804178994083,
+        "30": 99.57663030078895,
+        "59": 98.37740384615384
+      },
+      "median_render_and_x11_ms": 6.337125,
+      "p95_render_and_x11_ms": 7.8216025
+    },
+    "points": {
+      "median_coverage_pct": 43.888105584319526,
+      "minimum_coverage_pct": 25.785872781065088,
+      "coverage_pct_at_frames": {
+        "0": 97.33881903353057,
+        "30": 43.402520956607496,
+        "59": 25.785872781065088
+      },
+      "median_render_and_x11_ms": 4.57921,
+      "p95_render_and_x11_ms": 5.980088
+    },
+    "source_pixel_1.5": {
+      "median_coverage_pct": 99.78427021696253,
+      "minimum_coverage_pct": 99.08353365384616,
+      "coverage_pct_at_frames": {
+        "0": 99.99075443786982,
+        "30": 99.75884492110454,
+        "59": 99.08353365384616
+      },
+      "median_render_and_x11_ms": 6.337435,
+      "p95_render_and_x11_ms": 7.682266
+    }
+  },
+  "verification_logs": {
+    "path_replay": "results/VP5_corridor-gaussian-toggle-20261127-004/run.log",
+    "live_x11_startup_and_g_key": "results/VP5_corridor-gaussian-live-view-20261127-004/run.log",
+    "existing_point_viewer": "results/VP4_corridor-viewer-regression-20261127-001/run.log",
+    "point_bvh_parity": "results/VP5_corridor-gaussian-toggle-20261127-004/index_parity.txt"
+  }
+}
