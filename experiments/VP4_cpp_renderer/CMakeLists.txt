@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.18)
+project(VP4PointRenderer LANGUAGES CXX)
+find_package(X11 REQUIRED)
+add_executable(vp4_renderer main.cpp)
+target_compile_features(vp4_renderer PRIVATE cxx_std_20)
+target_compile_options(vp4_renderer PRIVATE -Wall -Wextra -Wpedantic -ffp-contract=off)
+target_link_libraries(vp4_renderer PRIVATE X11::X11)
