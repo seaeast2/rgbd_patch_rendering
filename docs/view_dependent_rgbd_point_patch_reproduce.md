@@ -4,7 +4,7 @@
 
 ## 과분할 수정 후 논문 재실험
 
-[논문 005판](VP3_thesis-draft-20261127-005/thesis_draft.pdf)의 출발점은 동결된 VP0이다. 원본 RGB, 추론한 깊이와 자세, 홀드아웃 분리 및 경로는 그대로 쓰고 VP1부터 다시 계산했다. 주 비교는 양쪽 모두 같은 면적 투영 패치(깊이 임계값 5%)를 읽는다. 3% 민감도 실험과 점 대응 과분할 대조군은 별도 폴더에 저장한다. [실행별 입력·결과 검증 기록](../results/VP3_footprint-rerun-20261127-001/summary.json)
+[논문 010판](VP3_thesis-draft-20261127-010/thesis_draft.pdf)의 출발점은 동결된 VP0이다. 원본 RGB, 추론한 깊이와 자세, 홀드아웃 분리 및 경로는 그대로 쓰고 VP1부터 다시 계산했다. 주 비교는 양쪽 모두 같은 면적 투영 패치(깊이 임계값 5%)를 읽는다. 3% 민감도 실험과 점 대응 과분할 대조군은 별도 폴더에 저장한다. [실행별 입력·결과 검증 기록](../results/VP3_footprint-rerun-20261127-001/summary.json)
 
 아래 예의 실행 번호는 새 결과를 위한 것이다. 같은 번호로 이어서 실행하면 완료 표시가 있는 작업을 재사용한다. GPU 단계는 아래의 호스트 GPU 환경을 사용한다.
 
@@ -181,3 +181,18 @@ MPLBACKEND=Agg ../vggt_omega_adop/.venv-w3/bin/python \
 ```
 
 `audit_thesis`는 이 보고서에 연결된 실행 묶음을 확인한다. 새 실험 전체를 실행하는 스크립트와 구별한다.
+
+## 뷰포트와 원본 깊이맵의 분할셀 선택을 함께 보기
+
+복도 원본 0697, 0698, 0699, 0701, 0702의 촬영 자세를 차례로 지나는 경로다. 위 왼쪽은 B4 점 렌더링이고 위 오른쪽은 최종 픽셀을 그린 원본 카메라 색이다. 아래 다섯 깊이맵은 같은 시점에서 선택된 분할셀의 원본 픽셀을 카메라 색으로 표시한다. 선택된 분할셀 가운데 화면 밖으로 나가거나 다른 표면에 가려지는 부분은 아래에만 나타날 수 있다. [동영상](../results/VP3_corridor-source-depth-selection-20261130-002/selection.webm) · [중간 시점](../results/VP3_corridor-source-depth-selection-20261130-002/preview.png) · [프레임별 선택 개수와 화면 점유 픽셀 수](../results/VP3_corridor-source-depth-selection-20261130-002/per_frame.csv)
+
+저장소 루트에서 다음 명령으로 대화형 뷰어를 실행한다. 슬라이더로 촬영 경로를 따라 이동하고, W/S로 전후 이동, A/D로 좌우 이동, Q/E로 회전한다. R을 누르면 슬라이더가 가리키는 자세로 돌아온다. 카메라를 움직일 때마다 C++ 렌더러가 법선과 시야 검사를 거친 후보에서 분할셀별 B4 관측을 다시 선택한다.
+
+```bash
+cmake -S experiments/VP4_cpp_renderer -B /tmp/rgbd-vp4-build -DCMAKE_BUILD_TYPE=Release
+cmake --build /tmp/rgbd-vp4-build
+../vggt_omega_adop/.venvs/w0-py311/bin/python -m experiments.VP3_evaluation.source_selection_viewer \
+  --binary /tmp/rgbd-vp4-build/vp4_renderer --live
+```
+
+동영상을 재생성하려면 `--live`를 `--out results/VP3_corridor-source-depth-selection-<새 실행 ID>`로 바꾼다. 동영상 인코딩은 GStreamer의 rawvideoparse, videoconvert, vp8enc, webmmux를 사용한다. 같은 폴더의 `choices.npz`에는 프레임별·분할셀별 선택 관측 ID가, `camera_path.json`에는 각 프레임의 카메라 행렬이 저장된다.

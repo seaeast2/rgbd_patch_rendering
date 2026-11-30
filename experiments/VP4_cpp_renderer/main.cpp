@@ -752,7 +752,7 @@ void known_collision() {
 enum class Mode { validate, bench, view, screen_bench, view_check, check_index };
 int main_impl(int argc,char** argv) {
     if (argc<4) {
-        throw std::runtime_error("usage: vp4_renderer scene.bin validate|bench|view|view_check|screen_bench|check_index output "
+        throw std::runtime_error("usage: vp4_renderer scene.bin validate|bench|view|view_check|screen_bench|check_index|stream_selection output "
             "[--no-normals] [--linear-scan] [--compare scene.bin] "
             "[--gaussian-python python --gaussian-data gaussians.npz [--gaussians-on]]");
     }
@@ -771,6 +771,20 @@ int main_impl(int argc,char** argv) {
         else if (option=="--gaussian-data" && i+1<argc) gs.bundle=argv[++i];
         else if (option=="--gaussians-on") gs.start_enabled=true;
         else throw std::runtime_error("Unknown option: "+option);
+    }
+    // One binary Camera per request. Return the observation per piece followed by the point per pixel.
+    if (mode_text=="stream_selection") {
+        if (s.single_view || !gs.bundle.empty() || !alternative.empty() || gs.start_enabled || !gs.python.empty())
+            throw std::runtime_error("stream_selection requires a B4 point scene");
+        Renderer renderer(s,use_bvh);
+        while (std::cin.peek()!=std::char_traits<char>::eof()) {
+            const auto camera=read<Camera>(std::cin);
+            renderer.render(camera,normals);
+            write_vector(std::cout,renderer.chosen);
+            write_vector(std::cout,renderer.winner);
+            std::cout.flush();
+        }
+        return 0;
     }
     Mode mode=Mode::validate;
     if (mode_text=="bench") mode=Mode::bench;
