@@ -1,0 +1,236 @@
+{
+  "run": "selective-b4-20261208-001",
+  "path_base": "repository root at experiment time",
+  "path_normalization": "The repository-root prefix was removed from host paths in JSON exports.",
+  "digest_note": "Embedded artifact hashes refer to original host artifacts. This index records the exact SHA-256 of each exported file.",
+  "files": {
+    "baseline/reproduction.csv": {
+      "host_artifact_sha256": "baa0490154b90c780340154f38a633f05a7b8fadbd76940c9fb2ee10a251e1d3",
+      "published_artifact_sha256": "baa0490154b90c780340154f38a633f05a7b8fadbd76940c9fb2ee10a251e1d3"
+    },
+    "baseline/reproduction.json": {
+      "host_artifact_sha256": "10d6f446331f26e3a3a69d25b37561a4c15933f4c8e9cf09b9f22b18cc528c83",
+      "published_artifact_sha256": "10d6f446331f26e3a3a69d25b37561a4c15933f4c8e9cf09b9f22b18cc528c83"
+    },
+    "configuration.json": {
+      "host_artifact_sha256": "017472575982969a769d5972820f40ce31038c22ab7b4a765b02bfe39dc5e24e",
+      "published_artifact_sha256": "017472575982969a769d5972820f40ce31038c22ab7b4a765b02bfe39dc5e24e"
+    },
+    "environment.json": {
+      "host_artifact_sha256": "8c772b99ff09130c67c009172882dd110cdffab4d62cb92f300f0d6ddd7bb87c",
+      "published_artifact_sha256": "754badeb551ea6df64f62deb34a5f3bbd4d7ecebd84118a7e79796d967434ee3"
+    },
+    "inputs_sha256.json": {
+      "host_artifact_sha256": "2e012d0cb2a0ce2de067c5b946895fb946324c4c604bf73ab2f2cd5898aac1a0",
+      "published_artifact_sha256": "7c98bc7687b5ca526484eae27c23e61304f5ed3b7c614a98d17a6da0113a52ed"
+    },
+    "lock.json": {
+      "host_artifact_sha256": "e2812e8170a8877cecb33f5d5d8334f224079d99a563ccfd2c647e783ee4e0ca",
+      "published_artifact_sha256": "e2812e8170a8877cecb33f5d5d8334f224079d99a563ccfd2c647e783ee4e0ca"
+    },
+    "completed.json": {
+      "host_artifact_sha256": "352527daf1b7ab1276ab2dca2788bbf63eb81b224556e4599e67af303aa2ea24",
+      "published_artifact_sha256": "352527daf1b7ab1276ab2dca2788bbf63eb81b224556e4599e67af303aa2ea24"
+    },
+    "diagnostics.json": {
+      "host_artifact_sha256": "693a0db4f8a6e354f6126a714a36979dd6b33ade4f3c70a35db1e41fc5367edc",
+      "published_artifact_sha256": "693a0db4f8a6e354f6126a714a36979dd6b33ade4f3c70a35db1e41fc5367edc"
+    },
+    "verification.json": {
+      "host_artifact_sha256": "d5b64196330e3eb9b069e772f672a5b77285e870ed18a6e4be3b41eee60dbb53",
+      "published_artifact_sha256": "d5b64196330e3eb9b069e772f672a5b77285e870ed18a6e4be3b41eee60dbb53"
+    },
+    "study.log": {
+      "host_artifact_sha256": "292a7fba4460ac58e5a7831d305e9412c4db58a74c254c2fb3f4abd0d46138f1",
+      "published_artifact_sha256": "292a7fba4460ac58e5a7831d305e9412c4db58a74c254c2fb3f4abd0d46138f1"
+    },
+    "tests-run-environment.log": {
+      "host_artifact_sha256": "f441a13702256a7ebc9eb8c789dab1ed0d50149275c46c3030af6bc8bc5ccdcf",
+      "published_artifact_sha256": "f441a13702256a7ebc9eb8c789dab1ed0d50149275c46c3030af6bc8bc5ccdcf"
+    },
+    "development/cases.json": {
+      "host_artifact_sha256": "e5bef8fc678a49f7b9e7bdeb500aa5041101d9c4dbffde4d67af8ca3df7c207b",
+      "published_artifact_sha256": "1de3faf40514b35543f1071b24352b69dce01b62fecbab87e6ce852eaf58f7c1"
+    },
+    "development/metrics/per_target.csv": {
+      "host_artifact_sha256": "620415de790cb8d6a97e3bb5cc8807f9ec65380d698494555334438728e13f5f",
+      "published_artifact_sha256": "620415de790cb8d6a97e3bb5cc8807f9ec65380d698494555334438728e13f5f"
+    },
+    "development/metrics/summary.json": {
+      "host_artifact_sha256": "df17ada9638c6c3eefad1e7d0444967327a9e29abcffe9d9f49542aa8ef1e571",
+      "published_artifact_sha256": "9963ca6525b60dbc022d5b79786ea9cced2b6e2aefccdeb3198692ba17cefe36"
+    },
+    "development/corridor/vp2-M4/selection.csv": {
+      "host_artifact_sha256": "ab309252990b7a2c64c067ea5c4a68064a6753caf5e87005dd611bb9476e0c61",
+      "published_artifact_sha256": "ab309252990b7a2c64c067ea5c4a68064a6753caf5e87005dd611bb9476e0c61"
+    },
+    "development/corridor/vp2-S4/selection.csv": {
+      "host_artifact_sha256": "8d9780cc23c4fef4497b58ac4a006c9451f66d0a094b8465bad4befe3a0208ee",
+      "published_artifact_sha256": "8d9780cc23c4fef4497b58ac4a006c9451f66d0a094b8465bad4befe3a0208ee"
+    },
+    "development/meadow/vp2-M4/selection.csv": {
+      "host_artifact_sha256": "ecac32e1adac079794e914d0f765239813b4d5cf86f23fd15b04f3d5a8fb17e3",
+      "published_artifact_sha256": "ecac32e1adac079794e914d0f765239813b4d5cf86f23fd15b04f3d5a8fb17e3"
+    },
+    "development/meadow/vp2-S4/selection.csv": {
+      "host_artifact_sha256": "2a90610f5191b3e5ecb10d80b971b6ff8cc9080cc6c8a97ff6c3e673969c4939",
+      "published_artifact_sha256": "2a90610f5191b3e5ecb10d80b971b6ff8cc9080cc6c8a97ff6c3e673969c4939"
+    },
+    "development/pipes/vp2-M4/selection.csv": {
+      "host_artifact_sha256": "30a13f4f7ba4b7738f1fcceebc07f74819899cf1dc3d2f1855da22120e95be79",
+      "published_artifact_sha256": "30a13f4f7ba4b7738f1fcceebc07f74819899cf1dc3d2f1855da22120e95be79"
+    },
+    "development/pipes/vp2-S4/selection.csv": {
+      "host_artifact_sha256": "9012b3c12b6b8e203112b2777cd2af59a78d2643c697d41d13b02ea3f0822f51",
+      "published_artifact_sha256": "9012b3c12b6b8e203112b2777cd2af59a78d2643c697d41d13b02ea3f0822f51"
+    },
+    "development/corridor/vp2-M4/manifest.json": {
+      "host_artifact_sha256": "9ef81c5aa4b14d89258801fdd31bf05b33744dc346459a968c0041aece6f072b",
+      "published_artifact_sha256": "9ef81c5aa4b14d89258801fdd31bf05b33744dc346459a968c0041aece6f072b"
+    },
+    "development/corridor/vp2-S4/manifest.json": {
+      "host_artifact_sha256": "4ab6903a1125bd673496137e163f272d508165d99fe296bf71c7f23e1a186a3e",
+      "published_artifact_sha256": "4ab6903a1125bd673496137e163f272d508165d99fe296bf71c7f23e1a186a3e"
+    },
+    "development/meadow/vp2-M4/manifest.json": {
+      "host_artifact_sha256": "ef4b84faacc241c1ebd3c91eb19bf0fe2b96a763f78337efae9164897888e454",
+      "published_artifact_sha256": "ef4b84faacc241c1ebd3c91eb19bf0fe2b96a763f78337efae9164897888e454"
+    },
+    "development/meadow/vp2-S4/manifest.json": {
+      "host_artifact_sha256": "23f66b7aff1cb3449fec0d51b7207da771506a12e7dd7def90227c7492409fd8",
+      "published_artifact_sha256": "23f66b7aff1cb3449fec0d51b7207da771506a12e7dd7def90227c7492409fd8"
+    },
+    "development/pipes/vp2-M4/manifest.json": {
+      "host_artifact_sha256": "61ff00e5ec65e736e81062f7b50d73357d03223e51d1cce2f36a5ecc4a151a01",
+      "published_artifact_sha256": "61ff00e5ec65e736e81062f7b50d73357d03223e51d1cce2f36a5ecc4a151a01"
+    },
+    "development/pipes/vp2-S4/manifest.json": {
+      "host_artifact_sha256": "8ab32b5c33807067ce9186437458243594c8053af752aa6e6e08008f9d50bd12",
+      "published_artifact_sha256": "8ab32b5c33807067ce9186437458243594c8053af752aa6e6e08008f9d50bd12"
+    },
+    "development/corridor/gs-M4/manifest.json": {
+      "host_artifact_sha256": "ea0c60e075647fc5a111672beb02051e6813d412eea623d060427a463f540985",
+      "published_artifact_sha256": "ea0c60e075647fc5a111672beb02051e6813d412eea623d060427a463f540985"
+    },
+    "development/corridor/gs-S4/manifest.json": {
+      "host_artifact_sha256": "51a2461a31bc8439d4e7da178e898f9d4be9b44686b8fc4d50859be122f46805",
+      "published_artifact_sha256": "51a2461a31bc8439d4e7da178e898f9d4be9b44686b8fc4d50859be122f46805"
+    },
+    "development/meadow/gs-M4/manifest.json": {
+      "host_artifact_sha256": "ee4cd283d2f3cd410e842749e3a44801d0cd1869eaef0ec000164d8a25780028",
+      "published_artifact_sha256": "ee4cd283d2f3cd410e842749e3a44801d0cd1869eaef0ec000164d8a25780028"
+    },
+    "development/meadow/gs-S4/manifest.json": {
+      "host_artifact_sha256": "13849cb0ce830910c9d0f3fea1e9fcc5b7ca8db4c0e2f23cc7c1be661fefaa1a",
+      "published_artifact_sha256": "13849cb0ce830910c9d0f3fea1e9fcc5b7ca8db4c0e2f23cc7c1be661fefaa1a"
+    },
+    "development/pipes/gs-M4/manifest.json": {
+      "host_artifact_sha256": "ab6943f1ce98889c78918f85252361a813ef85db5af11e3549bc1822f5a2985b",
+      "published_artifact_sha256": "ab6943f1ce98889c78918f85252361a813ef85db5af11e3549bc1822f5a2985b"
+    },
+    "development/pipes/gs-S4/manifest.json": {
+      "host_artifact_sha256": "37c3dbcfc26bb4968cf3b5c989de7f10c7ec88af8d15c4f1993d178dd2e8e33f",
+      "published_artifact_sha256": "37c3dbcfc26bb4968cf3b5c989de7f10c7ec88af8d15c4f1993d178dd2e8e33f"
+    },
+    "evaluation/cases.json": {
+      "host_artifact_sha256": "d28984dcc11dd8379872d61add1e767bd49ac8a0c15e5d0dc364fed3269f65a8",
+      "published_artifact_sha256": "dd8db0dd8b5b766d72509d3c8aac2c3a99bd3f58dacaed6a13866e179d2e3696"
+    },
+    "evaluation/metrics/per_target.csv": {
+      "host_artifact_sha256": "d2db55870a9ef1c2c6dc99f89565440778498a10410bed1b8f7790ef64a23590",
+      "published_artifact_sha256": "d2db55870a9ef1c2c6dc99f89565440778498a10410bed1b8f7790ef64a23590"
+    },
+    "evaluation/metrics/summary.json": {
+      "host_artifact_sha256": "4486368f63783ce914d5602ffe6ea74959856b2e1e73e3933c7769d493444473",
+      "published_artifact_sha256": "5a0cc325d1e4f493dfc4204094dc6ddbc2dbf82a53bb3385b0d305d94d64c3f6"
+    },
+    "evaluation/office/vp2-M4/selection.csv": {
+      "host_artifact_sha256": "92af2ac8755bcf423bf0c153670a963e85c2e818fe7658c6c9c0566865e43672",
+      "published_artifact_sha256": "92af2ac8755bcf423bf0c153670a963e85c2e818fe7658c6c9c0566865e43672"
+    },
+    "evaluation/office/vp2-S4/selection.csv": {
+      "host_artifact_sha256": "51beade444c9a4149defb5be81c2b6afb53d07e9710a9fbd5f744b88b47340e2",
+      "published_artifact_sha256": "51beade444c9a4149defb5be81c2b6afb53d07e9710a9fbd5f744b88b47340e2"
+    },
+    "evaluation/terrace/vp2-M4/selection.csv": {
+      "host_artifact_sha256": "01fddfe66fe053c36998b16a363c1ea5a69e14945215a4fb21d32d2578a8da27",
+      "published_artifact_sha256": "01fddfe66fe053c36998b16a363c1ea5a69e14945215a4fb21d32d2578a8da27"
+    },
+    "evaluation/terrace/vp2-S4/selection.csv": {
+      "host_artifact_sha256": "548882c26bdc06fd8af5ce8b0a6ecb73b02fb78c7256abe9e0de6dd6c7c75a94",
+      "published_artifact_sha256": "548882c26bdc06fd8af5ce8b0a6ecb73b02fb78c7256abe9e0de6dd6c7c75a94"
+    },
+    "evaluation/office/vp2-M4/manifest.json": {
+      "host_artifact_sha256": "bfcbefd105b376481d0d5b2365d873c744cb9840ae813254a596264ceb919462",
+      "published_artifact_sha256": "bfcbefd105b376481d0d5b2365d873c744cb9840ae813254a596264ceb919462"
+    },
+    "evaluation/office/vp2-S4/manifest.json": {
+      "host_artifact_sha256": "c45d1421ba6a54f49ee093418bc5a70567da3fe622b0b5d9c534e2bd1a3a104b",
+      "published_artifact_sha256": "c45d1421ba6a54f49ee093418bc5a70567da3fe622b0b5d9c534e2bd1a3a104b"
+    },
+    "evaluation/terrace/vp2-M4/manifest.json": {
+      "host_artifact_sha256": "973c41dfb5468d0622d49e30c8a75877bccaf91d00c02b916035ce1c71bebfce",
+      "published_artifact_sha256": "973c41dfb5468d0622d49e30c8a75877bccaf91d00c02b916035ce1c71bebfce"
+    },
+    "evaluation/terrace/vp2-S4/manifest.json": {
+      "host_artifact_sha256": "42a6c1cc6ce0a9c58c460d5b43ae5dd010833487ab24d08a7fdc666c81172fd4",
+      "published_artifact_sha256": "42a6c1cc6ce0a9c58c460d5b43ae5dd010833487ab24d08a7fdc666c81172fd4"
+    },
+    "evaluation/office/gs-M4/manifest.json": {
+      "host_artifact_sha256": "c420aba79903802c68a827b2e59119632326e75595d777a3359ee11ad58df988",
+      "published_artifact_sha256": "c420aba79903802c68a827b2e59119632326e75595d777a3359ee11ad58df988"
+    },
+    "evaluation/office/gs-S4/manifest.json": {
+      "host_artifact_sha256": "858cc4fda7d3d102418d630eb8e73f33c5d52b914ad0b052c3653795f515b5ac",
+      "published_artifact_sha256": "858cc4fda7d3d102418d630eb8e73f33c5d52b914ad0b052c3653795f515b5ac"
+    },
+    "evaluation/terrace/gs-M4/manifest.json": {
+      "host_artifact_sha256": "8c20a6ae434bcb18c94cf97b53b7c00e5d17a570d2c192161d9ce96dd9e5370f",
+      "published_artifact_sha256": "8c20a6ae434bcb18c94cf97b53b7c00e5d17a570d2c192161d9ce96dd9e5370f"
+    },
+    "evaluation/terrace/gs-S4/manifest.json": {
+      "host_artifact_sha256": "9c71f8274d6ad6f93f7b69e2ee368c8c587b4156373256c0acdd1d7ad8c39c42",
+      "published_artifact_sha256": "9c71f8274d6ad6f93f7b69e2ee368c8c587b4156373256c0acdd1d7ad8c39c42"
+    },
+    "baseline/corridor/gs-B3/manifest.json": {
+      "host_artifact_sha256": "e8c26795bc9b0b543ae41d8eb2e08a10351c3dfa6472122846ec2ada50895a27",
+      "published_artifact_sha256": "e8c26795bc9b0b543ae41d8eb2e08a10351c3dfa6472122846ec2ada50895a27"
+    },
+    "baseline/corridor/gs-B4/manifest.json": {
+      "host_artifact_sha256": "9d36712dc9ba940d74a6bcdcc87ee9bb7e86c124b2ad446abf86f314bac1903a",
+      "published_artifact_sha256": "9d36712dc9ba940d74a6bcdcc87ee9bb7e86c124b2ad446abf86f314bac1903a"
+    },
+    "baseline/meadow/gs-B3/manifest.json": {
+      "host_artifact_sha256": "96170ec9ba382e7d3e19ac08c83dd1f209d8a7eb8bc88cfcfff8a1200829d5d1",
+      "published_artifact_sha256": "96170ec9ba382e7d3e19ac08c83dd1f209d8a7eb8bc88cfcfff8a1200829d5d1"
+    },
+    "baseline/meadow/gs-B4/manifest.json": {
+      "host_artifact_sha256": "0596171d54204e34dafef2e33822c1a232b1c8232c071eef3d232153bdfcb0b9",
+      "published_artifact_sha256": "0596171d54204e34dafef2e33822c1a232b1c8232c071eef3d232153bdfcb0b9"
+    },
+    "baseline/office/gs-B3/manifest.json": {
+      "host_artifact_sha256": "c128a23d37be79c8828666d3df3bf6f99bf52e02f168ac61006c7eb824720d3b",
+      "published_artifact_sha256": "c128a23d37be79c8828666d3df3bf6f99bf52e02f168ac61006c7eb824720d3b"
+    },
+    "baseline/office/gs-B4/manifest.json": {
+      "host_artifact_sha256": "293fe30d00e7a1e7ffbbeb56384599701a3d8c23d42576aa8467b2c34cb3d94d",
+      "published_artifact_sha256": "293fe30d00e7a1e7ffbbeb56384599701a3d8c23d42576aa8467b2c34cb3d94d"
+    },
+    "baseline/pipes/gs-B3/manifest.json": {
+      "host_artifact_sha256": "2580dbdfd70b05bf9c1f860cafc1f3c0a29750c1bd2c6ee76984678b8574e219",
+      "published_artifact_sha256": "2580dbdfd70b05bf9c1f860cafc1f3c0a29750c1bd2c6ee76984678b8574e219"
+    },
+    "baseline/pipes/gs-B4/manifest.json": {
+      "host_artifact_sha256": "dba8f310a232cf8cd36cd8a20fcf465fa1f5131ddd351d66eae311b698396ed1",
+      "published_artifact_sha256": "dba8f310a232cf8cd36cd8a20fcf465fa1f5131ddd351d66eae311b698396ed1"
+    },
+    "baseline/terrace/gs-B3/manifest.json": {
+      "host_artifact_sha256": "6118df0c5349790d13b310599debc170bd7925b952d8f4fb1319c4fe26a00fd9",
+      "published_artifact_sha256": "6118df0c5349790d13b310599debc170bd7925b952d8f4fb1319c4fe26a00fd9"
+    },
+    "baseline/terrace/gs-B4/manifest.json": {
+      "host_artifact_sha256": "ab0395edea1732cd935e9f4ced8bfd9b0621956d8eb5bb7cc8254dbc422bf891",
+      "published_artifact_sha256": "ab0395edea1732cd935e9f4ced8bfd9b0621956d8eb5bb7cc8254dbc422bf891"
+    }
+  }
+}

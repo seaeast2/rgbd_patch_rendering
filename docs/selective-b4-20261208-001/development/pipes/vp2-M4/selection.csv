@@ -1,0 +1,4 @@
+frame,both_valid_different,b3_anchor_fallbacks,point_coverage,unchanged,b4_fill,b4_missing,distance_rejected,no_depth_support,depth_disagreement,b4_switch
+0,2075,8979,0.8272042961045365,10196,15,0,0,0,0,2075
+1,232,1363,0.762103981755424,12043,11,0,0,0,0,232
+2,3121,5227,0.7386895956607495,9143,22,0,0,0,0,3121

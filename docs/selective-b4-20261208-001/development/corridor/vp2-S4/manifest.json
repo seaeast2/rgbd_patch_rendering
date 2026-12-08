@@ -1,0 +1,43 @@
+{
+  "stage": "VP2",
+  "status": "passed",
+  "methods": [
+    "B4"
+  ],
+  "variant": "selective B4",
+  "camera_path_sha256": "2691eed137943af9ae192f7d4c822337db7b83e3630e7cc396e38ebf43cb77b0",
+  "patch_manifest_sha256": "33d1fac535631932aedae52229b1294bb8370fefcf28cf55ccefb3af512693a0",
+  "baseline_point_manifest_sha256": "356d90fecd52a9bb8804d6b0e365c3851353fcb807d87a677bbe2cc1a13ed469",
+  "views_sha256": "a263374e01e5fcc1ce911e4e2eeb520cd8fd12125bf1407cea34a8e58e429996",
+  "footprint": "nearest",
+  "policy": {
+    "gate": "depth",
+    "distance_margin": 0.02,
+    "depth_relative": 0.03,
+    "min_depth_samples": 8,
+    "min_depth_coverage": 0.5,
+    "min_depth_agreement": 0.8
+  },
+  "normalized_distance_baseline": 0.23178394383341172,
+  "reason_codes": [
+    "unchanged",
+    "b4_fill",
+    "b4_missing",
+    "distance_rejected",
+    "no_depth_support",
+    "depth_disagreement",
+    "b4_switch"
+  ],
+  "code_sha256": {
+    "selective_b4.py": "79db5506d3f7e5492895080acbc94587e6a4e6864a5ab6a67224aff5c7b7ae58",
+    "render_patches.py": "b52371b03198c493bfc3e5e6eb4df9b74c16738ef6e56f6cfc82faa49d28199d",
+    "freeze_manifest.py": "02b91743e49860625f459e8627f4adf94c91e7c7db106fb1089fd81d9d8b2805",
+    "render.py": "b06b39bf50ba5ef7e9b88bd859135e281a5622a920a6c70321546f21aa6b7942"
+  },
+  "baseline_buffers_sha256": {
+    "000": {
+      "B3": "24ea59f4032327f67aed4bd2ef06780b05eb1fee496c47d367e791641d08d574",
+      "B4": "3c804c0e573d0a9804fadca7986956005a425d07b9119b070dd98525f7e74bbc"
+    }
+  }
+}

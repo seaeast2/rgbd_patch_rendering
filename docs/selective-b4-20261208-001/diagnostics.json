@@ -1,0 +1,205 @@
+{
+  "development": {
+    "split_totals": {
+      "S4": {
+        "both_valid_different": 17056,
+        "b3_anchor_fallbacks": 33079,
+        "b4_fill": 118,
+        "b4_missing": 0,
+        "distance_rejected": 1267,
+        "no_depth_support": 12241,
+        "depth_disagreement": 281,
+        "b4_switch": 3267
+      },
+      "M4": {
+        "both_valid_different": 17056,
+        "b3_anchor_fallbacks": 33079,
+        "b4_fill": 118,
+        "b4_missing": 0,
+        "distance_rejected": 1267,
+        "no_depth_support": 0,
+        "depth_disagreement": 0,
+        "b4_switch": 15789
+      }
+    },
+    "by_scene": {
+      "corridor": {
+        "S4": {
+          "both_valid_different": 7368,
+          "b3_anchor_fallbacks": 9507,
+          "b4_fill": 13,
+          "b4_missing": 0,
+          "distance_rejected": 0,
+          "no_depth_support": 5860,
+          "depth_disagreement": 63,
+          "b4_switch": 1445
+        },
+        "M4": {
+          "both_valid_different": 7368,
+          "b3_anchor_fallbacks": 9507,
+          "b4_fill": 13,
+          "b4_missing": 0,
+          "distance_rejected": 0,
+          "no_depth_support": 0,
+          "depth_disagreement": 0,
+          "b4_switch": 7368
+        }
+      },
+      "pipes": {
+        "S4": {
+          "both_valid_different": 5428,
+          "b3_anchor_fallbacks": 15569,
+          "b4_fill": 48,
+          "b4_missing": 0,
+          "distance_rejected": 0,
+          "no_depth_support": 4248,
+          "depth_disagreement": 100,
+          "b4_switch": 1080
+        },
+        "M4": {
+          "both_valid_different": 5428,
+          "b3_anchor_fallbacks": 15569,
+          "b4_fill": 48,
+          "b4_missing": 0,
+          "distance_rejected": 0,
+          "no_depth_support": 0,
+          "depth_disagreement": 0,
+          "b4_switch": 5428
+        }
+      },
+      "meadow": {
+        "S4": {
+          "both_valid_different": 4260,
+          "b3_anchor_fallbacks": 8003,
+          "b4_fill": 57,
+          "b4_missing": 0,
+          "distance_rejected": 1267,
+          "no_depth_support": 2133,
+          "depth_disagreement": 118,
+          "b4_switch": 742
+        },
+        "M4": {
+          "both_valid_different": 4260,
+          "b3_anchor_fallbacks": 8003,
+          "b4_fill": 57,
+          "b4_missing": 0,
+          "distance_rejected": 1267,
+          "no_depth_support": 0,
+          "depth_disagreement": 0,
+          "b4_switch": 2993
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "split_totals": {
+      "S4": {
+        "both_valid_different": 21391,
+        "b3_anchor_fallbacks": 37007,
+        "b4_fill": 126,
+        "b4_missing": 0,
+        "distance_rejected": 0,
+        "no_depth_support": 17009,
+        "depth_disagreement": 428,
+        "b4_switch": 3954
+      },
+      "M4": {
+        "both_valid_different": 21391,
+        "b3_anchor_fallbacks": 37007,
+        "b4_fill": 126,
+        "b4_missing": 0,
+        "distance_rejected": 0,
+        "no_depth_support": 0,
+        "depth_disagreement": 0,
+        "b4_switch": 21391
+      }
+    },
+    "by_scene": {
+      "office": {
+        "S4": {
+          "both_valid_different": 10332,
+          "b3_anchor_fallbacks": 19629,
+          "b4_fill": 47,
+          "b4_missing": 0,
+          "distance_rejected": 0,
+          "no_depth_support": 8135,
+          "depth_disagreement": 194,
+          "b4_switch": 2003
+        },
+        "M4": {
+          "both_valid_different": 10332,
+          "b3_anchor_fallbacks": 19629,
+          "b4_fill": 47,
+          "b4_missing": 0,
+          "distance_rejected": 0,
+          "no_depth_support": 0,
+          "depth_disagreement": 0,
+          "b4_switch": 10332
+        }
+      },
+      "terrace": {
+        "S4": {
+          "both_valid_different": 11059,
+          "b3_anchor_fallbacks": 17378,
+          "b4_fill": 79,
+          "b4_missing": 0,
+          "distance_rejected": 0,
+          "no_depth_support": 8874,
+          "depth_disagreement": 234,
+          "b4_switch": 1951
+        },
+        "M4": {
+          "both_valid_different": 11059,
+          "b3_anchor_fallbacks": 17378,
+          "b4_fill": 79,
+          "b4_missing": 0,
+          "distance_rejected": 0,
+          "no_depth_support": 0,
+          "depth_disagreement": 0,
+          "b4_switch": 11059
+        }
+      }
+    },
+    "diagnostic_targets": {
+      "office_DSC_0250": {
+        "goal": "retain_gain",
+        "threshold": 0.75,
+        "common_mae": {
+          "B3": 19.826313389215404,
+          "B4": 15.444595176156984,
+          "M4": 15.444595176156984,
+          "S4": 15.754815171660722
+        },
+        "original_sign_reproduced": true,
+        "ratio": 0.9292012903570068,
+        "passed": true
+      },
+      "office_DSC_0255": {
+        "goal": "remove_harm",
+        "threshold": 0.5,
+        "common_mae": {
+          "B3": 23.286472860452335,
+          "B4": 26.83182700753548,
+          "M4": 26.83182700753548,
+          "S4": 25.566748339574378
+        },
+        "original_sign_reproduced": true,
+        "ratio": 0.35682716464359854,
+        "passed": false
+      },
+      "terrace_DSC_0283": {
+        "goal": "remove_harm",
+        "threshold": 0.5,
+        "common_mae": {
+          "B3": 12.81757318199273,
+          "B4": 14.954099514410364,
+          "M4": 14.954099514410364,
+          "S4": 14.853023408733936
+        },
+        "original_sign_reproduced": true,
+        "ratio": 0.04730861686223801,
+        "passed": false
+      }
+    }
+  }
+}

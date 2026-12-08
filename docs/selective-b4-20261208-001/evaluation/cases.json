@@ -1,0 +1,18 @@
+[
+  {
+    "scene": "office",
+    "reference": "results/VP0_office-diverse-aligned-20261127-001/manifest.json",
+    "B3": "results/selective-b4-20261208-001/baseline/office/gs-B3",
+    "B4": "results/selective-b4-20261208-001/baseline/office/gs-B4",
+    "S4": "results/selective-b4-20261208-001/evaluation/office/gs-S4",
+    "M4": "results/selective-b4-20261208-001/evaluation/office/gs-M4"
+  },
+  {
+    "scene": "terrace",
+    "reference": "results/VP0_terrace-diverse-aligned-20261127-001/manifest.json",
+    "B3": "results/selective-b4-20261208-001/baseline/terrace/gs-B3",
+    "B4": "results/selective-b4-20261208-001/baseline/terrace/gs-B4",
+    "S4": "results/selective-b4-20261208-001/evaluation/terrace/gs-S4",
+    "M4": "results/selective-b4-20261208-001/evaluation/terrace/gs-M4"
+  }
+]

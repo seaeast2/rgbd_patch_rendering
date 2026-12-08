@@ -1,0 +1,26 @@
+[
+  {
+    "scene": "corridor",
+    "reference": "results/VP0_corridor-holdout-aligned-20261127-001/manifest.json",
+    "B3": "results/selective-b4-20261208-001/baseline/corridor/gs-B3",
+    "B4": "results/selective-b4-20261208-001/baseline/corridor/gs-B4",
+    "S4": "results/selective-b4-20261208-001/development/corridor/gs-S4",
+    "M4": "results/selective-b4-20261208-001/development/corridor/gs-M4"
+  },
+  {
+    "scene": "pipes",
+    "reference": "results/VP0_pipes-diverse-aligned-20261127-001/manifest.json",
+    "B3": "results/selective-b4-20261208-001/baseline/pipes/gs-B3",
+    "B4": "results/selective-b4-20261208-001/baseline/pipes/gs-B4",
+    "S4": "results/selective-b4-20261208-001/development/pipes/gs-S4",
+    "M4": "results/selective-b4-20261208-001/development/pipes/gs-M4"
+  },
+  {
+    "scene": "meadow",
+    "reference": "results/VP0_meadow-diverse-aligned-20261127-001/manifest.json",
+    "B3": "results/selective-b4-20261208-001/baseline/meadow/gs-B3",
+    "B4": "results/selective-b4-20261208-001/baseline/meadow/gs-B4",
+    "S4": "results/selective-b4-20261208-001/development/meadow/gs-S4",
+    "M4": "results/selective-b4-20261208-001/development/meadow/gs-M4"
+  }
+]

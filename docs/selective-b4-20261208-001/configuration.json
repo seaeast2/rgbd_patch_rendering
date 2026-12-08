@@ -1,0 +1,45 @@
+{
+  "policy": {
+    "distance_margin": 0.02,
+    "depth_relative": 0.03,
+    "min_depth_samples": 8,
+    "min_depth_coverage": 0.5,
+    "min_depth_agreement": 0.8
+  },
+  "splits": {
+    "development": {
+      "corridor": [
+        "corridor-holdout",
+        1
+      ],
+      "pipes": [
+        "pipes-diverse",
+        3
+      ],
+      "meadow": [
+        "meadow-diverse",
+        3
+      ]
+    },
+    "evaluation": {
+      "office": [
+        "office-diverse",
+        3
+      ],
+      "terrace": [
+        "terrace-diverse",
+        3
+      ]
+    }
+  },
+  "render_settings": {
+    "tangent_footprint": "source-pixel",
+    "tangent_scale_multiplier": 1.5,
+    "opacity": 0.9,
+    "eps2d": 0.3,
+    "coverage_alpha_threshold": 0.5,
+    "background": "black"
+  },
+  "environment_sha256": "8c772b99ff09130c67c009172882dd110cdffab4d62cb92f300f0d6ddd7bb87c",
+  "inputs_sha256": "2e012d0cb2a0ce2de067c5b946895fb946324c4c604bf73ab2f2cd5898aac1a0"
+}

@@ -1,5 +1,7 @@
 # 선택적 B4 실험 계획
 
+[실행 결과와 검증 자료](selective_b4_experiment_results.md)
+
 기준: 논문 [010판 §5.3·§5.5 및 부록 A](VP3_thesis-draft-20261127-010/thesis_draft.md), 구현 기준 커밋 `1fec36f4c41ad7087d72fe316c2ec15a06eb3170`.
 
 ## 1. 이 실험으로 확인할 것

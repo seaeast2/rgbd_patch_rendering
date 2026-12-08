@@ -1,0 +1,42 @@
+{
+  "rechecked_input_hashes": 67,
+  "M4_RGB_mask_and_selection_exactly_match_B4": true,
+  "evaluation_frames": [
+    {
+      "scene": "office",
+      "frame": 0,
+      "B4_only_pixels": 0,
+      "B4_only_pixels_covered_by_S4": 0
+    },
+    {
+      "scene": "office",
+      "frame": 1,
+      "B4_only_pixels": 11,
+      "B4_only_pixels_covered_by_S4": 11
+    },
+    {
+      "scene": "office",
+      "frame": 2,
+      "B4_only_pixels": 0,
+      "B4_only_pixels_covered_by_S4": 0
+    },
+    {
+      "scene": "terrace",
+      "frame": 0,
+      "B4_only_pixels": 1,
+      "B4_only_pixels_covered_by_S4": 1
+    },
+    {
+      "scene": "terrace",
+      "frame": 1,
+      "B4_only_pixels": 1,
+      "B4_only_pixels_covered_by_S4": 1
+    },
+    {
+      "scene": "terrace",
+      "frame": 2,
+      "B4_only_pixels": 22,
+      "B4_only_pixels_covered_by_S4": 17
+    }
+  ]
+}

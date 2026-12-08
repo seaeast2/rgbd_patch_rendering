@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "targets": 13,
+  "tolerance_mae": 0.05,
+  "tolerance_coverage_pp": 0.1
+}

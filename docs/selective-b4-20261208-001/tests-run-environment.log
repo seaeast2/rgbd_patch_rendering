@@ -1,0 +1,53 @@
+test_equal_scene_weight (test_evaluate_selective_b4.EvaluationTest.test_equal_scene_weight) ... ok
+test_no_common (test_evaluate_selective_b4.EvaluationTest.test_no_common) ... ok
+test_reject_third_observation (test_evaluate_selective_b4.EvaluationTest.test_reject_third_observation) ... ok
+test_shared_mask_and_coverage (test_evaluate_selective_b4.EvaluationTest.test_shared_mask_and_coverage) ... ok
+test_cli_replays_and_outputs_gaussian_input (test_selective_b4.SelectiveB4Tests.test_cli_replays_and_outputs_gaussian_input) ... {
+  "B3": {
+    "coverage": 0.1111111111111111,
+    "submitted_points": 2.0,
+    "available_observations": 4.0,
+    "frustum_rejected": 0.0,
+    "backface_in_frustum": 0.0,
+    "unselected_pieces": 0.0,
+    "fallback_pieces": 1.0,
+    "fallback_points": 1.0,
+    "continuous_pieces": 0.0,
+    "source_switch_pieces": 0.0,
+    "collisions": 0.0,
+    "render_ms": 0.40911500400397927
+  },
+  "B4": {
+    "coverage": 0.1111111111111111,
+    "submitted_points": 2.0,
+    "available_observations": 4.0,
+    "frustum_rejected": 0.0,
+    "backface_in_frustum": 0.0,
+    "unselected_pieces": 0.0,
+    "fallback_pieces": 0.0,
+    "fallback_points": 0.0,
+    "continuous_pieces": 0.0,
+    "source_switch_pieces": 0.0,
+    "collisions": 0.0,
+    "render_ms": 0.4219230031594634
+  },
+  "comparison": {
+    "different_piece_selections": 1.0,
+    "shared_coverage_fraction": 0.1111111111111111,
+    "changed_winner_on_shared": 1.0
+  },
+  "frame_count": 1,
+  "source_switches_full_path": {
+    "B3": 0,
+    "B4": 0
+  }
+}
+ok
+test_distinct_donor_and_unique_pixels (test_selective_b4.SelectiveB4Tests.test_distinct_donor_and_unique_pixels) ... ok
+test_empty_donor_is_not_disagreement (test_selective_b4.SelectiveB4Tests.test_empty_donor_is_not_disagreement) ... ok
+test_selection_cases (test_selective_b4.SelectiveB4Tests.test_selection_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.029s
+
+OK

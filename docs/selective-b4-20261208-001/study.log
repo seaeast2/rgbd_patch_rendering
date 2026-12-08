@@ -1,0 +1,36 @@
+2026-12-08T06:38:49.619302+00:00 host CUDA witness
+gsplat: CUDA extension has been set up successfully in 89.70 seconds.
+2026-12-08T06:40:19.914310+00:00 host CUDA witness passed
+2026-12-08T06:40:20.133544+00:00 baseline/corridor/gs-B3.log
+2026-12-08T06:40:24.970375+00:00 baseline/corridor/gs-B4.log
+2026-12-08T06:40:28.975971+00:00 baseline/pipes/gs-B3.log
+2026-12-08T06:40:33.598086+00:00 baseline/pipes/gs-B4.log
+2026-12-08T06:40:38.382976+00:00 baseline/meadow/gs-B3.log
+2026-12-08T06:40:43.014992+00:00 baseline/meadow/gs-B4.log
+2026-12-08T06:40:47.806834+00:00 baseline/office/gs-B3.log
+2026-12-08T06:40:52.129670+00:00 baseline/office/gs-B4.log
+2026-12-08T06:40:56.673835+00:00 baseline/terrace/gs-B3.log
+2026-12-08T06:41:01.122558+00:00 baseline/terrace/gs-B4.log
+2026-12-08T06:41:05.741133+00:00 development/corridor/vp2-S4.log
+2026-12-08T06:41:07.484505+00:00 development/corridor/gs-S4.log
+2026-12-08T06:41:11.329984+00:00 development/corridor/vp2-M4.log
+2026-12-08T06:41:12.233408+00:00 development/corridor/gs-M4.log
+2026-12-08T06:41:16.110863+00:00 development/pipes/vp2-S4.log
+2026-12-08T06:41:18.453077+00:00 development/pipes/gs-S4.log
+2026-12-08T06:41:23.002831+00:00 development/pipes/vp2-M4.log
+2026-12-08T06:41:24.701367+00:00 development/pipes/gs-M4.log
+2026-12-08T06:41:29.309193+00:00 development/meadow/vp2-S4.log
+2026-12-08T06:41:31.140606+00:00 development/meadow/gs-S4.log
+2026-12-08T06:41:35.747178+00:00 development/meadow/vp2-M4.log
+2026-12-08T06:41:37.274050+00:00 development/meadow/gs-M4.log
+2026-12-08T06:41:41.866290+00:00 development/metrics.log
+2026-12-08T06:41:43.098401+00:00 evaluation/office/vp2-S4.log
+2026-12-08T06:41:45.782304+00:00 evaluation/office/gs-S4.log
+2026-12-08T06:41:50.117313+00:00 evaluation/office/vp2-M4.log
+2026-12-08T06:41:51.762910+00:00 evaluation/office/gs-M4.log
+2026-12-08T06:41:56.099817+00:00 evaluation/terrace/vp2-S4.log
+2026-12-08T06:41:58.516650+00:00 evaluation/terrace/gs-S4.log
+2026-12-08T06:42:02.966319+00:00 evaluation/terrace/vp2-M4.log
+2026-12-08T06:42:04.489881+00:00 evaluation/terrace/gs-M4.log
+2026-12-08T06:42:08.989645+00:00 evaluation/metrics.log
+2026-12-08T06:42:10.071001+00:00 study complete
