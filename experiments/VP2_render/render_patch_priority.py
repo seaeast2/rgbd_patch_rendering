@@ -12,15 +12,30 @@ from experiments.VP2_render import render_patches as b4
 from experiments.VP2_render.render import raster_footprint
 
 
-def patch_score(table, camera, centers, baseline):
+def patch_score_components(table, camera, centers, baseline, incidence="target"):
+    """Return the existing three costs without changing composition or culling.
+
+    ``target`` is the historical normal-to-target-ray cost.  ``source`` is
+    normal-to-capture-ray incidence and must be treated as a separate experiment.
+    Missing confidence contributes .5; an invalid normal contributes no angle
+    penalty, exactly as in the original exploratory renderer.
+    """
+    if incidence not in ("target", "source"):
+        raise ValueError("incidence must be 'target' or 'source'")
     distance = np.linalg.norm(centers[table["view_id"]]-camera,axis=1)/baseline
     reliability = np.nan_to_num(table["mean_confidence_percentile"],nan=.5)
-    towards = camera-table["mean_world_xyz"]
+    origin = camera if incidence == "target" else centers[table["view_id"]]
+    towards = origin-table["mean_world_xyz"]
     length = np.linalg.norm(towards,axis=1)
     cosine = np.divide(np.sum(towards * table["mean_normal_world"],axis=1), length,
                        out=np.ones_like(length),where=table["normal_valid"] & (length>0))
     facing = 1-np.clip(cosine,0,1)
-    return distance+(1-reliability)+.25*facing
+    return {"distance":distance, "confidence":1-reliability, "incidence":facing}
+
+
+def patch_score(table, camera, centers, baseline):
+    cost = patch_score_components(table, camera, centers, baseline)
+    return cost["distance"]+cost["confidence"]+.25*cost["incidence"]
 
 
 def layer_ranks(depth, score, patch_ids, margin):

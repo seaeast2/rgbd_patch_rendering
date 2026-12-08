@@ -18,6 +18,7 @@
 #include <iomanip>
 #include <limits>
 #include <memory>
+#include <numbers>
 #include <optional>
 #include <stdexcept>
 #include <string>
@@ -380,28 +381,54 @@ class Viewer {
     Window window{};
     GC gc{};
     XImage* image{};
+    XFontStruct* controls_font{};
     Atom close_atom{};
     int width, height;
+    int window_width, controls_height;
     static unsigned long channel(std::uint8_t val,unsigned long mask) {
         const auto shift=std::countr_zero(mask);
         return ((static_cast<unsigned long>(val)*(mask>>shift)+127)/255)<<shift;
     }
+    unsigned long pixel(std::uint8_t r,std::uint8_t g,std::uint8_t b) const {
+        return channel(r,image->red_mask)|channel(g,image->green_mask)|channel(b,image->blue_mask);
+    }
+    void draw_controls(const char* mode,const char* methods) {
+        XSetForeground(display,gc,pixel(20,25,34));
+        XFillRectangle(display,window,gc,0,height,window_width,controls_height);
+        auto text=[&](int x,int row,const char* value) {
+            XDrawString(display,window,gc,x,height+18+16*row,value,static_cast<int>(std::strlen(value)));
+        };
+        XSetForeground(display,gc,pixel(130,218,249));
+        text(12,0,mode);
+        XSetForeground(display,gc,pixel(229,235,243));
+        if (methods) text(354,0,methods);
+        text(12,1,"C: source / patch colors    O: overlay on / off");
+        text(12,2,"RMB drag: look (Y-up)    WASD: move    Q/E: down / up    IJKL: turn");
+        text(12,3,"Left/Right: frame    Space: play / pause    Home: reset    P: save camera    Esc: quit");
+        text(12,4,"1: RGB    2: depth    3: sources    4: coverage    5: edges    6: patches");
+    }
 public:
-    Viewer(int w,int h):width(w),height(h) {
+    Viewer(int w,int h,bool with_controls=false):width(w),height(h),
+        window_width(with_controls?std::max(w,560):w),controls_height(with_controls?92:0) {
         display=XOpenDisplay(nullptr);
         if (!display) throw std::runtime_error("Could not connect to X11 display");
         const int screen=DefaultScreen(display);
         auto visual=DefaultVisual(display,screen);
         if (visual->c_class!=TrueColor) throw std::runtime_error("Viewer needs an X11 TrueColor visual");
-        window=XCreateSimpleWindow(display,RootWindow(display,screen),0,0,w,h,0,0,0);
+        window=XCreateSimpleWindow(display,RootWindow(display,screen),0,0,window_width,h+controls_height,0,0,0);
         XSizeHints hints{}; hints.flags=PMinSize|PMaxSize;
-        hints.min_width=hints.max_width=w; hints.min_height=hints.max_height=h;
+        hints.min_width=hints.max_width=window_width; hints.min_height=hints.max_height=h+controls_height;
         XSetWMNormalHints(display,window,&hints);
         XStoreName(display,window,"VP4 C++ point renderer");
-        XSelectInput(display,window,ExposureMask|KeyPressMask|StructureNotifyMask);
+        XSelectInput(display,window,ExposureMask|KeyPressMask|KeyReleaseMask|StructureNotifyMask
+                     |ButtonPressMask|ButtonReleaseMask|ButtonMotionMask|FocusChangeMask);
         close_atom=XInternAtom(display,"WM_DELETE_WINDOW",False);
         XSetWMProtocols(display,window,&close_atom,1);
         gc=XCreateGC(display,window,0,nullptr);
+        if (with_controls) {
+            controls_font=XLoadQueryFont(display,"fixed");
+            if (controls_font) XSetFont(display,gc,controls_font->fid);
+        }
         image=XCreateImage(display,visual,DefaultDepth(display,screen),ZPixmap,0,nullptr,w,h,32,0);
         if (!image) throw std::runtime_error("Could not create XImage");
         image->data=static_cast<char*>(std::calloc(h,image->bytes_per_line));
@@ -420,9 +447,10 @@ public:
     }
     ~Viewer() {
         if (image) XDestroyImage(image);
+        if (controls_font) XFreeFont(display,controls_font);
         if (display) { XFreeGC(display,gc); XDestroyWindow(display,window); XCloseDisplay(display); }
     }
-    double present(const std::vector<std::array<std::uint8_t,3>>& rgb) {
+    double present(const std::vector<std::array<std::uint8_t,3>>& rgb,const char* mode=nullptr,const char* methods=nullptr) {
         const auto start=Clock::now();
         const bool common=image->bits_per_pixel==32 && image->byte_order==LSBFirst
                           && image->red_mask==0xff0000 && image->green_mask==0xff00 && image->blue_mask==0xff;
@@ -433,20 +461,24 @@ public:
                 at[0]=static_cast<char>(b); at[1]=static_cast<char>(g);
                 at[2]=static_cast<char>(r); at[3]=0;
             } else {
-                XPutPixel(image,x,y,channel(r,image->red_mask)|channel(g,image->green_mask)|channel(b,image->blue_mask));
+                XPutPixel(image,x,y,pixel(r,g,b));
             }
         }
         XPutImage(display,window,gc,image,0,0,0,0,width,height);
+        if (mode) draw_controls(mode,methods);
         XSync(display,False);
         return millis(start,Clock::now());
     }
-    KeySym key(bool wait) {
-        if (!wait && !XPending(display)) return NoSymbol;
+    std::optional<XEvent> next_event(bool wait) {
+        if (!wait && !XPending(display)) return std::nullopt;
         XEvent event{};
         XNextEvent(display,&event);
+        return event;
+    }
+    KeySym key_for_event(XEvent& event) const {
         if (event.type==ClientMessage && static_cast<Atom>(event.xclient.data.l[0])==close_atom) return XK_Escape;
         if (event.type==Expose) return XK_F5;
-        return event.type==KeyPress?XLookupKeysym(&event.xkey,0):NoSymbol;
+        return (event.type==KeyPress || event.type==KeyRelease)?XLookupKeysym(&event.xkey,0):NoSymbol;
     }
     void set_title(const char* title,bool flush=false) {
         XStoreName(display,window,title);
@@ -459,7 +491,8 @@ public:
         event.xkey.window=window;
         event.xkey.keycode=XKeysymToKeycode(display,symbol);
         XPutBackEvent(display,&event);
-        return key(true);
+        auto next=next_event(true);
+        return key_for_event(*next);
     }
     void verify_image() {
         XImage* captured=XGetImage(display,window,0,0,width,height,AllPlanes,ZPixmap);
@@ -475,6 +508,7 @@ public:
 
 using RGB = std::array<std::uint8_t,3>;
 enum class Layer { rgb, depth, source, coverage, boundary, patches };
+enum class Overlay { none, source, patches };
 
 RGB piece_color(int piece) {
     // Odd multiplication permutes 24-bit IDs into a stable RGB palette.
@@ -483,15 +517,32 @@ RGB piece_color(int piece) {
             static_cast<std::uint8_t>(value)};
 }
 
-std::vector<RGB> display_layer(const Scene& scene,const Renderer& renderer,Layer layer) {
-    if (layer==Layer::rgb) return renderer.colors;
+RGB source_color(int source) {
+    constexpr std::array<RGB,6> palette{{{230,90,60},{45,162,224},{79,200,128},
+                                        {212,147,241},{242,200,75},{57,213,208}}};
+    return palette[source%palette.size()];
+}
+
+std::vector<RGB> display_layer(const Scene& scene,const Renderer& renderer,Layer layer,Overlay overlay=Overlay::none) {
+    if (layer==Layer::rgb) {
+        auto display=renderer.colors;
+        if (overlay==Overlay::none || scene.single_view) return display;
+        for (std::size_t i=0;i<display.size();++i) {
+            const int point=renderer.winner[i];
+            if (point<0) continue;
+            const auto tint=overlay==Overlay::source?source_color(scene.source[point]):piece_color(scene.point_piece[point]);
+            // Blend diagnostic color over the points visible after z-buffering.
+            for (std::size_t channel=0;channel<tint.size();++channel) {
+                display[i][channel]=(65*display[i][channel]+35*tint[channel]+50)/100;
+            }
+        }
+        return display;
+    }
     std::vector<RGB> display(renderer.winner.size());
     float nearest=std::numeric_limits<float>::infinity(), farthest=0;
     if (layer==Layer::depth) for (float z:renderer.depth) if (std::isfinite(z)) {
         nearest=std::min(nearest,z); farthest=std::max(farthest,z);
     }
-    constexpr std::array<RGB,6> palette{{{230,90,60},{45,162,224},{79,200,128},
-                                        {212,147,241},{242,200,75},{57,213,208}}};
     for (std::size_t i=0;i<display.size();++i) {
         const int p=renderer.winner[i];
         if (p<0) continue;
@@ -499,7 +550,7 @@ std::vector<RGB> display_layer(const Scene& scene,const Renderer& renderer,Layer
             display[i]=scene.single_view?RGB{150,150,150}:piece_color(scene.point_piece[p]);
         }
         if (layer==Layer::coverage) display[i]={255,255,255};
-        if (layer==Layer::source) display[i]=palette[scene.source[p]%palette.size()];
+        if (layer==Layer::source) display[i]=source_color(scene.source[p]);
         if (layer==Layer::depth) {
             auto value=static_cast<std::uint8_t>(30+225*(1-(renderer.depth[i]-nearest)/std::max(farthest-nearest,1e-12f)));
             display[i]={value,value,value};
@@ -520,40 +571,61 @@ std::vector<RGB> display_layer(const Scene& scene,const Renderer& renderer,Layer
 
 struct ViewState {
     const std::vector<Camera>& path;
+    const bool level_path;
     Camera current;
     std::size_t index=0;
-    bool playing=false, alternate=false;
+    bool playing=false, alternate=false, show_overlay=true;
     Layer layer=Layer::rgb;
+    Overlay overlay=Overlay::source;
 
-    explicit ViewState(const std::vector<Camera>& frames):path(frames),current(frames.front()) {}
+    ViewState(const std::vector<Camera>& frames,bool level_path):path(frames),level_path(level_path) {
+        seek(0);
+    }
+    void update_translation() {
+        current.t=apply_matrix(current.r,current.center);
+        for (auto& v:current.t) v=-v;
+    }
+    void move(int axis,double step) {
+        for (int j=0;j<3;++j) current.center[j]+=step*current.r[axis][j];
+        update_translation();
+    }
+    void look(double yaw_delta,double pitch_delta) {
+        const auto& forward=current.r[2];
+        const auto& right=current.r[0];
+        const double horizontal=std::hypot(forward[0],forward[2]);
+        const double heading=horizontal>1e-12?std::atan2(forward[0],forward[2]):std::atan2(-right[2],right[0]);
+        constexpr double max_pitch=89.*std::numbers::pi/180.;
+        const double yaw=heading+yaw_delta;
+        const double pitch=std::clamp(std::atan2(forward[1],horizontal)+pitch_delta,-max_pitch,max_pitch);
+        const double cy=std::cos(yaw), sy=std::sin(yaw), cp=std::cos(pitch), sp=std::sin(pitch);
+        // The scene uses OpenCV coordinates: +Y is down. Keep the camera right vector in the XZ plane.
+        current.r={Vec3{cy,0.,-sy},Vec3{-sp*sy,cp,-sp*cy},Vec3{cp*sy,sp,cp*cy}};
+        update_translation();
+    }
+    void seek(std::size_t frame) {
+        index=frame;
+        current=path[frame];
+        if (level_path) look(0.,0.);
+    }
     void update(KeySym k,bool has_alternate) {
         if (k==XK_space) playing=!playing;
         if (k==XK_Right || k==XK_Left || (playing && k==NoSymbol)) {
-            index=k==XK_Left?(index+path.size()-1)%path.size():(index+1)%path.size();
-            current=path[index];
+            seek(k==XK_Left?(index+path.size()-1)%path.size():(index+1)%path.size());
         }
-        if (k==XK_Home) { index=0; current=path[0]; }
+        if (k==XK_Home) seek(0);
         if (k==XK_Tab && has_alternate) alternate=!alternate;
+        if (k==XK_o) show_overlay=!show_overlay;
+        if (k==XK_c) {
+            overlay=overlay==Overlay::source?Overlay::patches:Overlay::source;
+            show_overlay=true;
+            layer=Layer::rgb;
+        }
         if (k>=XK_1 && k<=XK_6) layer=static_cast<Layer>(k-XK_1);
-        int axis=-1; double step=0;
-        if (k==XK_a || k==XK_d) {axis=0; step=k==XK_a?-.02:.02;}
-        if (k==XK_q || k==XK_e) {axis=1; step=k==XK_q?-.02:.02;}
-        if (k==XK_s || k==XK_w) {axis=2; step=k==XK_s?-.02:.02;}
-        if (axis>=0) for (int j=0;j<3;++j) current.center[j]+=step*current.r[axis][j];
-        int a=-1,b=-1;
-        if (k==XK_j || k==XK_l) {a=0; b=2; step=k==XK_j?-.035:.035;}
-        if (k==XK_i || k==XK_k) {a=1; b=2; step=k==XK_i?-.035:.035;}
-        if (a>=0) {
-            const auto old=current.r;
-            for (int j=0;j<3;++j) {
-                current.r[a][j]=std::cos(step)*old[a][j]-std::sin(step)*old[b][j];
-                current.r[b][j]=std::sin(step)*old[a][j]+std::cos(step)*old[b][j];
-            }
-        }
-        if (axis>=0 || a>=0) {
-            current.t=apply_matrix(current.r,current.center);
-            for (auto& v:current.t) v=-v;
-        }
+        if (k==XK_a || k==XK_d) move(0,k==XK_a?-.02:.02);
+        if (k==XK_q || k==XK_e) move(1,k==XK_q?.02:-.02);
+        if (k==XK_s || k==XK_w) move(2,k==XK_s?-.02:.02);
+        if (k==XK_j || k==XK_l) look(k==XK_j?-.035:.035,0.);
+        if (k==XK_i || k==XK_k) look(0.,k==XK_i?-.035:.035);
     }
 };
 
@@ -592,13 +664,22 @@ void interactive(const Scene& main, Renderer& renderer, bool normals, const std:
             throw std::runtime_error("Comparison scene has a different raster or path length");
         other=std::make_unique<Renderer>(*extra,use_bvh);
     }
-    Viewer viewer(main.width,main.height);
-    ViewState state(main.cameras);
+    Viewer viewer(main.width,main.height,true);
+    ViewState state(main.cameras,!verify);
     std::unique_ptr<GaussianWorker> worker;
     std::vector<RGB> splat_rgb(static_cast<std::size_t>(main.width)*main.height);
     bool splats=false;
     std::uint32_t splat_covered=0;
+    const char* methods=nullptr;
+    if (other && !gs.bundle.empty()) methods="Tab: B4 / B0    G: points / 3DGS";
+    else if (other) methods="Tab: B4 / B0";
+    else if (!gs.bundle.empty()) methods="G: points / 3DGS";
     auto update=[&](KeySym key) {
+        if (key==XK_c) {
+            if (main.single_view) return;
+            state.alternate=false;
+            splats=false;
+        }
         if (key==XK_g && !gs.bundle.empty()) {
             if (state.alternate || state.layer!=Layer::rgb) splats=true;
             else splats=!splats;
@@ -625,7 +706,7 @@ void interactive(const Scene& main, Renderer& renderer, bool normals, const std:
                 }
                 splat_covered=worker->render(camera,active.chosen,splat_rgb);
                 viewer.set_title("VP5 B4 | 3DGS ON | G: points");
-                viewer.present(splat_rgb);
+                viewer.present(splat_rgb,"B4 | 3DGS",methods);
                 return;
             } catch (const std::exception& error) {
                 if (verify) throw;
@@ -638,7 +719,14 @@ void interactive(const Scene& main, Renderer& renderer, bool normals, const std:
         viewer.set_title(state.layer==Layer::patches
             ? (scene.single_view?"VP4 B0 | Patch IDs unavailable":"VP4 B4 | Common patch colors")
             : (!gs.bundle.empty() && !state.alternate ? "VP5 B4 | Points | G: 3DGS" : "VP4 C++ point renderer"));
-        viewer.present(display_layer(scene,active,state.layer));
+        const auto overlay=!scene.single_view && state.show_overlay?state.overlay:Overlay::none;
+        constexpr std::array<const char*,6> layer_names{"RGB","Depth","Source cameras","Coverage","Edges","Patch IDs"};
+        const char* layer_name=layer_names[static_cast<std::size_t>(state.layer)];
+        if (state.layer==Layer::rgb && overlay!=Overlay::none) {
+            layer_name=overlay==Overlay::source?"Source camera overlay (35%)":"Patch ID overlay (35%)";
+        }
+        const auto caption=std::string(scene.single_view?"B0 | ":"B4 | ")+layer_name;
+        viewer.present(display_layer(scene,active,state.layer,overlay),caption.c_str(),methods);
     };
     if (verify) {
         if (!other && gs.bundle.empty()) throw std::runtime_error("view_check needs a second method or 3DGS");
@@ -726,12 +814,83 @@ void interactive(const Scene& main, Renderer& renderer, bool normals, const std:
     }
     if (gs.start_enabled) update(XK_g);
     show();
+    constexpr std::array<KeySym,6> movement_keys{XK_w,XK_s,XK_d,XK_a,XK_q,XK_e};
+    std::array<bool,movement_keys.size()> held{};
+    bool mouse_look=false;
+    int mouse_x=0, mouse_y=0;
+    auto last_tick=Clock::now();
+    const auto moving=[&] { return mouse_look && (held[0]!=held[1] || held[2]!=held[3] || held[4]!=held[5]); };
     while (true) {
-        const auto key=viewer.key(!state.playing);
-        if (key==XK_Escape) break;
-        if (key==XK_p) save_camera(state,dest);
-        update(key);
-        if (key!=NoSymbol || state.playing) show();
+        const bool was_moving=moving();
+        bool redraw=false, save_requested=false;
+        for (auto event=viewer.next_event(!state.playing && !was_moving); event; event=viewer.next_event(false)) {
+            const auto key=viewer.key_for_event(*event);
+            if (key==XK_Escape && event->type!=KeyRelease) return;
+            switch (event->type) {
+            case FocusOut:
+            case UnmapNotify:
+                mouse_look=false;
+                held.fill(false);
+                break;
+            case ButtonPress:
+                if (event->xbutton.button==Button3) {
+                    mouse_look=true;
+                    state.playing=false;
+                    mouse_x=event->xbutton.x;
+                    mouse_y=event->xbutton.y;
+                }
+                break;
+            case ButtonRelease:
+                if (event->xbutton.button==Button3) mouse_look=false;
+                break;
+            case MotionNotify:
+                if (mouse_look) {
+                    constexpr double radians_per_pixel=.003;
+                    const int dx=event->xmotion.x-mouse_x, dy=event->xmotion.y-mouse_y;
+                    if (dx || dy) state.look(dx*radians_per_pixel,dy*radians_per_pixel);
+                    mouse_x=event->xmotion.x;
+                    mouse_y=event->xmotion.y;
+                    redraw|=dx!=0 || dy!=0;
+                }
+                break;
+            case KeyPress:
+            case KeyRelease: {
+                const auto it=std::find(movement_keys.begin(),movement_keys.end(),key);
+                const bool is_movement=it!=movement_keys.end();
+                if (is_movement) held[it-movement_keys.begin()]=event->type==KeyPress;
+                if (event->type==KeyPress && key!=NoSymbol && !(mouse_look && is_movement)) {
+                    if (key==XK_p) save_requested=true;
+                    else if (key!=XK_space || !mouse_look) {
+                        update(key);
+                        redraw=true;
+                    }
+                }
+                break;
+            }
+            case Expose:
+                redraw=true;
+                break;
+            }
+        }
+        const auto now=Clock::now();
+        if (was_moving && moving()) {
+            const int forward=held[0]-held[1], right=held[2]-held[3], down=held[4]-held[5];
+            constexpr double move_speed=.6;
+            const double seconds=std::min(.1,std::chrono::duration<double>(now-last_tick).count());
+            const double step=move_speed*seconds/std::hypot(forward,right,down);
+            if (forward) state.move(2,forward*step);
+            if (right) state.move(0,right*step);
+            if (down) state.move(1,down*step);
+            redraw=true;
+        }
+        last_tick=now;
+        if (state.playing && !redraw) {
+            update(NoSymbol);
+            redraw=true;
+        }
+        if (save_requested) save_camera(state,dest);
+        if (redraw) show();
+        if (moving()) std::this_thread::sleep_until(now+std::chrono::milliseconds(16));
     }
 }
 
@@ -841,7 +1000,7 @@ int main_impl(int argc,char** argv) {
                <<t.visibility+t.selection+t.draw+presented<<','<<t.submitted<<','
                <<t.box_tests<<','<<t.visited_observations<<'\n';
             if (check) renderer.save(output.string()+"_"+std::to_string(i)+".bin");
-            if (viewer) while (viewer->key(false)!=NoSymbol) {}
+            if (viewer) while (viewer->next_event(false)) {}
         }
     }
     return 0;

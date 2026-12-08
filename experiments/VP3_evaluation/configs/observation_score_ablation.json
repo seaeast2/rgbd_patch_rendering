@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "study_id": "observation_score_ablation_20261204",
+  "source_commit": "1fec36f4c41ad7087d72fe316c2ec15a06eb3170",
+  "evaluation_character": "retrospective: office/terrace historical outcomes already observed",
+  "incidence": "target",
+  "factor_weights": [
+    1.0,
+    1.0,
+    0.25
+  ],
+  "variants": [
+    {
+      "id": "N",
+      "weights": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "D",
+      "weights": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "C",
+      "weights": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "A",
+      "weights": [
+        0.0,
+        0.0,
+        0.25
+      ]
+    },
+    {
+      "id": "DC",
+      "weights": [
+        1.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "DA",
+      "weights": [
+        1.0,
+        0.0,
+        0.25
+      ]
+    },
+    {
+      "id": "CA",
+      "weights": [
+        0.0,
+        1.0,
+        0.25
+      ]
+    },
+    {
+      "id": "DCA",
+      "weights": [
+        1.0,
+        1.0,
+        0.25
+      ]
+    }
+  ],
+  "selection": {
+    "backend": "gaussian",
+    "baseline": "D",
+    "exclude": [
+      "N"
+    ],
+    "max_coverage_loss_pp": 2.0,
+    "minimum_common_fraction": 0.5,
+    "objective": "mean target-relative score gain; equal scenes then equal B3/B4",
+    "tie_break": "objective rounded to 12 decimal places, fewer active factors, declared variant order"
+  },
+  "fixed_renderer": {
+    "point_footprint": "nearest",
+    "normal_checks": true,
+    "hysteresis": 0.0,
+    "reverse": false,
+    "gaussian_footprint": "source-pixel",
+    "gaussian_scale": 1.5,
+    "opacity": 0.9,
+    "eps2d": 0.3,
+    "coverage_alpha_threshold": 0.5,
+    "training": false
+  },
+  "frozen_implementation_sha256": {
+    "experiments/VP0_data/freeze_manifest.py": "02b91743e49860625f459e8627f4adf94c91e7c7db106fb1089fd81d9d8b2805",
+    "experiments/VP1_patches/patch_statistics.py": "68dca57b8d30e957af65a90a0ccde39bdc9bf225cb334ecc90c4eec25f18b7e9",
+    "experiments/VP2_render/voxel.py": "45a574a7ec8480ce395d092927609e3be16099d82ed19beeb1b697c0cc00337c",
+    "experiments/VP2_render/render.py": "b06b39bf50ba5ef7e9b88bd859135e281a5622a920a6c70321546f21aa6b7942",
+    "experiments/VP2_render/render_patches.py": "b52371b03198c493bfc3e5e6eb4df9b74c16738ef6e56f6cfc82faa49d28199d",
+    "experiments/VP5_gaussian_render/gaussian_geometry.py": "4c9a119b44fd398ff7666bc1b3a8d6489386594899911081684113e4a36a15dd",
+    "experiments/VP5_gaussian_render/render_gaussians.py": "b008f13eabcaf76bf1b201e7a36af385a174632fb7707d0291276b773ab0e5d7"
+  },
+  "historical_baseline": {
+    "path": "results/VP3_eth3d-13-replay-20261127-001/per_target.csv",
+    "sha256": "67684bdc90a592da2719f1cbb01b41e51f01306ad4ea1be007594c93815d4c1c",
+    "mae_atol": 0.01,
+    "coverage_fraction_atol": 0.0001
+  },
+  "scenes": [
+    {
+      "id": "corridor",
+      "dataset": "ETH3D",
+      "physical_scene": "delivery_area",
+      "split": "development",
+      "patches": "results/VP1_corridor-holdout-replay-20261127-001",
+      "statistics": null,
+      "reference": "results/VP0_corridor-holdout-aligned-20261127-001/manifest.json",
+      "path": "results/VP0_corridor-holdout-aligned-20261127-001/camera_path.json",
+      "patch_manifest_sha256": "33d1fac535631932aedae52229b1294bb8370fefcf28cf55ccefb3af512693a0",
+      "reference_sha256": "202354c14510979047488ca16da0d35bdcffb1fd0cc867ba45b1384e7e851978",
+      "camera_path_sha256": "2691eed137943af9ae192f7d4c822337db7b83e3630e7cc396e38ebf43cb77b0",
+      "input_ids": [
+        "delivery_DSC_0697",
+        "delivery_DSC_0698",
+        "delivery_DSC_0699",
+        "delivery_DSC_0701",
+        "delivery_DSC_0702"
+      ],
+      "target_ids": [
+        "delivery_DSC_0700"
+      ]
+    },
+    {
+      "id": "pipes",
+      "dataset": "ETH3D",
+      "physical_scene": "pipes",
+      "split": "development",
+      "patches": "results/VP1_pipes-diverse-replay-20261127-001",
+      "statistics": null,
+      "reference": "results/VP0_pipes-diverse-aligned-20261127-001/manifest.json",
+      "path": "results/VP0_pipes-diverse-aligned-20261127-001/camera_path.json",
+      "patch_manifest_sha256": "d751766106b4d735f0e87147a9e91318a98713502d03afc7595063a6e2e862c0",
+      "reference_sha256": "25346493130d2771643f4ac38aa3e6df03c3e09c585f8cfef0095935ba8537b5",
+      "camera_path_sha256": "6fbec1f632cb8c4418e22e9eee1086b2a2df31e20e6a1e9a6208662a13a937a9",
+      "input_ids": [
+        "pipes_DSC_0635",
+        "pipes_DSC_0636",
+        "pipes_DSC_0638",
+        "pipes_DSC_0642",
+        "pipes_DSC_0643"
+      ],
+      "target_ids": [
+        "pipes_DSC_0634",
+        "pipes_DSC_0644",
+        "pipes_DSC_0645"
+      ]
+    },
+    {
+      "id": "meadow",
+      "dataset": "ETH3D",
+      "physical_scene": "meadow",
+      "split": "development",
+      "patches": "results/VP1_meadow-diverse-replay-20261127-001",
+      "statistics": null,
+      "reference": "results/VP0_meadow-diverse-aligned-20261127-001/manifest.json",
+      "path": "results/VP0_meadow-diverse-aligned-20261127-001/camera_path.json",
+      "patch_manifest_sha256": "bc17e063010ad4bb5f92081871e61afa66dc7d82d15d20577b669ff2011f8d63",
+      "reference_sha256": "a6e9c3eecd16de70cc240cfd920cb0fd84efc7f790cba9a394d9ffbe8caf5fb8",
+      "camera_path_sha256": "250539a4c4b292bdba19ccef92df7e38effdd88763b3145c6747b89bd12312ec",
+      "input_ids": [
+        "meadow_DSC_6536",
+        "meadow_DSC_6538",
+        "meadow_DSC_6539",
+        "meadow_DSC_6540",
+        "meadow_DSC_6547"
+      ],
+      "target_ids": [
+        "meadow_DSC_6537",
+        "meadow_DSC_6541",
+        "meadow_DSC_6560"
+      ]
+    },
+    {
+      "id": "office",
+      "dataset": "ETH3D",
+      "physical_scene": "office",
+      "split": "evaluation",
+      "patches": "results/VP1_office-diverse-replay-20261127-001",
+      "statistics": null,
+      "reference": "results/VP0_office-diverse-aligned-20261127-001/manifest.json",
+      "path": "results/VP0_office-diverse-aligned-20261127-001/camera_path.json",
+      "patch_manifest_sha256": "17aa303ae705fd3e660489e7cdb520dde883ddb9e47cceb6730c8459909f3c50",
+      "reference_sha256": "703f9f06ddaaadcc96693440d8a0971863001ac1228ee8ecf11c8cc515bbf7ba",
+      "camera_path_sha256": "c56dc170273a8629a3ac743cb54b91669617cd703eb56e58036735be8f71fb3b",
+      "input_ids": [
+        "office_DSC_0219",
+        "office_DSC_0229",
+        "office_DSC_0242",
+        "office_DSC_0251",
+        "office_DSC_0252"
+      ],
+      "target_ids": [
+        "office_DSC_0220",
+        "office_DSC_0250",
+        "office_DSC_0255"
+      ]
+    },
+    {
+      "id": "terrace",
+      "dataset": "ETH3D",
+      "physical_scene": "terrace",
+      "split": "evaluation",
+      "patches": "results/VP1_terrace-diverse-replay-20261127-001",
+      "statistics": null,
+      "reference": "results/VP0_terrace-diverse-aligned-20261127-001/manifest.json",
+      "path": "results/VP0_terrace-diverse-aligned-20261127-001/camera_path.json",
+      "patch_manifest_sha256": "7449cf61e963747b0daf55d484bdf37f87d0787eaea2e14e495b6f359c175fa2",
+      "reference_sha256": "20aa18e29d684357291c32f498a4e650d9b56813eed80b869d9f733964f8cdef",
+      "camera_path_sha256": "7fb57a1786d24299dfed03cb77397fb3d22ec308e798f465d9a239ebbb9b435c",
+      "input_ids": [
+        "terrace_DSC_0259",
+        "terrace_DSC_0276",
+        "terrace_DSC_0278",
+        "terrace_DSC_0279",
+        "terrace_DSC_0284"
+      ],
+      "target_ids": [
+        "terrace_DSC_0277",
+        "terrace_DSC_0283",
+        "terrace_DSC_0285"
+      ]
+    }
+  ]
+}
