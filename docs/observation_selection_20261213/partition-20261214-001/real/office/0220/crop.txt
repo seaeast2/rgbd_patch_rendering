@@ -1,0 +1,2 @@
+x y differing_pixels
+1 278 1609

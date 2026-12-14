@@ -1,0 +1,56 @@
+{
+  "status": "OK",
+  "frames": 13,
+  "conditions": 5,
+  "renders": 390,
+  "by_condition": {
+    "corridor": 30,
+    "meadow": 90,
+    "office": 90,
+    "pipes": 90,
+    "terrace": 90
+  },
+  "summary_rows_recomputed": 7200,
+  "original_ID_mapping": true,
+  "full_rerender": true,
+  "incremental_O": true,
+  "reference_separation": "Two runs of all partition, retention and screen choices. All hashes equal.",
+  "common_U": true,
+  "legacy_rows": 26,
+  "coordinate_and_retention_check": "synthetic only",
+  "omitted": [
+    "Measured real initial patch and correspondence generation times unavailable, reused VP1."
+  ],
+  "failed": [],
+  "held": [],
+  "unit_tests": 5,
+  "oracle_trials": 273,
+  "sensitivity_rows": 334,
+  "controls": "ALL uses singleton labels only as a bookkeeping limit. ONE has one region.",
+  "publication": "Repeat audit and clarification of execution history added after numerical verification.",
+  "rerun": {
+    "baseline": "partition_results_20261214_175009_238599",
+    "final": "partition_results_20261214_175543_635998",
+    "pilot": "partition_results_20261214_174940_364152",
+    "full": {
+      "total_npz_png": 1559,
+      "winners": 390,
+      "images": 832,
+      "identical_arrays": 1515,
+      "csv_rows_excluding_times_and_RSS": {
+        "render": 390,
+        "pairs": 351,
+        "oracle": 273,
+        "legacy": 26,
+        "partition": 85
+      }
+    },
+    "pilot_match": {
+      "total_npz_png": 258,
+      "winners": 60,
+      "images": 124,
+      "identical_arrays": 254,
+      "csv_rows_excluding_times_and_RSS": {}
+    }
+  }
+}

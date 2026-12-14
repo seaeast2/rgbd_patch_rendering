@@ -1,0 +1,10 @@
+test_exhaustive (__main__.PartitionTests.test_exhaustive) ... ok
+test_extremes (__main__.PartitionTests.test_extremes) ... ok
+test_grid_and_tree (__main__.PartitionTests.test_grid_and_tree) ... ok
+test_labels_and_keys (__main__.PartitionTests.test_labels_and_keys) ... ok
+test_mode_A (__main__.PartitionTests.test_mode_A) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.408s
+
+OK

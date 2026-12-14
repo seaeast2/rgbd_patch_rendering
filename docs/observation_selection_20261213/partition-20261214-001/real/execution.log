@@ -1,0 +1,18 @@
+2026-12-14T17:55:43.649478 partition_results_20261214_175543_635998 python docs/observation_selection_20261213/run_partition.py --real --scenes corridor office pipes meadow terrace --workers 5 --until report
+2026-12-14T17:55:45.376534 10A unit checks OK
+2026-12-14T17:56:01.303252 freeze corridor
+2026-12-14T17:56:05.594706 freeze office
+2026-12-14T17:56:05.594825 freeze pipes
+2026-12-14T17:56:05.594866 freeze meadow
+2026-12-14T17:56:05.594909 freeze terrace
+2026-12-14T17:56:11.388417 render corridor
+2026-12-14T17:56:20.638037 render office
+2026-12-14T17:56:21.480261 render pipes
+2026-12-14T17:56:21.480307 render meadow
+2026-12-14T17:56:21.480326 render terrace
+2026-12-14T17:56:25.055322 oracle corridor
+2026-12-14T17:56:29.774738 oracle office
+2026-12-14T17:56:30.028205 oracle pipes
+2026-12-14T17:56:30.028291 oracle meadow
+2026-12-14T17:56:30.028342 oracle terrace
+2026-12-14T17:56:38.821867 All stages verified
