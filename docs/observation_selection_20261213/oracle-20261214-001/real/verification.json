@@ -1,0 +1,687 @@
+{
+  "fixed": {
+    "corridor/0700": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 131016,
+      "M2": 101303,
+      "renders": 4
+    },
+    "office/0220": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 122306,
+      "M2": 95008,
+      "renders": 4
+    },
+    "office/0250": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 79353,
+      "M2": 58370,
+      "renders": 4
+    },
+    "office/0255": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 36663,
+      "M2": 18694,
+      "renders": 4
+    },
+    "pipes/0634": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 100612,
+      "M2": 75097,
+      "renders": 4
+    },
+    "pipes/0644": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 87563,
+      "M2": 50964,
+      "renders": 4
+    },
+    "pipes/0645": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 94292,
+      "M2": 55300,
+      "renders": 4
+    },
+    "meadow/6537": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 101836,
+      "M2": 41296,
+      "renders": 4
+    },
+    "meadow/6541": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 51312,
+      "M2": 3831,
+      "renders": 4
+    },
+    "meadow/6560": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 87423,
+      "M2": 12063,
+      "renders": 4
+    },
+    "terrace/0277": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 162738,
+      "M2": 85332,
+      "renders": 4
+    },
+    "terrace/0283": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 30798,
+      "M2": 8541,
+      "renders": 4
+    },
+    "terrace/0285": {
+      "owner_and_cost": true,
+      "inequalities": true,
+      "valid_choices": true,
+      "M": 47591,
+      "M2": 12313,
+      "renders": 4
+    }
+  },
+  "full": {
+    "8C 64 corridor/0700": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 12881356,
+        "P+": 12886261,
+        "D": 13894601,
+        "P-Oracle": 12668989,
+        "P+-Oracle": 12670096,
+        "D-Oracle": 12041784
+      }
+    },
+    "8C 64 office/0220": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 17587287,
+        "P+": 17584225,
+        "D": 17755479,
+        "P-Oracle": 10213518,
+        "P+-Oracle": 10207110,
+        "D-Oracle": 9711722
+      }
+    },
+    "8C 64 office/0250": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 13011195,
+        "P+": 13005685,
+        "D": 13373968,
+        "P-Oracle": 12199955,
+        "P+-Oracle": 12194486,
+        "D-Oracle": 11206906
+      }
+    },
+    "8C 64 office/0255": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 27591407,
+        "P+": 27585174,
+        "D": 26594200,
+        "P-Oracle": 23805382,
+        "P+-Oracle": 23803938,
+        "D-Oracle": 22294925
+      }
+    },
+    "8C 64 pipes/0634": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 13749470,
+        "P+": 13750002,
+        "D": 13750002,
+        "P-Oracle": 12331983,
+        "P+-Oracle": 12332936,
+        "D-Oracle": 11864235
+      }
+    },
+    "8C 64 pipes/0644": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 14504034,
+        "P+": 14500016,
+        "D": 14500016,
+        "P-Oracle": 12299621,
+        "P+-Oracle": 12296003,
+        "D-Oracle": 11166705
+      }
+    },
+    "8C 64 pipes/0645": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 15820734,
+        "P+": 15819598,
+        "D": 16097619,
+        "P-Oracle": 13033015,
+        "P+-Oracle": 13033738,
+        "D-Oracle": 12238601
+      }
+    },
+    "8C 64 meadow/6537": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 14760899,
+        "P+": 14760830,
+        "D": 14760830,
+        "P-Oracle": 13218521,
+        "P+-Oracle": 13218423,
+        "D-Oracle": 12928766
+      }
+    },
+    "8C 64 meadow/6541": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 12032009,
+        "P+": 12027868,
+        "D": 11979342,
+        "P-Oracle": 11947978,
+        "P+-Oracle": 11943221,
+        "D-Oracle": 11783180
+      }
+    },
+    "8C 64 meadow/6560": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 15331973,
+        "P+": 15326537,
+        "D": 15130206,
+        "P-Oracle": 13794354,
+        "P+-Oracle": 13792666,
+        "D-Oracle": 13456869
+      }
+    },
+    "8C 64 terrace/0277": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 11999104,
+        "P+": 11997126,
+        "D": 11912132,
+        "P-Oracle": 8076907,
+        "P+-Oracle": 8076816,
+        "D-Oracle": 7328162
+      }
+    },
+    "8C 64 terrace/0283": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 13231857,
+        "P+": 13227997,
+        "D": 13345559,
+        "P-Oracle": 13044937,
+        "P+-Oracle": 13041651,
+        "D-Oracle": 12477446
+      }
+    },
+    "8C 64 terrace/0285": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 11721170,
+        "P+": 11715706,
+        "D": 10805488,
+        "P-Oracle": 11337640,
+        "P+-Oracle": 11332845,
+        "D-Oracle": 10547192
+      }
+    },
+    "8C 32 corridor/0700": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 11248780,
+        "P+": 11254933,
+        "D": 12129929,
+        "P-Oracle": 10974126,
+        "P+-Oracle": 10978934,
+        "D-Oracle": 10350855
+      }
+    },
+    "8C 32 office/0220": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 15149655,
+        "P+": 15146881,
+        "D": 15324087,
+        "P-Oracle": 9513581,
+        "P+-Oracle": 9511020,
+        "D-Oracle": 9085072
+      }
+    },
+    "8C 32 office/0250": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 11101467,
+        "P+": 11100853,
+        "D": 11632528,
+        "P-Oracle": 10218411,
+        "P+-Oracle": 10217924,
+        "D-Oracle": 9423647
+      }
+    },
+    "8C 32 office/0255": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 21312911,
+        "P+": 21310710,
+        "D": 21952024,
+        "P-Oracle": 17254853,
+        "P+-Oracle": 17257494,
+        "D-Oracle": 16019775
+      }
+    },
+    "8C 32 pipes/0634": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 11589854,
+        "P+": 11593458,
+        "D": 11593458,
+        "P-Oracle": 10880693,
+        "P+-Oracle": 10884931,
+        "D-Oracle": 10283601
+      }
+    },
+    "8C 32 pipes/0644": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 12410178,
+        "P+": 12410480,
+        "D": 12410480,
+        "P-Oracle": 10930245,
+        "P+-Oracle": 10931286,
+        "D-Oracle": 10032504
+      }
+    },
+    "8C 32 pipes/0645": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 13815294,
+        "P+": 13820590,
+        "D": 13999731,
+        "P-Oracle": 11790675,
+        "P+-Oracle": 11795897,
+        "D-Oracle": 11055209
+      }
+    },
+    "8C 32 meadow/6537": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 12925475,
+        "P+": 12925502,
+        "D": 12925502,
+        "P-Oracle": 12294275,
+        "P+-Oracle": 12294273,
+        "D-Oracle": 12052369
+      }
+    },
+    "8C 32 meadow/6541": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 9335849,
+        "P+": 9335260,
+        "D": 9306030,
+        "P-Oracle": 9302802,
+        "P+-Oracle": 9301888,
+        "D-Oracle": 9133991
+      }
+    },
+    "8C 32 meadow/6560": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 12244613,
+        "P+": 12242633,
+        "D": 12181182,
+        "P-Oracle": 11951171,
+        "P+-Oracle": 11950726,
+        "D-Oracle": 11630489
+      }
+    },
+    "8C 32 terrace/0277": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 9444160,
+        "P+": 9443526,
+        "D": 9403748,
+        "P-Oracle": 7299184,
+        "P+-Oracle": 7299285,
+        "D-Oracle": 6761760
+      }
+    },
+    "8C 32 terrace/0283": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 9686769,
+        "P+": 9686173,
+        "D": 9798935,
+        "P-Oracle": 9351656,
+        "P+-Oracle": 9352267,
+        "D-Oracle": 8870081
+      }
+    },
+    "8C 32 terrace/0285": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 9326834,
+        "P+": 9325018,
+        "D": 8941168,
+        "P-Oracle": 9174216,
+        "P+-Oracle": 9172697,
+        "D-Oracle": 8612331
+      }
+    },
+    "8C 128 corridor/0700": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 16146508,
+        "P+": 16148917,
+        "D": 17423945,
+        "P-Oracle": 15923959,
+        "P+-Oracle": 15920074,
+        "D-Oracle": 14967187
+      }
+    },
+    "8C 128 office/0220": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 22462551,
+        "P+": 22458913,
+        "D": 22618263,
+        "P-Oracle": 11579025,
+        "P+-Oracle": 11563940,
+        "D-Oracle": 10759393
+      }
+    },
+    "8C 128 office/0250": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 16830651,
+        "P+": 16815349,
+        "D": 16856848,
+        "P-Oracle": 15987607,
+        "P+-Oracle": 15969876,
+        "D-Oracle": 14369626
+      }
+    },
+    "8C 128 office/0255": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 40148399,
+        "P+": 40134102,
+        "D": 35878552,
+        "P-Oracle": 33814962,
+        "P+-Oracle": 33811966,
+        "D-Oracle": 32036142
+      }
+    },
+    "8C 128 pipes/0634": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 18068702,
+        "P+": 18063090,
+        "D": 18063090,
+        "P-Oracle": 14669521,
+        "P+-Oracle": 14665608,
+        "D-Oracle": 14181445
+      }
+    },
+    "8C 128 pipes/0644": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 18691746,
+        "P+": 18679088,
+        "D": 18679088,
+        "P-Oracle": 14661480,
+        "P+-Oracle": 14650206,
+        "D-Oracle": 12899594
+      }
+    },
+    "8C 128 pipes/0645": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 19831614,
+        "P+": 19817614,
+        "D": 20293395,
+        "P-Oracle": 15230831,
+        "P+-Oracle": 15228354,
+        "D-Oracle": 14211608
+      }
+    },
+    "8C 128 meadow/6537": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 18431747,
+        "P+": 18431486,
+        "D": 18431486,
+        "P-Oracle": 14694337,
+        "P+-Oracle": 14694047,
+        "D-Oracle": 14302426
+      }
+    },
+    "8C 128 meadow/6541": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 17424329,
+        "P+": 17413084,
+        "D": 17325966,
+        "P-Oracle": 17214932,
+        "P+-Oracle": 17204385,
+        "D-Oracle": 16942075
+      }
+    },
+    "8C 128 meadow/6560": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 21506693,
+        "P+": 21494345,
+        "D": 21028254,
+        "P-Oracle": 17189190,
+        "P+-Oracle": 17185462,
+        "D-Oracle": 16720135
+      }
+    },
+    "8C 128 terrace/0277": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 17108992,
+        "P+": 17104326,
+        "D": 16928900,
+        "P-Oracle": 9586751,
+        "P+-Oracle": 9586276,
+        "D-Oracle": 8314162
+      }
+    },
+    "8C 128 terrace/0283": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 20322033,
+        "P+": 20311645,
+        "D": 20438807,
+        "P-Oracle": 19996090,
+        "P+-Oracle": 19986444,
+        "D-Oracle": 19245955
+      }
+    },
+    "8C 128 terrace/0285": {
+      "valid_choices": true,
+      "monotone": true,
+      "full_render_match": true,
+      "render_checks": 19,
+      "winning_sum3": {
+        "P": 16509842,
+        "P+": 16497082,
+        "D": 14534128,
+        "P-Oracle": 15608031,
+        "P+-Oracle": 15596708,
+        "D-Oracle": 14218869
+      }
+    }
+  },
+  "duplicate_cell_views": {
+    "corridor/0700": [],
+    "office/0220": [],
+    "office/0250": [],
+    "office/0255": [],
+    "pipes/0634": [],
+    "pipes/0644": [],
+    "pipes/0645": [],
+    "meadow/6537": [],
+    "meadow/6541": [],
+    "meadow/6560": [],
+    "terrace/0277": [],
+    "terrace/0283": [],
+    "terrace/0285": []
+  },
+  "unit_tests": "OK",
+  "reproduction": 13,
+  "max_absdiff": 7.105427357601002e-15,
+  "P_recreated": 13,
+  "status": "OK",
+  "rows": {
+    "reproduction": 13,
+    "exact": 156,
+    "parent_gains": 2316,
+    "support": 13,
+    "actions": 11492,
+    "search_trace": 1501,
+    "full": 234,
+    "pairs": 273,
+    "summary": 6552
+  }
+}
