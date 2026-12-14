@@ -1,0 +1,239 @@
+{
+  "command": "python docs/observation_selection_20261213/run_seams.py --real --scenes corridor office pipes meadow terrace --correct --gaussian",
+  "scipy": "1.11.2",
+  "pillow": "13.0.0",
+  "commit": "c052398443ac05f22cac4cb1a495ba0d15331bd7",
+  "python": "3.11.18",
+  "numpy": "1.26.4",
+  "inputs": {
+    "corridor": {
+      "ids": [
+        "delivery_DSC_0697",
+        "delivery_DSC_0698",
+        "delivery_DSC_0699",
+        "delivery_DSC_0701",
+        "delivery_DSC_0702"
+      ],
+      "gt": [
+        "VP0_gt"
+      ],
+      "vp0": "202354c14510979047488ca16da0d35bdcffb1fd0cc867ba45b1384e7e851978",
+      "vp1": "33d1fac535631932aedae52229b1294bb8370fefcf28cf55ccefb3af512693a0",
+      "views": "a263374e01e5fcc1ce911e4e2eeb520cd8fd12125bf1407cea34a8e58e429996"
+    },
+    "office": {
+      "ids": [
+        "office_DSC_0219",
+        "office_DSC_0229",
+        "office_DSC_0242",
+        "office_DSC_0251",
+        "office_DSC_0252"
+      ],
+      "gt": [
+        "VP0_gt",
+        "VP0_gt",
+        "VP0_gt"
+      ],
+      "vp0": "703f9f06ddaaadcc96693440d8a0971863001ac1228ee8ecf11c8cc515bbf7ba",
+      "vp1": "17aa303ae705fd3e660489e7cdb520dde883ddb9e47cceb6730c8459909f3c50",
+      "views": "c95b8a98051f0d0ecd7fcf33ea08e4ba71f097f9cd5540a48ab4a77c9608185e"
+    },
+    "pipes": {
+      "ids": [
+        "pipes_DSC_0635",
+        "pipes_DSC_0636",
+        "pipes_DSC_0638",
+        "pipes_DSC_0642",
+        "pipes_DSC_0643"
+      ],
+      "gt": [
+        "VP0_gt",
+        "VP0_gt",
+        "VP0_gt"
+      ],
+      "vp0": "25346493130d2771643f4ac38aa3e6df03c3e09c585f8cfef0095935ba8537b5",
+      "vp1": "d751766106b4d735f0e87147a9e91318a98713502d03afc7595063a6e2e862c0",
+      "views": "5759049ede610d241fe51e516625cbac8c360af59bdbaf0b1f8020dca001d182"
+    },
+    "meadow": {
+      "ids": [
+        "meadow_DSC_6536",
+        "meadow_DSC_6538",
+        "meadow_DSC_6539",
+        "meadow_DSC_6540",
+        "meadow_DSC_6547"
+      ],
+      "gt": [
+        "VP0_gt",
+        "VP0_gt",
+        "VP0_gt"
+      ],
+      "vp0": "a6e9c3eecd16de70cc240cfd920cb0fd84efc7f790cba9a394d9ffbe8caf5fb8",
+      "vp1": "bc17e063010ad4bb5f92081871e61afa66dc7d82d15d20577b669ff2011f8d63",
+      "views": "4aea9e24f9da5f85d79d64e89497ee25f6f6749a0c8951f3f3cdc5391f1f44dd"
+    },
+    "terrace": {
+      "ids": [
+        "terrace_DSC_0259",
+        "terrace_DSC_0276",
+        "terrace_DSC_0278",
+        "terrace_DSC_0279",
+        "terrace_DSC_0284"
+      ],
+      "gt": [
+        "VP0_gt",
+        "VP0_gt",
+        "VP0_gt"
+      ],
+      "vp0": "20aa18e29d684357291c32f498a4e650d9b56813eed80b869d9f733964f8cdef",
+      "vp1": "7449cf61e963747b0daf55d484bdf37f87d0787eaea2e14e495b6f359c175fa2",
+      "views": "4269cc42ddfb806caa4bea7ebb8f51cfdcd0f3f1ff3957fa1a50dbba15d8a664"
+    }
+  },
+  "geometry": {
+    "corridor/0700/camera_parent": "ed4fd23256051370a6cb9ae6a082ef6bea96a977a386144f86fb8f73f2dbe3de",
+    "corridor/0700/distance": "0e252f9b530d1d38887c17709e8974c7a708bc1a71710b969bdabd2e614cee25",
+    "corridor/0700/static": "790482d6dfcfbc4ae5466611106cd6775dae4d280e3404db0da16b382e360965",
+    "corridor/0700/parent": "c0d527f172ddf6f6d57af5fe6325da154ec47cc7c41503cb0e5648d29d217e4c",
+    "office/0220/camera_parent": "fffa1ad0ef6ade8aed15a8894d2faae124dfec365e8ca7650a9fec1cd7914d97",
+    "office/0220/distance": "92033409bf447033496a1c087ed69f10cff7324bb202e16a550c74dee3fda74c",
+    "office/0220/static": "f88e2250f3fabd8122b176e88462e56fdcb58d94f1ad08fb6c5de8a5a3b1d96c",
+    "office/0220/parent": "3b50148f5010b7f24cd5806da1af5d0e754b54e4f921ee2814ce754de02bc0ce",
+    "office/0250/camera_parent": "514871b90328003df26dce03e01661d1eccafbf33d0c632cf3a69981cde3b034",
+    "office/0250/distance": "54b720e4446835c542165c018d2ce7b94f1e41005965b172100304d0c2a1e52f",
+    "office/0250/static": "5ebe916f0ff7e0a928490ade291255f1aeeedf8d24b2210b7190aa19858a672e",
+    "office/0250/parent": "b39f079fcf157d3aa03e98a38731aba1e6125c73fabb35478657c679855fc4b0",
+    "office/0255/camera_parent": "9822c363e92dd67adca5639d407f83538d6a13aadab5def2217c448e023d45fa",
+    "office/0255/distance": "14beffa547460ecd8e161b84c636ebf9dc9cdd02edf142a1b0d6b993d8fb8ab5",
+    "office/0255/static": "551acfb235f99643a5ae533f0ba197c6a1e46836c484df6c5636b923da67da23",
+    "office/0255/parent": "0b313b7571e0a35fdb4996d71771d287f250ba117e4131cea86990bfb38db7af",
+    "pipes/0634/camera_parent": "b777f994315308199b77cf8e0d0678793cddee847146672e2a6eca7e526c1c8e",
+    "pipes/0634/distance": "61ddc24b703f52dbde37d525d3e3ba97de64683f9289be39272d5cc5fc76c169",
+    "pipes/0634/static": "db4e844ceb4edc63c6a9379fc12732576f880cfdc9bedec721e6cc4ffece3096",
+    "pipes/0634/parent": "e16aad1a3494087cff4dd26d7c12038f29273baf4a2a2104595315d51540fe02",
+    "pipes/0644/camera_parent": "a8670a7252f21ca03bcba94e18f9cb44c730b30a80bbff959699bb19f67550fa",
+    "pipes/0644/distance": "589560a436bd07a18fc69f353c2d42d174c86afb9d701f12a4b48768d3ee4b55",
+    "pipes/0644/static": "3cccca8826cf119f284c572e2802f86b174c8065a404d47d239980140af3c4ad",
+    "pipes/0644/parent": "b84e8570b3fc28e527a2b0d78321740eab0ee27f46be0c0cd1caf30acabdb2fd",
+    "pipes/0645/camera_parent": "cb82ed290dc0c269053b63e8dfd70ff7a2071afea1430d54c33eeee73b362de8",
+    "pipes/0645/distance": "0290f83c49b73dfbdf4f16d51ddd94cb708cd0a8f70abf5139f79df3a69c6cc0",
+    "pipes/0645/static": "ff7b68791c20003648e61f22a33f2574901221ced3f7afca28e35527449ca426",
+    "pipes/0645/parent": "8646adec78f9d9e2aad22e6df9826a022fcb70fd21df7da8c5675fa5ca6d6e07",
+    "meadow/6537/camera_parent": "56a0374600fbf1a8b3e8ecb8857e728dadf5caa75b39a816e8f25915e174a660",
+    "meadow/6537/distance": "b832028183810be18363b5ad80910f0e2c7a53a9b4283e7eb3086cbf3bb4d867",
+    "meadow/6537/static": "b9118438080bd2f68ebfc3f76620e92084f6d96094f4da0e5eb226428c9017f3",
+    "meadow/6537/parent": "c562dc266794b9708c0baadd38220b27e7aa2c84c49fde33e04010cc4c07399f",
+    "meadow/6541/camera_parent": "9a5a9b60bf33b6fe3f2c2502ccf4da2c787771b6c67aaa0e9f6bbfedfe0110e5",
+    "meadow/6541/distance": "3a2f828c2033cfb15ed987ddf83d7612ff0bbc6adae3df65447303f95a7069d6",
+    "meadow/6541/static": "adbb2283387bd45a1d278fb6da73d46d3517a64abca43c4752a59788286a3656",
+    "meadow/6541/parent": "45bcabc2cb6583069ad99a3c3b0aa7f3d478a673edd0db02feeb22f99d6b3c1a",
+    "meadow/6560/camera_parent": "cf95ccc222cc8fc7370e38dca445e8d95a80fd26675db63b0f61dd1e8b8781f2",
+    "meadow/6560/distance": "ea01c329f0a87e8c829fd8ace755fe74b371978dc2076fa7106493ce63aebb44",
+    "meadow/6560/static": "5d345bbde084a26a287d01cb66c6a72d47b7b0eb297551de4479cb3087b44679",
+    "meadow/6560/parent": "e47ec27173d5d107b36c0df675f71088c686788e428ddfcf6552ca6cb0f66e4f",
+    "terrace/0277/camera_parent": "e706a75e789e4dddaef1c87943d0895d994534dec4b87f59746207da8595825a",
+    "terrace/0277/distance": "0c537f6dbe699037eae3e34e119b870d94ca1d8396c05f2409b13eaa494c207e",
+    "terrace/0277/static": "994932a939b5c2be110917532c073a67711a5ff28bf70094bce7d02de0616a26",
+    "terrace/0277/parent": "98b81015cee855d88445049546db1e78feef134db8c8da4c6742a6d62d2e17ec",
+    "terrace/0283/camera_parent": "4c8a624dd15a2360b871ef43de2b3f6082b30dcca45f2c2f2ed512e4afc19ea2",
+    "terrace/0283/distance": "cdcbf544a33c45eb5f4d06eb5a69f657ce8b888bc485277c183a42a9cf0862de",
+    "terrace/0283/static": "2752e09ca90cbf7e51aa542d2538cf7dfea648e5a34d19e7ee45ff92ff88eea1",
+    "terrace/0283/parent": "86a1bcf5a591da2581e30e31eb70c21a2dce908f83bb707ae0d4f7e35121a520",
+    "terrace/0285/camera_parent": "85aa9d564b0b72ac81da97efeba0d14442e3c2f4b8b2e6f7b3373622243b21ff",
+    "terrace/0285/distance": "a675fce16b2560612d4ad77b50b61c84d38762de2dd4cbad9423f50c4c3c87fd",
+    "terrace/0285/static": "df12485c3824019993a9923bff8244488fe30533cce0ac07da667830c80cfea3",
+    "terrace/0285/parent": "15861989f6da7750e1b7544d044bc6d3bf4ce89a8c7719b5cd28b67df59bb427"
+  },
+  "alpha_max": 7.152557373046875e-07,
+  "errors": [],
+  "representative": [
+    "0220",
+    "0250",
+    "0255",
+    "0283",
+    "0700",
+    "6541"
+  ],
+  "code": {
+    "seam_figures.py": "a7c7b0333e0d750d9d12322698fafff337b42bdc95e6c52a90826665056bffa8",
+    "test_seams.py": "7874b0d947fb10172055f917930f018585f34f921bda234a191b776ac7a37aab",
+    "seam_metrics.py": "509f1fcc1c42c6f7913ab9f70cbacb334f31ea79a92ebd5e1fae1ceec6bbb237",
+    "normal_patches.py": "deccf30e89e67c89461ab7d6661bb6a5b115d353e94e60381eddd3e57e75a2fe",
+    "captures.py": "1c5fbae04d51f2fff8ab4d9c0e5584891130de1d35d38f4c4dc1b1c49b1bb1d8",
+    "seam_report.py": "5171c0fcab78110f799c144c712958c54bebaaee9d5edc8b8d403f632e7805f5",
+    "seam_study.md": "209b02fca3e04e73565a84523bdfbdd5b9fb0b2a2ce5b3a83db217b29b451378",
+    "scene_io.py": "4d0aa5b6588ff5a89e9d9b483f379f04c3f29af5763c76ee50897d1503e5cd2e",
+    "run_study.py": "e4a83f8bd7e95743c32fc9fe13ae9675313e80d047908959f949cdf2502b2815",
+    "run_seams.py": "2113c0b656bf20dfa2bf95992b863445d72ffbbebf582a2acff1689d3acf0a97",
+    "cell_trace.py": "66c6773d2e1e6b69d252f2a6a1b57855c72bce4d370b851350017290ed1e17bf",
+    "gaussian_pass.py": "67ae4682564970da15f27e83cc1cd82941b2e8390dfe21f643ac8ec3bb2e7ea2",
+    "seam_gpu.py": "468fd53608c815e56c01bbcfed329dc4db1a3b2ffc4d11684d218294605a8ee7"
+  },
+  "requested": [
+    "corridor",
+    "office",
+    "pipes",
+    "meadow",
+    "terrace"
+  ],
+  "correct": true,
+  "gaussian": true,
+  "dependencies": {
+    "experiments/VP5_gaussian_render/gaussian_geometry.py": "4c9a119b44fd398ff7666bc1b3a8d6489386594899911081684113e4a36a15dd",
+    "experiments/VP5_gaussian_render/prepare_viewer.py": "26f582be69a4bec226dca2ad958f0746dc90f0cedb998e33b49a23ad6789846b",
+    "experiments/VP5_gaussian_render/viewer_worker.py": "26f7162736d22450c162f1d9202edcbeaa69c44ef24edb9c6a316ccded12925c",
+    "experiments/VP5_gaussian_render/optimize.py": "9054b0ac03f9e566866e42118958ac317fed67fd010a56367bac6571f84f16f3",
+    "experiments/VP5_gaussian_render/evaluate_gaussians.py": "c62dbe51a9409b60016157c9fe5b3769b6bb08f96093ba2083fb14a753593aa4",
+    "experiments/VP5_gaussian_render/render_gaussians.py": "b008f13eabcaf76bf1b201e7a36af385a174632fb7707d0291276b773ab0e5d7",
+    "experiments/VP3_evaluation/floor_footprint_compare.py": "4d03e7288573736a093affe5c8d13ce051d035f3228c0aa9068b14fb30fe26b3",
+    "experiments/VP3_evaluation/evaluate_observation_scores.py": "9c49a8d238009d687b680a9fa6c7d54a42782b585530dd85f2d9df570919bfa0",
+    "experiments/VP3_evaluation/run_observation_score_study.py": "feb91bc57ef5c31085463981d7471791fe1c810d646f9e99d83f8f5533ac4001",
+    "experiments/VP3_evaluation/diverse_holdouts.py": "7e10ea80288d56e94e827c62ba96e383a83eb78b025ee2b18d248357babdfb59",
+    "experiments/VP3_evaluation/make_reel.py": "c4b323ce822d1d98a8a59d524696353969dd4ed3f8c517b2e0f8065e3fb88fa7",
+    "experiments/VP3_evaluation/wall_selection_figure.py": "bd8ee8142e050ad0189ff21ac3b4f7af0a4c4442139122cd5989e736a80eeb86",
+    "experiments/VP3_evaluation/floor_color_ablation.py": "dc10790c20463f7b625297f81d652122db7d49c6101699667160bc6d6df2a9f9",
+    "experiments/VP3_evaluation/ply_overlay.py": "67d94e081750f302c2be9c2a5526562a9a94e8bc381b0c4002cdb7d28c709cf4",
+    "experiments/VP3_evaluation/evaluate_real.py": "a1fcf90309912ac7c4c54c7c778341f8bb5e05f5616272dd3b09318cbffb28c1",
+    "experiments/VP3_evaluation/thesis_figures.py": "c2787d324ec91277f7e17ae4b0fe9fc88508bb9eff7afaa5c21e26a965d2ab40",
+    "experiments/VP3_evaluation/selection_granularity.py": "b35b378bb3d1cfedfd5e5527058304d15a11c43a52d4b7ee3b2090c16c3a33ae",
+    "experiments/VP3_evaluation/geometry_diagnostics.py": "302fb5f38dde3a37847613660ef8438924596637e06f5171e69ac6c51c1c1cdb",
+    "experiments/VP3_evaluation/replay_footprint.py": "2959632a4aa5d3b1de2d5baf06e5dc29edd1a662a30720461e929c891ab8cc9d",
+    "experiments/VP3_evaluation/endpoint_confidence.py": "c31862592cb1aa41f35e526c6944ca84d6d0cceea9713e1b052c6dc671d44874",
+    "experiments/VP3_evaluation/audit_thesis.py": "5010ec6ad731cfe6da9f2491f87e305c023219b5cf83504318c6cdd4dfeb7963",
+    "experiments/VP3_evaluation/evaluate.py": "1ba2f326c3d5af8f841d0c57422f23a7440de96d7969ca1a54670c171801137a",
+    "experiments/VP3_evaluation/floor_fragmentation.py": "562da09f111a298277fa6d07932bbff6f5ffd158035b14fc1ea3f9de53f7668c",
+    "experiments/VP3_evaluation/replay_footprint_checks.py": "953862575b12d8cb4340445b1d1a1cd75bd6807d71fc5d66b7fd951712c0f2a1",
+    "experiments/VP3_evaluation/source_selection_viewer.py": "0202240483bdf0b83179bab75e5f2ae0a21a1a3bc566833149381846d4650ece",
+    "experiments/VP3_evaluation/replay_control_checks.py": "f257ff18483346a2c6a163faf189ff4829ee2b6842f858914a83cd3892d899bd",
+    "experiments/VP1_patches/correspondence.py": "937033930c5a4875b3fe962056c1be0baa635b90f69dfe9900b345b7dc0e151f",
+    "experiments/VP1_patches/build_patches.py": "d8493fed1269f478ed150f9dff5499ba4e3eb5648534c89d485eb1dea2b5ec93",
+    "experiments/VP1_patches/patch_statistics.py": "68dca57b8d30e957af65a90a0ccde39bdc9bf225cb334ecc90c4eec25f18b7e9",
+    "experiments/VP1_patches/footprint_projection.py": "a0ec44b9190aa064338011c1048334f50bcbd41fcc40da74da72b2244df0420a",
+    "experiments/VP0_data/freeze_manifest.py": "02b91743e49860625f459e8627f4adf94c91e7c7db106fb1089fd81d9d8b2805",
+    "experiments/VP0_data/stress_path.py": "20cfb74f8daa3875f4b5fe175feb36502cbf0db2c2b6ee1b806ecb6317e355a2",
+    "experiments/VP0_data/prepare_holdout.py": "8993385e4c6c0d5dbf025dd49f6dca7ff8176943b637aa6d6a2565a35acc3707",
+    "experiments/VP0_data/synthetic.py": "af325503cb6107671b21fe3682b8e999c3c3fe08b839bbdb17679127eaf58272",
+    "experiments/VP0_data/align_holdout.py": "ad9078e4a49e0a0171b124afa751af27855f5492b3075549adb2754d72ef2e79",
+    "experiments/VP4_cpp_renderer/benchmark_bvh.py": "b889bbb8c1c4146e8c056cf3f5fadc7f6561f25dc55c56bf484fe6fb0fcc55d3",
+    "experiments/VP4_cpp_renderer/normal_turn_test.py": "575bcf9c80e9bd95c9ca8111a3277ab853a606eefd46e639dff6aa70176dba21",
+    "experiments/VP4_cpp_renderer/verify.py": "43fbc0160ab9331aa324c1a5da517e7c6e4a2cfc3268ebab54f8f488f5e36cb9",
+    "experiments/VP4_cpp_renderer/overhead_test.py": "11e0ec04c9e9fc2f9b8f789820497b842b4b3a06dd5a4433502f9bb353aae0dd",
+    "experiments/VP4_cpp_renderer/benchmark_intersection.py": "02bf25de0f632a4640e92e8f6c26dd34bbd527821fc7cf5b5824582cd37c8707",
+    "experiments/VP2_render/render_controls.py": "e3a85991a112901bc37c7944b30d80bd225877ba114b7edcf28bdb0bb38fd5c1",
+    "experiments/VP2_render/render.py": "b06b39bf50ba5ef7e9b88bd859135e281a5622a920a6c70321546f21aa6b7942",
+    "experiments/VP2_render/render_patch_priority.py": "b86711e407b836962dfecc73e9eba2fb0921f65f00d437c25b41dd5b0f952334",
+    "experiments/VP2_render/observation_scoring.py": "a71172091eb5a8c2ca0fa9c9d50f2dbc9f425fd9453347d570cb6730851d1abf",
+    "experiments/VP2_render/render_patches.py": "b52371b03198c493bfc3e5e6eb4df9b74c16738ef6e56f6cfc82faa49d28199d",
+    "experiments/VP2_render/render_baselines.py": "4578c132ccd9e8c0dce9ce551feca7fbf2522bd98cd6e047ff9542bfa2f37294",
+    "experiments/VP2_render/voxel.py": "45a574a7ec8480ce395d092927609e3be16099d82ed19beeb1b697c0cc00337c"
+  },
+  "prior_sha256": "de2f6176b9b74fd9934328a4f22be0a8bfdd0fec4dc0c3d13e06b398a1c8f5fd",
+  "gpu": {
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "gsplat": "1.5.3",
+    "device": "NVIDIA GeForce RTX 5060"
+  },
+  "reproduction": "paired",
+  "status": "OK"
+}

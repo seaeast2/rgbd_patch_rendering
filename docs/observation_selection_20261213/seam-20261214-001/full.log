@@ -1,0 +1,17 @@
+seam_results_20261214_130849_551574
+point corridor
+point office
+point pipes
+point meadow
+point terrace
+corrected corridor
+corrected office
+corrected pipes
+corrected meadow
+corrected terrace
+gaussian corridor
+gaussian office
+gaussian pipes
+gaussian meadow
+gaussian terrace
+OK seam_results_20261214_130849_551574.zip {'edge_groups': 468, 'pixel_groups': 1300, 'per_target': 130, 'reproduction': 13, 'gains': 75, 'correction': 26}

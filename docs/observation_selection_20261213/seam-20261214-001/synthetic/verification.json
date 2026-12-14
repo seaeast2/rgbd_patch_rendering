@@ -1,0 +1,29 @@
+{
+  "status": "OK",
+  "rows": {
+    "synthetic": 310
+  },
+  "summary": 0,
+  "sha256": {
+    "run.json": "6597537d120186ea222ad45d9b72c16bc9bfbc39126a3f67ed719799930445c0",
+    "S.png": "d29f05ba043db40c7205511520c8829c9156c43e28332dd4f75689c9ac81a804",
+    "mae.png": "38b294ed54f446935718c7170e90fc18932f9c8f5a46c8cfa5aed2ce46ff64aa",
+    "synthetic.csv": "f203db9eb8b9fcaccb04930ffa396ac638494ad86b66c92567dd768b4169ae16",
+    "RESULTS.md": "507a337a8f5b1eebaa133be1fcfaeda796afe4d4f19e5ff193097bfe57d1fd36",
+    "check25.png": "abb983a432daeace32fa7a9a03e3b3956f95e3853a99dd68d05abd3b594cc39d",
+    "code/seam_figures.py": "a7c7b0333e0d750d9d12322698fafff337b42bdc95e6c52a90826665056bffa8",
+    "code/test_seams.py": "7874b0d947fb10172055f917930f018585f34f921bda234a191b776ac7a37aab",
+    "code/seam_metrics.py": "509f1fcc1c42c6f7913ab9f70cbacb334f31ea79a92ebd5e1fae1ceec6bbb237",
+    "code/normal_patches.py": "deccf30e89e67c89461ab7d6661bb6a5b115d353e94e60381eddd3e57e75a2fe",
+    "code/captures.py": "1c5fbae04d51f2fff8ab4d9c0e5584891130de1d35d38f4c4dc1b1c49b1bb1d8",
+    "code/seam_report.py": "5171c0fcab78110f799c144c712958c54bebaaee9d5edc8b8d403f632e7805f5",
+    "code/seam_study.md": "209b02fca3e04e73565a84523bdfbdd5b9fb0b2a2ce5b3a83db217b29b451378",
+    "code/scene_io.py": "4d0aa5b6588ff5a89e9d9b483f379f04c3f29af5763c76ee50897d1503e5cd2e",
+    "code/run_study.py": "e4a83f8bd7e95743c32fc9fe13ae9675313e80d047908959f949cdf2502b2815",
+    "code/run_seams.py": "2113c0b656bf20dfa2bf95992b863445d72ffbbebf582a2acff1689d3acf0a97",
+    "code/cell_trace.py": "66c6773d2e1e6b69d252f2a6a1b57855c72bce4d370b851350017290ed1e17bf",
+    "code/gaussian_pass.py": "67ae4682564970da15f27e83cc1cd82941b2e8390dfe21f643ac8ec3bb2e7ea2",
+    "code/seam_gpu.py": "468fd53608c815e56c01bbcfed329dc4db1a3b2ffc4d11684d218294605a8ee7"
+  },
+  "max_baseline_absdiff": null
+}

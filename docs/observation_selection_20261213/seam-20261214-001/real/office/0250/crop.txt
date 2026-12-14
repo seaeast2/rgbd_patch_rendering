@@ -1,0 +1,1 @@
+x=440 y=115 size=96 distance_only=425
