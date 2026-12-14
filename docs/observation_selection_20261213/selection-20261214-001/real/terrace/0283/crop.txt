@@ -1,0 +1,2 @@
+x y changed_pixels
+288 68 1720

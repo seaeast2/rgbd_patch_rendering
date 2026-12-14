@@ -1,0 +1,2 @@
+x y changed_pixels
+104 319 3101

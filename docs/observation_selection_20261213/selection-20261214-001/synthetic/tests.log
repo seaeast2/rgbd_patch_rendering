@@ -1,0 +1,8 @@
+test_block_extra_fields (__main__.Tests.test_block_extra_fields) ... ok
+test_synthetic (__main__.Tests.test_synthetic) ... ok
+test_thresholds_and_eps (__main__.Tests.test_thresholds_and_eps) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.013s
+
+OK

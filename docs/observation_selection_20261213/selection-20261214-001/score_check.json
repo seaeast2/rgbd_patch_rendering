@@ -1,0 +1,93 @@
+{
+  "corridor/0700": {
+    "cells": 180,
+    "consensus": 45,
+    "observations": 630,
+    "parents": 188,
+    "max_abs_difference": 7.105427357601002e-15
+  },
+  "office/0220": {
+    "cells": 180,
+    "consensus": 45,
+    "observations": 630,
+    "parents": 196,
+    "max_abs_difference": 1.4210854715202004e-14
+  },
+  "office/0250": {
+    "cells": 180,
+    "consensus": 45,
+    "observations": 630,
+    "parents": 191,
+    "max_abs_difference": 1.4210854715202004e-14
+  },
+  "office/0255": {
+    "cells": 180,
+    "consensus": 45,
+    "observations": 630,
+    "parents": 143,
+    "max_abs_difference": 7.105427357601002e-15
+  },
+  "pipes/0634": {
+    "cells": 169,
+    "consensus": 40,
+    "observations": 575,
+    "parents": 217,
+    "max_abs_difference": 1.4210854715202004e-14
+  },
+  "pipes/0644": {
+    "cells": 169,
+    "consensus": 39,
+    "observations": 575,
+    "parents": 209,
+    "max_abs_difference": 1.4210854715202004e-14
+  },
+  "pipes/0645": {
+    "cells": 164,
+    "consensus": 38,
+    "observations": 550,
+    "parents": 211,
+    "max_abs_difference": 7.105427357601002e-15
+  },
+  "meadow/6537": {
+    "cells": 150,
+    "consensus": 34,
+    "observations": 480,
+    "parents": 227,
+    "max_abs_difference": 3.552713678800501e-15
+  },
+  "meadow/6541": {
+    "cells": 135,
+    "consensus": 30,
+    "observations": 405,
+    "parents": 110,
+    "max_abs_difference": 3.552713678800501e-15
+  },
+  "meadow/6560": {
+    "cells": 135,
+    "consensus": 30,
+    "observations": 405,
+    "parents": 126,
+    "max_abs_difference": 3.552713678800501e-15
+  },
+  "terrace/0277": {
+    "cells": 180,
+    "consensus": 45,
+    "observations": 630,
+    "parents": 223,
+    "max_abs_difference": 3.552713678800501e-15
+  },
+  "terrace/0283": {
+    "cells": 180,
+    "consensus": 45,
+    "observations": 630,
+    "parents": 121,
+    "max_abs_difference": 3.552713678800501e-15
+  },
+  "terrace/0285": {
+    "cells": 180,
+    "consensus": 45,
+    "observations": 630,
+    "parents": 154,
+    "max_abs_difference": 7.105427357601002e-15
+  }
+}

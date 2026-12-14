@@ -1,0 +1,28 @@
+2026-12-14T16:53:12.489950 selection_results_20261214_165312_488749 python docs/observation_selection_20261213/run_selection.py --real --scenes corridor office pipes meadow terrace --workers 4
+2026-12-14T16:53:12.857490 9A synthetic passed 24
+2026-12-14T16:53:12.859164 Freeze all input-only selections and run three reference trials
+2026-12-14T16:53:19.059338 frozen corridor 0700
+2026-12-14T16:53:29.859594 frozen office 0220 0250 0255
+2026-12-14T16:53:31.380976 frozen pipes 0634 0644 0645
+2026-12-14T16:53:31.385611 frozen meadow 6537 6541 6560
+2026-12-14T16:53:33.228882 frozen terrace 0277 0283 0285
+2026-12-14T16:53:33.234782 Freeze complete. Begin reproduction, fixed-domain scoring and full rendering
+2026-12-14T16:53:42.386837 evaluation corridor 0700 OK
+2026-12-14T16:53:57.593762 evaluation office 0220 OK
+2026-12-14T16:53:57.593914 evaluation office 0250 OK
+2026-12-14T16:53:57.593994 evaluation office 0255 OK
+2026-12-14T16:53:59.545031 evaluation pipes 0634 OK
+2026-12-14T16:53:59.545143 evaluation pipes 0644 OK
+2026-12-14T16:53:59.545207 evaluation pipes 0645 OK
+2026-12-14T16:53:59.549117 evaluation meadow 6537 OK
+2026-12-14T16:53:59.549142 evaluation meadow 6541 OK
+2026-12-14T16:53:59.549158 evaluation meadow 6560 OK
+2026-12-14T16:54:04.281924 evaluation terrace 0277 OK
+2026-12-14T16:54:04.282052 evaluation terrace 0283 OK
+2026-12-14T16:54:04.282107 evaluation terrace 0285 OK
+2026-12-14T16:54:06.143450 independent renders corridor 20
+2026-12-14T16:54:09.581853 independent renders office 60
+2026-12-14T16:54:10.122716 independent renders pipes 60
+2026-12-14T16:54:10.122876 independent renders meadow 60
+2026-12-14T16:54:10.838176 independent renders terrace 60
+2026-12-14T16:54:14.539086 OK complete

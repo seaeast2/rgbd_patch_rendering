@@ -1,0 +1,9 @@
+{
+  "blind": {},
+  "evaluation": {},
+  "missing": "Empty numeric fields indicate an empty denominator or unavailable method.",
+  "Q_not_run": {},
+  "audit": {},
+  "synthetic": 24,
+  "unit_tests": "passed"
+}

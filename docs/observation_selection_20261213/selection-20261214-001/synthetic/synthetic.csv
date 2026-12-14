@@ -1,0 +1,25 @@
+case,expected,actual,passed
+equal_distance_and_color,"[0, 0, 0, 0]","[0, 0, 0, 0]",1
+depth_only,"[1, 0, 0]","[1, 0, 0]",1
+G_distance_tie,"[1, 1, 0]","[1, 1, 0]",1
+color_only_128,"[2, 0, 0]","[2, 0, 0]",1
+same_rule_gain_128,"[1, 32]","[1, 32]",1
+color_only_160,"[2, 0, 0]","[2, 0, 0]",1
+same_rule_gain_160,"[1, -32]","[1, -32]",1
+two_candidates,"[0, 0, 0]","[0, 0, 0]",1
+duplicate_projections,"[4, 8]","[4, 8]",1
+coverage_and_count,"[1, 1, 0]","[1, 1, 0]",1
+normal_and_Q,"[1, 1]","[1, 1]",1
+invalid_N_Q,"[0, 0]","[0, 0]",1
+misaligned_Q,True,True,1
+single_empty_no_T,"[0, -1, 2]","[0, -1, 2]",1
+empty_T,0,0,1
+all_excluded,"[1, 2, 4]","[1, 2, 4]",1
+restore,"[0, 1, 0]","[0, 1, 0]",1
+"tie_black_reveal_[0, 2, 3]","[[0, -1], [0, 0], [1, 0]]","[[0, -1], [0, 0], [1, 0]]",1
+"tie_black_reveal_[1, 2, 3]","[[3, 1], [89, 128], [1, 1]]","[[3, 1], [89, 128], [1, 1]]",1
+"tie_black_reveal_[1, 2, -1]","[[2, 1], [77, 128], [1, 1]]","[[2, 1], [77, 128], [1, 1]]",1
+tied_best,"[False, False]","[False, False]",1
+worst_denominator,1,1,1
+PF_joint_preference,"[1, 3]","[1, 3]",1
+F_independent,"[1, 2]","[1, 2]",1
